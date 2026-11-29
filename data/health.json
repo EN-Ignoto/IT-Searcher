@@ -1104,25 +1104,60 @@
     "last_attempt_at": "2026-11-29T03:23:27Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
-  "oracle:ebwh.fa.us2.oraclecloud.com:cx_1001": {
+  "neogov:casselberry": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-11-29T03:23:27Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://ebwh.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
+    "last_attempt_at": "2026-11-29T08:09:38Z",
+    "last_error": "ConnectTimeout: "
   },
-  "oracle:fa-ewub-saasfaprod1.fa.ocs.oraclecloud.com:cx_26": {
+  "neogov:clermontfl": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-11-29T03:23:27Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://fa-ewub-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisi"
+    "last_attempt_at": "2026-11-29T08:09:38Z",
+    "last_error": "ConnectTimeout: "
   },
-  "oracle:hctz.fa.us2.oraclecloud.com:cx_1": {
+  "neogov:kissimmeefl": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-11-29T03:23:27Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://hctz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
+    "last_attempt_at": "2026-11-29T08:09:38Z",
+    "last_error": "ConnectTimeout: "
   },
-  "oracle:hctz.fa.us2.oraclecloud.com:cx_1001": {
+  "neogov:kua": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-11-29T03:23:27Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://hctz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
+    "last_attempt_at": "2026-11-29T08:09:38Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:maitland": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-11-29T08:09:38Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:ocoee": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-11-29T08:09:38Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:osceola": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-11-29T08:09:38Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:oviedo": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-11-29T08:09:38Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:seminolecountyfl": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-11-29T08:09:38Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:stcloud": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-11-29T08:09:38Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:winterpark": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-11-29T08:09:38Z",
+    "last_error": "ConnectTimeout: "
   },
   "paradox:osceolaschools": {
     "consecutive_failures": 45,

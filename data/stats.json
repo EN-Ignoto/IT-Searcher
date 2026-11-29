@@ -1,54 +1,38 @@
 {
-  "generated_at": "2026-11-29T08:09:38Z",
-  "fetched_at": "2026-11-29T08:09:38Z",
-  "scope": "full",
-  "duration_seconds": 580.1,
-  "boards_total": 3863,
+  "generated_at": "2026-11-29T12:30:56Z",
+  "fetched_at": "2026-11-29T12:30:56Z",
+  "scope": "local",
+  "duration_seconds": 64.9,
+  "boards_total": 15,
   "boards_by_source": {
     "nlx": 1,
     "neogov": 11,
     "peopleadmin": 1,
-    "workday": 252,
-    "greenhouse": 1235,
-    "lever": 455,
-    "ashby": 936,
-    "recruitee": 7,
-    "smartrecruiters": 322,
-    "rippling": 198,
-    "workable": 259,
-    "oracle": 164,
-    "amazon": 1,
-    "breezy": 20,
-    "eightfold": 1
+    "workday": 2
   },
-  "quarantined": 229,
-  "fetched_ok": 3127,
-  "fetch_errors": 507,
+  "quarantined": 0,
+  "fetched_ok": 2,
+  "fetch_errors": 13,
   "errors_by_source": {
     "neogov": 11,
-    "workday": 237,
-    "workable": 259
+    "workday": 2
   },
-  "fetch_success_rate": 0.86,
-  "snapshots_complete": 2994,
-  "snapshots_partial": 133,
-  "jobs_seen": 204820,
-  "roles_matched": 31,
+  "fetch_success_rate": 0.133,
+  "snapshots_complete": 2,
+  "snapshots_partial": 0,
+  "jobs_seen": 658,
+  "roles_matched": 9,
   "dropped_by_reason": {
-    "active-clearance-required": 30,
-    "level-2-unverifiable": 1,
-    "not-it-role": 198170,
-    "outside-area": 5167,
+    "active-clearance-required": 4,
+    "not-it-role": 608,
     "requires-10-years-experience": 1,
-    "requires-2-years-experience": 11,
-    "requires-3-years-experience": 15,
-    "requires-4-years-experience": 5,
-    "requires-5-years-experience": 14,
-    "requires-7-years-experience": 1,
+    "requires-2-years-experience": 4,
+    "requires-3-years-experience": 1,
+    "requires-4-years-experience": 1,
+    "requires-5-years-experience": 5,
     "requires-8-years-experience": 1,
-    "senior-title": 1334,
-    "stale-posting": 34,
-    "unconfirmed-it-role": 5
+    "senior-title": 17,
+    "stale-posting": 7
   },
   "detail_fetches": 0,
   "closed_by_posting_check": 0,
@@ -180,7 +164,7 @@
       "key": "nlx:kissimmee-fl",
       "name": "NLx / DEJobs (50 mi of Kissimmee)",
       "ats": "nlx",
-      "jobs": 644,
+      "jobs": 648,
       "kept": 9,
       "complete": true,
       "error": null,
@@ -202,10 +186,10 @@
       "key": "workday:cityoforlando:cityoforlandocareers",
       "name": "City of Orlando",
       "ats": "workday",
-      "jobs": 41,
+      "jobs": 0,
       "kept": 0,
-      "complete": true,
-      "error": null,
+      "complete": false,
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cityoforlando.wd5.myworkdayjobs.com/wday/cxs/cityoforlando/CityofOrlandoCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "partial_reason": null,
       "partial_detail": null
     },
@@ -213,15 +197,15 @@
       "key": "workday:ucf:careers",
       "name": "University of Central Florida",
       "ats": "workday",
-      "jobs": 75,
+      "jobs": 0,
       "kept": 0,
-      "complete": true,
-      "error": null,
+      "complete": false,
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ucf.wd1.myworkdayjobs.com/wday/cxs/ucf/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "partial_reason": null,
       "partial_detail": null
     }
   ],
-  "local_sources_ok": 4,
+  "local_sources_ok": 2,
   "local_sources_total": 15,
   "open_total": 46,
   "open_by_section": {
@@ -277,10 +261,7 @@
       "workable": 259
     }
   },
-  "provider_outages": {
-    "workday": 0.948,
-    "workable": 1.0
-  },
+  "provider_outages": {},
   "workday_cursor": 1288,
   "provider_last_ok": {
     "greenhouse": "2026-11-29T08:09:38Z",
@@ -295,12 +276,6 @@
     "workday": "2026-11-26T12:46:42Z",
     "workable": "2026-11-26T12:46:42Z"
   },
-  "quarantined_by_source": {
-    "greenhouse": 77,
-    "recruitee": 2,
-    "rippling": 8,
-    "ashby": 91,
-    "lever": 51
-  },
-  "rendered_at": "2026-11-29T08:09:38Z"
+  "quarantined_by_source": {},
+  "rendered_at": "2026-11-29T12:30:56Z"
 }

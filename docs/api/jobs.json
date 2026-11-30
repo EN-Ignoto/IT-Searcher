@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-30T02:40:06Z",
- "data_as_of": "2026-11-30T02:40:06Z",
- "rendered_at": "2026-11-30T02:40:06Z",
+ "generated_at": "2026-11-30T09:16:48Z",
+ "data_as_of": "2026-11-30T09:16:48Z",
+ "rendered_at": "2026-11-30T09:16:48Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 46,
+ "count": 45,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:209929B0D251439F9B6FD89E1BE95D97",
@@ -726,29 +726,6 @@
    "first_seen_at": "2026-11-12T09:25:22Z",
    "salary": "$149K – $219K • Offers Equity • Multiple Ranges",
    "source": "ashby"
-  },
-  {
-   "id": "oracle:fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com:3022642",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "Remote Customer Technical Support",
-   "company": "ADT",
-   "location": "United States; ND, United States; OH, United States; OK, United States; SC, United States; TN, United States; UT, United States; VA, United States; AL, United States; AZ, United States; AR, United States; DE, United States; FL, United States; GA, United States; ID, United States; IA, United States; KS, United States; KY, United States; LA, United States; IN, United States; MS, United States; MO, United States; NE, United States; NH, United States; NC, United States",
-   "category": "Technical Support (customer-facing)",
-   "employment": "Not stated",
-   "fit": "beginner",
-   "experience": "No years of experience stated",
-   "evidence": "",
-   "notes": [
-    "Asks 1 year customer-service-type experience"
-   ],
-   "url": "https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022642",
-   "posted_at": "2026-11-04",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-11-12T09:25:22Z",
-   "salary": null,
-   "source": "oracle"
   },
   {
    "id": "workday:nabancard:/job/US---Remote/POS-Tech-Support-Specialist_JR102005",

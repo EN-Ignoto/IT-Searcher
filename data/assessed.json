@@ -719,6 +719,31 @@
   "title": "Support Engineer (Contract)",
   "v": 5
  },
+ "ashby:roadrunner:1369ed3e-3b59-44c0-98cf-a61d093100a3": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "stretch",
+   "miles": null,
+   "notes": [
+    "No experience stated, but this title usually expects some",
+    "Remote region not stated"
+   ],
+   "posted_at": "2026-12-01T05:52:26.220+00:00",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": true,
+   "section": "Remote",
+   "verdict": "keep"
+  },
+  "at": "2026-12-01T23:02:49Z",
+  "location": "Remote",
+  "seen": "2026-12-01",
+  "title": "Technical Support Engineer",
+  "v": 5
+ },
  "ashby:runpod:4843a2de-5094-4157-b2b1-ab7bb8876f67": {
   "a": {
    "category": "IT Support / Technician",
@@ -959,7 +984,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-11-30T09:06:21Z",
+  "at": "2026-12-01T23:02:49Z",
   "location": "Tampa, FL",
   "seen": "2026-12-01",
   "title": "EHRM Ops Support Analyst (Remote Opportunity)",
@@ -2892,7 +2917,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-11-30T09:06:21Z",
+  "at": "2026-12-01T23:02:49Z",
   "location": "Remote",
   "seen": "2026-12-01",
   "title": "Application Systems Analyst II",
@@ -3391,6 +3416,28 @@
   "title": "Cybersecurity Analyst - ISSO - Orlando, Florida 1",
   "v": 5
  },
+ "nlx:kissimmee-fl:369D772C9F0F49BA9B2D49940F236C10": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "+ **5+ years of successful experience in power plant operations and maintenance, or combined cycle power plant design, engineering, commissioning, or field services; other relevant",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 16.7,
+   "notes": [],
+   "posted_at": "2026-12-01T20:25:23Z",
+   "posted_at_source": null,
+   "reason": "requires-5-years-experience",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-01T23:02:49Z",
+  "location": "Orlando, FL",
+  "seen": "2026-12-01",
+  "title": "Technical Support Engineer",
+  "v": 5
+ },
  "nlx:kissimmee-fl:39318C62EE114D79B85FF697B6E2ED4C": {
   "a": {
    "category": "IT Support / Technician",
@@ -3519,7 +3566,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Orlando, FL",
-  "seen": "2026-11-27",
+  "seen": "2026-12-01",
   "title": "Configuration Support Analyst – Support Services",
   "v": 5
  },
@@ -3543,6 +3590,28 @@
   "location": "Melbourne, FL",
   "seen": "2026-11-12",
   "title": "Field Service Technician I",
+  "v": 5
+ },
+ "nlx:kissimmee-fl:4DDD45D54575445DBC12B8329B1EEC84": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "+ Bachelor’s Degree in Mechanical Engineering, Aerospace Engineering, Materials Engineering or related. 4 + years of technical experience; strong technical approach.",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 16.7,
+   "notes": [],
+   "posted_at": "2026-12-01T20:23:58Z",
+   "posted_at_source": null,
+   "reason": "requires-4-years-experience",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-01T23:02:49Z",
+  "location": "Orlando, FL",
+  "seen": "2026-12-01",
+  "title": "Technical Support Engineer-Turbine Blades & Vanes",
   "v": 5
  },
  "nlx:kissimmee-fl:4EA6586511BF4A598DE9CDE38E3397AF": {
@@ -4301,6 +4370,28 @@
   "seen": "2026-11-12",
   "title": "Building Automation Systems Specialist",
   "v": 2
+ },
+ "nlx:kissimmee-fl:9984C0C3058840F28C3DD6EE11DC7EBD": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 16.7,
+   "notes": [],
+   "posted_at": "2026-12-01T05:48:36Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-01T23:02:49Z",
+  "location": "Orlando, FL",
+  "seen": "2026-12-01",
+  "title": "Fiduciary Support Specialist",
+  "v": 5
  },
  "nlx:kissimmee-fl:9B56ACD2A025450B849EE04D528A5E9F": {
   "a": {
@@ -5314,6 +5405,28 @@
   "title": "Support Engineer - Incident",
   "v": 5
  },
+ "oracle:eeho.fa.us2.oraclecloud.com:345427": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Part-time",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 17.1,
+   "notes": [],
+   "posted_at": "2026-12-01",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-01T23:02:49Z",
+  "location": "Kansas City, MO, United States; Orlando, FL, United States; Nashville, TN, United States",
+  "seen": "2026-12-01",
+  "title": "Support Engineer 1",
+  "v": 5
+ },
  "oracle:eeho.fa.us2.oraclecloud.com:346560": {
   "a": {
    "category": "IT Support / Technician",
@@ -5580,7 +5693,7 @@
    "section": "Local",
    "verdict": "keep"
   },
-  "at": "2026-12-01T04:09:59Z",
+  "at": "2026-12-01T23:02:49Z",
   "location": "Orlando, FL (West Campus)",
   "seen": "2026-12-01",
   "title": "Specialist, Technical Support",
@@ -5649,7 +5762,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-11-30T09:06:21Z",
+  "at": "2026-12-01T23:02:49Z",
   "location": "Remote (United States)",
   "seen": "2026-12-01",
   "title": "Cyber Analyst",
@@ -5759,7 +5872,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-11-30T09:06:21Z",
+  "at": "2026-12-01T23:02:49Z",
   "location": "Remote (United States)",
   "seen": "2026-12-01",
   "title": "Intermediate Technical Support Analyst",
@@ -5847,7 +5960,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-11-30T09:06:21Z",
+  "at": "2026-12-01T23:02:49Z",
   "location": "Remote (United States)",
   "seen": "2026-12-01",
   "title": "Benefits Support Analyst, Missed Enrollments (US)",
@@ -5869,7 +5982,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-11-30T09:06:21Z",
+  "at": "2026-12-01T23:02:49Z",
   "location": "Remote (United States)",
   "seen": "2026-12-01",
   "title": "Technical Support Specialist, Platform",

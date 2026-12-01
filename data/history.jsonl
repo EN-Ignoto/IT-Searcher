@@ -69,3 +69,4 @@
 {"ts": "2026-11-30T09:16:48Z", "scope": "full", "open": 45, "local": 6, "new": 0, "boards": 3863, "ok_rate": 0.889, "secs": 626.7}
 {"ts": "2026-11-30T13:23:55Z", "scope": "local", "open": 45, "local": 6, "new": 0, "boards": 15, "ok_rate": 0.2, "secs": 67.0}
 {"ts": "2026-12-01T03:26:29Z", "scope": "full", "open": 46, "local": 7, "new": 1, "boards": 3863, "ok_rate": 0.876, "secs": 631.1}
+{"ts": "2026-12-01T04:10:51Z", "scope": "local", "open": 46, "local": 7, "new": 0, "boards": 15, "ok_rate": 0.933, "secs": 51.4}

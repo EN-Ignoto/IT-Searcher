@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Nov 30, 2026 13:23 UTC · 45 open roles: 6 local, 6 nearby, 33 remote._
+_Data as of Dec 01, 2026 03:26 UTC · 46 open roles: 7 local, 6 nearby, 33 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -16,12 +16,13 @@ Someone starting in IT: Network+ and Security+, customer-service experience, stu
 - **Stretch**: about a year is required, a requirement may be met by education or certifications, or the title is a level II.
 - **Check requirements**: the posting text could not be read; open it before applying.
 
-## Local (6)
+## Local (7)
 
 _Within 30 miles of Kissimmee._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
+| 🆕 [Specialist, Technical Support](https://valenciacollege.peopleadmin.com/postings/44403) | Valencia College | Orlando, FL (West Campus) · 17 mi | Part-time | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Nov 30 |
 | [Linux System Administrator](https://dejobs.org/orlando-fl/linux-system-administrator/209929B0D251439F9B6FD89E1BE95D97/job/) | Actalent | Orlando, FL · 17 mi | Temporary / contract | Beginner-friendly | Entry-level / no experience required | Nov 25 |
 | [Network Engineering Intern- Orlando, FL](https://dejobs.org/orlando-fl/network-engineering-intern-orlando-fl/981A8B9398FA460BB894DEF12A4839BC/job/) | Serco | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated · Clearance must be obtainable; Mentions Security+/Network+ | Nov 24 |
 | [Jr. IT Support Specialist](https://halma.wd3.myworkdayjobs.com/halma/job/Orlando/Jr-IT-Support-Specialist_JR26_001243) | Ocean Optics | Orlando · 17 mi | Not stated | Beginner-friendly | 0+ years — open to no experience | Nov 11 |

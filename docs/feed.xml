@@ -5,7 +5,7 @@
   <subtitle>Local first, then remote roles open to Florida. Newest finds first.</subtitle>
   <link href="https://en-ignoto.github.io/IT-Searcher/feed.xml" rel="self"/>
   <link href="https://en-ignoto.github.io/IT-Searcher/"/>
-  <updated>2026-12-01T23:14:44Z</updated>
+  <updated>2026-12-02T03:51:41Z</updated>
   <author><name>IT Searcher</name><uri>https://github.com/EN-Ignoto/IT-Searcher</uri></author>
   <entry>
     <id>urn:it-searcher:ashby:roadrunner:1369ed3e-3b59-44c0-98cf-a61d093100a3</id>
@@ -176,14 +176,6 @@
     <summary>Remote (US), United States · Not stated · Beginner-friendly · No years of experience stated · status: closed</summary>
   </entry>
   <entry>
-    <id>urn:it-searcher:smartrecruiters:Carlisle:3743990016919585</id>
-    <title>[Remote] IT Analyst - SAP BTP - CCM — Carlisle Companies</title>
-    <link href="https://jobs.smartrecruiters.com/Carlisle/3743990016919585"/>
-    <updated>2026-11-18T01:28:31Z</updated>
-    <category term="Remote"/>
-    <summary>Remote, U.S.A, , United States (Remote) · Not stated · Beginner-friendly · None required — 3 years preferred</summary>
-  </entry>
-  <entry>
     <id>urn:it-searcher:workable:bask-health-1:0F7C20F77C</id>
     <title>[Remote] Technical Support Intern — Bask Health</title>
     <link href="https://apply.workable.com/bask-health-1/j/0F7C20F77C/"/>
@@ -240,14 +232,6 @@
     <summary>Remote · Not stated · Beginner-friendly · No years of experience stated · Remote region not stated</summary>
   </entry>
   <entry>
-    <id>urn:it-searcher:greenhouse:gleanwork:4735026005</id>
-    <title>[Remote] Designated Technical Support Engineer - Central/East — Glean</title>
-    <link href="https://job-boards.greenhouse.io/gleanwork/jobs/4735026005"/>
-    <updated>2026-11-12T09:25:22Z</updated>
-    <category term="Remote"/>
-    <summary>Remote - US · Not stated · Stretch · No years of experience stated · No experience stated, but this title usually expects some</summary>
-  </entry>
-  <entry>
     <id>urn:it-searcher:greenhouse:oneimaging:4484490009</id>
     <title>[Remote] Cloud Systems Administrator — OneImaging</title>
     <link href="https://job-boards.greenhouse.io/oneimaging/jobs/4484490009"/>
@@ -270,22 +254,6 @@
     <updated>2026-11-12T09:25:22Z</updated>
     <category term="Nearby"/>
     <summary>Cape Canaveral, Florida, United States · 49 mi · Not stated · Stretch · 1 year required · Clearance must be obtainable · Mentions Security+/Network+</summary>
-  </entry>
-  <entry>
-    <id>urn:it-searcher:greenhouse:sironamedical:4731579005</id>
-    <title>[Remote] Application Support Specialist - Overnight M-F — Sirona Medical</title>
-    <link href="https://job-boards.greenhouse.io/sironamedical/jobs/4731579005"/>
-    <updated>2026-11-12T09:25:22Z</updated>
-    <category term="Remote"/>
-    <summary>Remote · Not stated · Beginner-friendly · No years of experience stated · Asks 3 years customer-service-type experience · Remote region not stated</summary>
-  </entry>
-  <entry>
-    <id>urn:it-searcher:greenhouse:togetherai:5202015007</id>
-    <title>[Remote] Technical Support Engineer (GPU Clusters) - US Weekends — Together AI</title>
-    <link href="https://job-boards.greenhouse.io/togetherai/jobs/5202015007"/>
-    <updated>2026-11-12T09:25:22Z</updated>
-    <category term="Remote"/>
-    <summary>Remote · Full-time · Stretch · No years of experience stated · No experience stated, but this title usually expects some · Asks 1 year customer-service-type experience · Shift work mentioned: weekend shift · Remote region not stated</summary>
   </entry>
   <entry>
     <id>urn:it-searcher:lever:versapay:764d379d-7cd8-4cf4-8066-377d99f1d220</id>

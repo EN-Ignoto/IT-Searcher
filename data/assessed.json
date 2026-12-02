@@ -1060,6 +1060,28 @@
   "title": "Cloud Support Engineer",
   "v": 5
  },
+ "greenhouse:assetliving:6277549004": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-02T12:51:49-05:00",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-02T18:09:03Z",
+  "location": "Remote",
+  "seen": "2026-12-02",
+  "title": "Customer Support Specialist",
+  "v": 5
+ },
  "greenhouse:avidxchangeinc:5283540007": {
   "a": {
    "category": "IT Support / Technician",
@@ -3216,6 +3238,28 @@
   "title": "Field Service Technician II",
   "v": 5
  },
+ "nlx:kissimmee-fl:1EDA47BDDFFE429F95081E1765018C4B": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 38.8,
+   "notes": [],
+   "posted_at": "2026-12-02T04:06:36Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Nearby",
+   "verdict": "reject"
+  },
+  "at": "2026-12-02T18:09:03Z",
+  "location": "Lakeland, FL",
+  "seen": "2026-12-02",
+  "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
+  "v": 5
+ },
  "nlx:kissimmee-fl:209929B0D251439F9B6FD89E1BE95D97": {
   "a": {
    "category": "Systems / Infrastructure",
@@ -3746,6 +3790,50 @@
   "title": "IT Onsite Technical Support",
   "v": 5
  },
+ "nlx:kissimmee-fl:5C34786F2A204F118C9352315C69C8F4": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 10.6,
+   "notes": [],
+   "posted_at": "2026-12-02T04:06:37Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-02T18:09:03Z",
+  "location": "Lake Buena Vista, FL",
+  "seen": "2026-12-02",
+  "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
+  "v": 5
+ },
+ "nlx:kissimmee-fl:60983CF860CB4643B01A08FACEBB0D46": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 44.4,
+   "notes": [],
+   "posted_at": "2026-12-02T04:06:38Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Nearby",
+   "verdict": "reject"
+  },
+  "at": "2026-12-02T18:09:03Z",
+  "location": "Merritt Island, FL",
+  "seen": "2026-12-02",
+  "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
+  "v": 5
+ },
  "nlx:kissimmee-fl:63769345ACA74E34A598FE4171C15D52": {
   "a": {
    "category": "Help Desk / Service Desk",
@@ -3904,6 +3992,28 @@
   "title": "Fiduciary Support Specialist II",
   "v": 5
  },
+ "nlx:kissimmee-fl:6C20E9F66111424E9F28E6738478B841": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Part-time",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 16.7,
+   "notes": [],
+   "posted_at": "2026-09-16T05:09:11Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-02T18:09:03Z",
+  "location": "Orlando, FL",
+  "seen": "2026-12-02",
+  "title": "Support Engineer 1",
+  "v": 5
+ },
  "nlx:kissimmee-fl:6EA04156FE2B4A549D5EFEA1D56ABC63": {
   "a": {
    "category": "IT Support / Technician",
@@ -4034,6 +4144,28 @@
   "location": "Orlando, FL",
   "seen": "2026-11-12",
   "title": "Service Technician",
+  "v": 5
+ },
+ "nlx:kissimmee-fl:76EB0C31315C42D6BF879B59424A1836": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 36.6,
+   "notes": [],
+   "posted_at": "2026-12-02T04:06:38Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Nearby",
+   "verdict": "reject"
+  },
+  "at": "2026-12-02T18:09:03Z",
+  "location": "Howey In The Hills, FL",
+  "seen": "2026-12-02",
+  "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 5
  },
  "nlx:kissimmee-fl:772DA1F2EA89416E9A6FEB0B8F440956": {
@@ -4280,6 +4412,28 @@
   "title": "Field Service Technician",
   "v": 5
  },
+ "nlx:kissimmee-fl:804AB654DE1C4971BFD9FB5ACA2D386B": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 45.4,
+   "notes": [],
+   "posted_at": "2026-12-02T04:06:40Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Nearby",
+   "verdict": "reject"
+  },
+  "at": "2026-12-02T18:09:03Z",
+  "location": "Leesburg, FL",
+  "seen": "2026-12-02",
+  "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
+  "v": 5
+ },
  "nlx:kissimmee-fl:81401A2E56A242D6B8DCB17FBBAA076C": {
   "a": {
    "category": "IT Support / Technician",
@@ -4344,6 +4498,28 @@
   "location": "Orlando, FL",
   "seen": "2026-12-02",
   "title": "System Administrator",
+  "v": 5
+ },
+ "nlx:kissimmee-fl:94A67BBB3B7A4E96BC74DA0B7C469272": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "beginner",
+   "miles": 16.7,
+   "notes": [],
+   "posted_at": "2026-12-02T05:40:30Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Local",
+   "verdict": "keep"
+  },
+  "at": "2026-12-02T18:09:03Z",
+  "location": "Orlando, FL",
+  "seen": "2026-12-02",
+  "title": "Field Service Technician",
   "v": 5
  },
  "nlx:kissimmee-fl:981A8B9398FA460BB894DEF12A4839BC": {
@@ -4567,6 +4743,28 @@
   "location": "Orlando, FL",
   "seen": "2026-12-02",
   "title": "Wholesale Payments Dedicated Support Specialist",
+  "v": 5
+ },
+ "nlx:kissimmee-fl:A8A7900D9A9D40D5AB75B523E554E93B": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 26.3,
+   "notes": [],
+   "posted_at": "2026-12-02T04:06:39Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-02T18:09:03Z",
+  "location": "Winter Haven, FL",
+  "seen": "2026-12-02",
+  "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 5
  },
  "nlx:kissimmee-fl:AC631FAB33674EE09C541B3099744405": {
@@ -5049,6 +5247,52 @@
   "title": "Support Engineer",
   "v": 5
  },
+ "nlx:kissimmee-fl:E64FBD5562AE428EBB036172BBBF6117": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 40.5,
+   "notes": [],
+   "posted_at": "2026-12-02T04:06:40Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Nearby",
+   "verdict": "reject"
+  },
+  "at": "2026-12-02T18:09:03Z",
+  "location": "Tavares, FL",
+  "seen": "2026-12-02",
+  "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
+  "v": 5
+ },
+ "nlx:kissimmee-fl:E7870E6DA7F84A3F886D0148E71F9E53": {
+  "a": {
+   "category": "Security (entry)",
+   "employment": "Not stated",
+   "evidence": "+ Bachelor’s degree with **8+ years of related experience** Additional experience may be considered in lieu of a degree.",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 16.7,
+   "notes": [
+    "Clearance must be obtainable"
+   ],
+   "posted_at": "2026-12-02T05:10:37Z",
+   "posted_at_source": null,
+   "reason": "requires-8-years-experience",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-02T18:09:03Z",
+  "location": "Orlando, FL",
+  "seen": "2026-12-02",
+  "title": "Cybersecurity Analyst",
+  "v": 5
+ },
  "nlx:kissimmee-fl:E91566FD83AA4242898EC40B43092358": {
   "a": {
    "category": "IT Support / Technician",
@@ -5061,14 +5305,14 @@
    "posted_at": "2026-11-25T06:13:12Z",
    "posted_at_source": null,
    "reason": "not-it-role",
-   "remote": false,
+   "remote": true,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-11-25T22:25:28Z",
+  "at": "2026-12-02T18:09:03Z",
   "location": "Saint Cloud, FL",
   "seen": "2026-12-02",
-  "title": "Large Vessel Support Specialist",
+  "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 5
  },
  "nlx:kissimmee-fl:EA55476DA3414D75B953297E4E27EA3B": {
@@ -5379,6 +5623,30 @@
   "location": "Remote (US), United States",
   "seen": "2026-11-19",
   "title": "Technical Support Specialist",
+  "v": 5
+ },
+ "oracle:eeho.fa.us2.oraclecloud.com:342282": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Part-time",
+   "evidence": "3+ years of experience in customer support, technical support, IT services, or healthcare industry",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 17.1,
+   "notes": [
+    "Clearance must be obtainable"
+   ],
+   "posted_at": "2026-12-02",
+   "posted_at_source": null,
+   "reason": "requires-3-years-experience",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-02T18:09:03Z",
+  "location": "Kansas City, MO, United States; Nashville, TN, United States; Orlando, FL, United States",
+  "seen": "2026-12-02",
+  "title": "Support Engineer",
   "v": 5
  },
  "oracle:eeho.fa.us2.oraclecloud.com:342496": {
@@ -5715,7 +5983,7 @@
    "section": "Local",
    "verdict": "keep"
   },
-  "at": "2026-12-02T03:41:27Z",
+  "at": "2026-12-02T18:09:03Z",
   "location": "Orlando, FL (West Campus)",
   "seen": "2026-12-02",
   "title": "Specialist, Technical Support",
@@ -6654,7 +6922,7 @@
   },
   "at": "2026-11-22T07:34:48Z",
   "location": "Orlando - FL",
-  "seen": "2026-12-01",
+  "seen": "2026-12-02",
   "title": "Community Crisis Support Specialist (OPD)",
   "v": 5
  },
@@ -6974,22 +7242,22 @@
  "workday:jdpa:/job/Remote-USA/Customer-Support-Specialist_R-100580": {
   "a": {
    "category": "IT Support / Technician",
-   "employment": "Not stated",
+   "employment": "Full-time",
    "evidence": "",
    "experience": "",
    "fit": "beginner",
    "miles": null,
    "notes": [],
    "posted_at": "2026-11-25T00:00:00Z",
-   "posted_at_source": "relative_derived",
-   "reason": "unconfirmed-it-role",
+   "posted_at_source": "date_only",
+   "reason": "not-it-role",
    "remote": true,
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-11-26T11:29:45Z",
+  "at": "2026-12-02T18:09:03Z",
   "location": "Remote USA",
-  "seen": "2026-11-26",
+  "seen": "2026-12-02",
   "title": "Customer Support Specialist",
   "v": 5
  },

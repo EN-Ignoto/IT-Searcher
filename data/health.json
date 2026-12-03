@@ -35,13 +35,13 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/brightstar-ai?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/e"
   },
   "ashby:browserbase": {
-    "consecutive_failures": 9,
-    "last_attempt_at": "2026-11-29T21:00:31Z",
+    "consecutive_failures": 10,
+    "last_attempt_at": "2026-12-03T08:31:32Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/browserbase?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-"
   },
   "ashby:c898d712-c4ab-4157-954a-5df226a781e2": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-02T18:20:03Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-03T08:31:32Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/c898d712-c4ab-4157-954a-5df226a781e2?includeCompensation=true'\nFor more information check: https://"
   },
   "ashby:candidate": {
@@ -70,8 +70,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/conductorone?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en"
   },
   "ashby:cursor": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-02T18:20:03Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-03T08:31:32Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:dosespot": {
@@ -105,8 +105,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/fanvue?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:firetiger": {
-    "consecutive_failures": 15,
-    "last_attempt_at": "2026-11-29T21:00:31Z",
+    "consecutive_failures": 16,
+    "last_attempt_at": "2026-12-03T08:31:32Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/firetiger?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   "ashby:flagright": {
@@ -224,6 +224,11 @@
     "last_attempt_at": "2026-12-02T03:51:41Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/levels?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
+  "ashby:limble": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-03T08:31:32Z",
+    "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/limble?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
+  },
   "ashby:lindy": {
     "consecutive_failures": 41,
     "last_attempt_at": "2026-12-02T03:51:41Z",
@@ -270,8 +275,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/mentis?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:mintmcp": {
-    "consecutive_failures": 16,
-    "last_attempt_at": "2026-11-29T21:00:31Z",
+    "consecutive_failures": 17,
+    "last_attempt_at": "2026-12-03T08:31:32Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/mintmcp?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "ashby:mistral": {
@@ -484,11 +489,6 @@
     "last_attempt_at": "2026-12-01T03:26:29Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/amplitude/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
-  "greenhouse:andurilindustries": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-02T18:20:03Z",
-    "last_error": "ReadTimeout: "
-  },
   "greenhouse:aperaaiinc": {
     "consecutive_failures": 7,
     "last_attempt_at": "2026-12-01T03:26:29Z",
@@ -660,8 +660,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/instabase/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:iterable": {
-    "consecutive_failures": 11,
-    "last_attempt_at": "2026-11-29T21:00:31Z",
+    "consecutive_failures": 12,
+    "last_attempt_at": "2026-12-03T08:31:32Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/iterable/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40"
   },
   "greenhouse:liveviewtechnologiesinc": {
@@ -774,6 +774,11 @@
     "last_attempt_at": "2026-12-02T03:51:41Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/seamlessai/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/"
   },
+  "greenhouse:shein": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-03T08:31:32Z",
+    "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/shein/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  },
   "greenhouse:shyftsolutionsllc": {
     "consecutive_failures": 41,
     "last_attempt_at": "2026-12-02T03:51:41Z",
@@ -783,11 +788,6 @@
     "consecutive_failures": 34,
     "last_attempt_at": "2026-12-02T03:51:41Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/sixthstreet/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
-  },
-  "greenhouse:spacex": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-02T18:20:03Z",
-    "last_error": "ReadTimeout: "
   },
   "greenhouse:spotonproduct": {
     "consecutive_failures": 41,
@@ -855,8 +855,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/withumsmithbrown/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "greenhouse:xai": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-02T18:20:03Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-03T08:31:32Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/xai/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "icims:administrators-ocps": {
@@ -920,8 +920,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/bestegg?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:beta": {
-    "consecutive_failures": 13,
-    "last_attempt_at": "2026-11-29T21:00:31Z",
+    "consecutive_failures": 14,
+    "last_attempt_at": "2026-12-03T08:31:32Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/beta?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:butcherbox": {
@@ -1005,8 +1005,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/mbrdna?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:mistral": {
-    "consecutive_failures": 13,
-    "last_attempt_at": "2026-11-29T21:00:31Z",
+    "consecutive_failures": 14,
+    "last_attempt_at": "2026-12-03T08:31:32Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/mistral?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:njstateofficeofinnovation": {
@@ -1035,8 +1035,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/quantumworkplace?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "lever:regal": {
-    "consecutive_failures": 17,
-    "last_attempt_at": "2026-11-29T21:00:31Z",
+    "consecutive_failures": 18,
+    "last_attempt_at": "2026-12-03T08:31:32Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/regal?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:regalvoice": {
@@ -1125,13 +1125,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "oracle:fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com:cx_1002": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-02T18:20:03Z",
-    "last_error": "pagination-stalled"
-  },
-  "oracle:hcbo.fa.us2.oraclecloud.com:cx_1": {
     "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-02T18:20:03Z",
+    "last_attempt_at": "2026-12-03T08:31:32Z",
     "last_error": "pagination-stalled"
   },
   "paradox:osceolaschools": {

@@ -5,8 +5,16 @@
   <subtitle>Local first, then remote roles open to Florida. Newest finds first.</subtitle>
   <link href="https://en-ignoto.github.io/IT-Searcher/feed.xml" rel="self"/>
   <link href="https://en-ignoto.github.io/IT-Searcher/"/>
-  <updated>2026-12-03T08:31:32Z</updated>
+  <updated>2026-12-03T20:06:41Z</updated>
   <author><name>IT Searcher</name><uri>https://github.com/EN-Ignoto/IT-Searcher</uri></author>
+  <entry>
+    <id>urn:it-searcher:ashby:handshake:e9507060-81b9-44e2-b98e-c6dcf4c4c77b</id>
+    <title>[Remote] Support Specialist, Contract — Handshake</title>
+    <link href="https://jobs.ashbyhq.com/handshake/e9507060-81b9-44e2-b98e-c6dcf4c4c77b"/>
+    <updated>2026-12-03T20:06:41Z</updated>
+    <category term="Remote"/>
+    <summary>Remote (USA) · Temporary / contract · Beginner-friendly · No years of experience stated</summary>
+  </entry>
   <entry>
     <id>urn:it-searcher:nlx:kissimmee-fl:566ECFE8AA7640CE84A7D37C5AE541BC</id>
     <title>[Local] Technical Support Analyst I (Bilingual English / Spanish) — ADP</title>
@@ -163,9 +171,9 @@
     <id>urn:it-searcher:greenhouse:natera:6266803004</id>
     <title>[Remote] IT Helpdesk Specialist 2 — Natera</title>
     <link href="https://job-boards.greenhouse.io/natera/jobs/6266803004"/>
-    <updated>2026-11-20T22:41:31Z</updated>
+    <updated>2026-11-20T07:11:58Z</updated>
     <category term="Remote"/>
-    <summary>US Remote · Not stated · Stretch · No years of experience stated · Level II title · status: closed</summary>
+    <summary>US Remote · Not stated · Stretch · No years of experience stated · Level II title</summary>
   </entry>
   <entry>
     <id>urn:it-searcher:neogov:clermontfl:4984675</id>
@@ -182,14 +190,6 @@
     <updated>2026-11-20T07:11:58Z</updated>
     <category term="Remote"/>
     <summary>Remote (United States) · Not stated · Check requirements · Posting text unavailable — check requirements</summary>
-  </entry>
-  <entry>
-    <id>urn:it-searcher:oracle:edix.fa.us2.oraclecloud.com:9000</id>
-    <title>[Remote] Technical Support Specialist — Corsair</title>
-    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9000"/>
-    <updated>2026-11-20T16:07:06Z</updated>
-    <category term="Remote"/>
-    <summary>Remote (US), United States · Not stated · Beginner-friendly · No years of experience stated · status: closed</summary>
   </entry>
   <entry>
     <id>urn:it-searcher:workable:bask-health-1:0F7C20F77C</id>

@@ -338,6 +338,28 @@
   "title": "Security Systems Administrator",
   "v": 5
  },
+ "ashby:handshake:e9507060-81b9-44e2-b98e-c6dcf4c4c77b": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Temporary / contract",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-03T15:24:17.659+00:00",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": true,
+   "section": "Remote",
+   "verdict": "keep"
+  },
+  "at": "2026-12-03T19:56:03Z",
+  "location": "Remote (USA)",
+  "seen": "2026-12-03",
+  "title": "Support Specialist, Contract",
+  "v": 5
+ },
  "ashby:horizon3ai:28bb7a90-e106-424b-92e9-627e6ca843ee": {
   "a": {
    "category": "IT Support / Technician",
@@ -2036,7 +2058,7 @@
   },
   "at": "2026-11-20T07:00:28Z",
   "location": "US Remote",
-  "seen": "2026-11-20",
+  "seen": "2026-12-03",
   "title": "IT Helpdesk Specialist 2",
   "v": 5
  },
@@ -2154,6 +2176,28 @@
   "location": "Remote",
   "seen": "2026-12-03",
   "title": "Operations Analyst, Plan Loading",
+  "v": 5
+ },
+ "greenhouse:pathward:6275603004": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-03T10:44:36-05:00",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-03T19:56:03Z",
+  "location": "Remote",
+  "seen": "2026-12-03",
+  "title": "Credit Support Specialist II",
   "v": 5
  },
  "greenhouse:precisionaq:6249837004": {
@@ -2533,6 +2577,28 @@
   "title": "IT Network Infrastructure Specialist",
   "v": 5
  },
+ "greenhouse:spacex:8970044002": {
+  "a": {
+   "category": "Systems / Infrastructure",
+   "employment": "Not stated",
+   "evidence": "<li>3 years of experience in Linux/Unix administration, including recent versions of Debian, Solaris (10+), and Ubuntu.</li>",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 49.4,
+   "notes": [],
+   "posted_at": "2026-12-03T13:25:33-05:00",
+   "posted_at_source": null,
+   "reason": "requires-3-years-experience",
+   "remote": false,
+   "section": "Nearby",
+   "verdict": "reject"
+  },
+  "at": "2026-12-03T19:56:03Z",
+  "location": "Cape Canaveral, FL",
+  "seen": "2026-12-03",
+  "title": "IT Systems Administrator",
+  "v": 5
+ },
  "greenhouse:spycloud:8221778003": {
   "a": {
    "category": "IT Support / Technician",
@@ -2895,6 +2961,50 @@
   "location": "USA, Remote",
   "seen": "2026-11-23",
   "title": "Customer Support Engineer",
+  "v": 5
+ },
+ "lever:infraservices:1f3280ba-136b-4328-8e78-b3d989f8c770": {
+  "a": {
+   "category": "Systems / Infrastructure",
+   "employment": "Not stated",
+   "evidence": "Two to five years of experience in data center installation, structured cablings, or telecommunications deployment",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-09-16T16:06:27Z",
+   "posted_at_source": null,
+   "reason": "requires-2-years-experience",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-03T19:56:03Z",
+  "location": "Remote",
+  "seen": "2026-12-03",
+  "title": "Data Center Technician II",
+  "v": 5
+ },
+ "lever:infraservices:97b6009f-2ba2-40bb-b15b-6701b50d6be9": {
+  "a": {
+   "category": "Systems / Infrastructure",
+   "employment": "Not stated",
+   "evidence": "Two to five years of experience in data center installation, structured cablings, or telecommunications deployment",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-03T13:51:34Z",
+   "posted_at_source": null,
+   "reason": "requires-2-years-experience",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-03T19:56:03Z",
+  "location": "Remote",
+  "seen": "2026-12-03",
+  "title": "Data Center Technician II",
   "v": 5
  },
  "lever:makpar:03d7f17e-0b63-4c7d-bbb5-3d2fc7b342b1": {
@@ -6119,7 +6229,7 @@
    "section": "Local",
    "verdict": "keep"
   },
-  "at": "2026-12-03T08:21:53Z",
+  "at": "2026-12-03T19:56:03Z",
   "location": "Orlando, FL (West Campus)",
   "seen": "2026-12-03",
   "title": "Specialist, Technical Support",
@@ -6720,7 +6830,7 @@
   },
   "at": "2026-11-17T08:34:06Z",
   "location": "United States (Remote)",
-  "seen": "2026-12-02",
+  "seen": "2026-12-03",
   "title": "Junior Revenue Operations Analyst",
   "v": 5
  },

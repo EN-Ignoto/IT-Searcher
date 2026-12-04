@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03T20:06:41Z",
- "data_as_of": "2026-12-03T20:06:41Z",
- "rendered_at": "2026-12-03T20:06:41Z",
+ "generated_at": "2026-12-04T08:23:03Z",
+ "data_as_of": "2026-12-04T08:23:03Z",
+ "rendered_at": "2026-12-04T08:23:04Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 43,
+ "count": 44,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:566ECFE8AA7640CE84A7D37C5AE541BC",
@@ -327,6 +327,48 @@
    "source": "greenhouse"
   },
   {
+   "id": "ashby:tonal:8770237d-f7e9-4dfe-b45f-3acc1d5f1043",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "Customer Support Specialist, B2B and Healthcare",
+   "company": "Tonal",
+   "location": "US, Remote",
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "fit": "beginner",
+   "experience": "Entry-level / no experience required",
+   "evidence": "s procedures when handling healthcare customer information (training provided).\n - Document every interaction, decision and resolution in",
+   "notes": [],
+   "url": "https://jobs.ashbyhq.com/tonal/8770237d-f7e9-4dfe-b45f-3acc1d5f1043",
+   "posted_at": "2026-12-03T20:33:31.325+00:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-04T08:23:03Z",
+   "salary": "$55K – $65K • Offers Equity",
+   "source": "ashby"
+  },
+  {
+   "id": "ashby:iterable:a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "Technical Support Engineer - Mobile",
+   "company": "Iterable",
+   "location": "REMOTE - US",
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "fit": "stretch",
+   "experience": "1 year required",
+   "evidence": "1–3 years of experience in a technical support engineering, mobile support, or solutions engineering role.",
+   "notes": [],
+   "url": "https://jobs.ashbyhq.com/iterable/a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca",
+   "posted_at": "2026-12-03T22:33:20.223+00:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-04T08:23:03Z",
+   "salary": "$80K – $110K • Offers Equity • Offers Bonus • The listed salary range is the US annual cash compensation for this role and includes annual base salary and target variable pay (actual payout is subject to the percentage attainment of specific sales goals). The total compensation package also includes equity and a range of benefits, including medical, dental, vision, and financial. In addition, we offer perks such as generous stipends for health & fitness and learning & development.",
+   "source": "ashby"
+  },
+  {
    "id": "ashby:handshake:e9507060-81b9-44e2-b98e-c6dcf4c4c77b",
    "section": "Remote",
    "miles": null,
@@ -463,29 +505,6 @@
    "first_seen_at": "2026-11-20T07:11:58Z",
    "salary": null,
    "source": "rippling"
-  },
-  {
-   "id": "greenhouse:natera:6266803004",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "IT Helpdesk Specialist 2",
-   "company": "Natera",
-   "location": "US Remote",
-   "category": "Help Desk / Service Desk",
-   "employment": "Not stated",
-   "fit": "stretch",
-   "experience": "No years of experience stated",
-   "evidence": "",
-   "notes": [
-    "Level II title"
-   ],
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6266803004",
-   "posted_at": "2026-11-19T16:43:21-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-20T07:11:58Z",
-   "salary": null,
-   "source": "greenhouse"
   },
   {
    "id": "workday:merative:/job/Remote--United-States/Technical-Support-Engineer--Healthcare_JR01756",

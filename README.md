@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 04, 2026 10:14 UTC · 44 open roles: 9 local, 5 nearby, 30 remote._
+_Data as of Dec 04, 2026 19:34 UTC · 47 open roles: 11 local, 5 nearby, 31 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -16,12 +16,14 @@ Someone starting in IT: Network+ and Security+, customer-service experience, stu
 - **Stretch**: about a year is required, a requirement may be met by education or certifications, or the title is a level II.
 - **Check requirements**: the posting text could not be read; open it before applying.
 
-## Local (9)
+## Local (11)
 
 _Within 30 miles of Kissimmee._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
+| 🆕 [Field Service Support Engineer 2](https://jobs.smartrecruiters.com/Intuitive/744000165308269) | Intuitive Surgical | Orlando, FL, United States (Remote) · 17 mi | Not stated | Stretch | None required — 1 year preferred · Level II title; Shift work mentioned: second shift | Dec 4 |
+| 🆕 [AIT Associate IT Service Desk Analyst](https://dejobs.org/altamonte-springs-fl/ait-associate-it-service-desk-analyst/DB139D4579824AD9A7B279EAF9513BD7/job/) | AdventHealth | Altamonte Springs, FL · 26 mi | Full-time | Beginner-friendly | None required — 3 years preferred · Mentions Security+/Network+ | Dec 4 |
 | 🆕 [Technical Support Analyst I (Bilingual English / Spanish)](https://dejobs.org/maitland-fl/technical-support-analyst-i-bilingual-english-spanish/566ECFE8AA7640CE84A7D37C5AE541BC/job/) | ADP | Maitland, FL · 23 mi | Not stated | Beginner-friendly | No years of experience stated · Asks 1 year customer-service-type experience | Dec 3 |
 | 🆕 [Field Service Technician](https://dejobs.org/orlando-fl/field-service-technician/94A67BBB3B7A4E96BC74DA0B7C469272/job/) | Xylem | Orlando, FL · 17 mi | Not stated | Beginner-friendly | No years of experience stated | Dec 2 |
 | [Specialist, Technical Support](https://valenciacollege.peopleadmin.com/postings/44403) | Valencia College | Orlando, FL (West Campus) · 17 mi | Part-time | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Nov 30 |
@@ -44,12 +46,13 @@ _30 to 50 miles from Kissimmee._
 | [Systems Administrator](https://dejobs.org/melbourne-fl/systems-administrator/BA38F247D143423F9128A685CDE65234/job/) | V2X | Melbourne, FL · 48 mi | Not stated | Stretch | None required — 5 years preferred · Clearance must be obtainable; No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 3 |
 | [IT Associate I](https://boards.greenhouse.io/relativity/jobs/8910062002?gh_jid=8910062002) | Relativity Space | Cape Canaveral, Florida, United States · 49 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Mentions Security+/Network+ | Oct 23 |
 
-## Remote (30)
+## Remote (31)
 
 _Remote, and open to Florida residents._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
+| 🆕 [AI & Technology Support Intern (Job 1552)](https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007) | DLH | United States - Remote | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 4 |
 | 🆕 [Customer Support Specialist, B2B and Healthcare](https://jobs.ashbyhq.com/tonal/8770237d-f7e9-4dfe-b45f-3acc1d5f1043) | Tonal | US, Remote | Not stated | Beginner-friendly | Entry-level / no experience required | Dec 3 |
 | 🆕 [Technical Support Engineer - Mobile](https://jobs.ashbyhq.com/iterable/a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca) | Iterable | REMOTE - US | Not stated | Stretch | 1 year required | Dec 3 |
 | 🆕 [Support Specialist, Contract](https://jobs.ashbyhq.com/handshake/e9507060-81b9-44e2-b98e-c6dcf4c4c77b) | Handshake | Remote (USA) | Temporary / contract | Beginner-friendly | No years of experience stated | Dec 3 |

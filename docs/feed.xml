@@ -5,8 +5,32 @@
   <subtitle>Local first, then remote roles open to Florida. Newest finds first.</subtitle>
   <link href="https://en-ignoto.github.io/IT-Searcher/feed.xml" rel="self"/>
   <link href="https://en-ignoto.github.io/IT-Searcher/"/>
-  <updated>2026-12-04T10:14:56Z</updated>
+  <updated>2026-12-04T19:34:04Z</updated>
   <author><name>IT Searcher</name><uri>https://github.com/EN-Ignoto/IT-Searcher</uri></author>
+  <entry>
+    <id>urn:it-searcher:nlx:kissimmee-fl:DB139D4579824AD9A7B279EAF9513BD7</id>
+    <title>[Local] AIT Associate IT Service Desk Analyst — AdventHealth</title>
+    <link href="https://dejobs.org/altamonte-springs-fl/ait-associate-it-service-desk-analyst/DB139D4579824AD9A7B279EAF9513BD7/job/"/>
+    <updated>2026-12-04T19:34:04Z</updated>
+    <category term="Local"/>
+    <summary>Altamonte Springs, FL · 26 mi · Full-time · Beginner-friendly · None required — 3 years preferred · Mentions Security+/Network+</summary>
+  </entry>
+  <entry>
+    <id>urn:it-searcher:greenhouse:dlhcorporation:5316431007</id>
+    <title>[Remote] AI &amp; Technology Support Intern (Job 1552) — DLH</title>
+    <link href="https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007"/>
+    <updated>2026-12-04T19:34:04Z</updated>
+    <category term="Remote"/>
+    <summary>United States - Remote · Internship · Beginner-friendly · Internship — no experience requirement stated</summary>
+  </entry>
+  <entry>
+    <id>urn:it-searcher:smartrecruiters:Intuitive:744000165308269</id>
+    <title>[Local] Field Service Support Engineer 2 — Intuitive Surgical</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000165308269"/>
+    <updated>2026-12-04T19:34:04Z</updated>
+    <category term="Local"/>
+    <summary>Orlando, FL, United States (Remote) · 17 mi · Not stated · Stretch · None required — 1 year preferred · Level II title · Shift work mentioned: second shift</summary>
+  </entry>
   <entry>
     <id>urn:it-searcher:ashby:iterable:a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca</id>
     <title>[Remote] Technical Support Engineer - Mobile — Iterable</title>

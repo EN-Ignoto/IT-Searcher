@@ -1043,14 +1043,14 @@
    "fit": "beginner",
    "miles": null,
    "notes": [],
-   "posted_at": "2026-11-20T17:29:40.416Z",
+   "posted_at": "2026-12-04T16:55:51.727Z",
    "posted_at_source": null,
    "reason": "unconfirmed-it-role",
    "remote": true,
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-03T08:21:53Z",
+  "at": "2026-12-04T19:24:52Z",
   "location": "Tampa, FL",
   "seen": "2026-12-04",
   "title": "EHRM Ops Support Analyst (Remote Opportunity)",
@@ -1515,6 +1515,28 @@
   "location": "United States - Remote",
   "seen": "2026-11-18",
   "title": "Technical IT Support Specialist - Staff",
+  "v": 5
+ },
+ "greenhouse:dlhcorporation:5316431007": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Internship",
+   "evidence": "",
+   "experience": "Internship — no experience requirement stated",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-04T13:17:13-05:00",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": true,
+   "section": "Remote",
+   "verdict": "keep"
+  },
+  "at": "2026-12-04T19:24:52Z",
+  "location": "United States - Remote",
+  "seen": "2026-12-04",
+  "title": "AI & Technology Support Intern (Job 1552)",
   "v": 5
  },
  "greenhouse:doordashusa:8267987": {
@@ -3181,7 +3203,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-03T08:21:53Z",
+  "at": "2026-12-04T19:24:52Z",
   "location": "Remote",
   "seen": "2026-12-04",
   "title": "Application Systems Analyst II",
@@ -5463,6 +5485,30 @@
   "title": "Field Service Technician",
   "v": 5
  },
+ "nlx:kissimmee-fl:DB139D4579824AD9A7B279EAF9513BD7": {
+  "a": {
+   "category": "Help Desk / Service Desk",
+   "employment": "Full-time",
+   "evidence": "+ 3+ years of experience in related field",
+   "experience": "None required — 3 years preferred",
+   "fit": "beginner",
+   "miles": 25.8,
+   "notes": [
+    "Mentions Security+/Network+"
+   ],
+   "posted_at": "2026-12-04T16:56:57Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Local",
+   "verdict": "keep"
+  },
+  "at": "2026-12-04T19:24:52Z",
+  "location": "Altamonte Springs, FL",
+  "seen": "2026-12-04",
+  "title": "AIT Associate IT Service Desk Analyst",
+  "v": 5
+ },
  "nlx:kissimmee-fl:DDAEB1EA359745DE949E6EA4A0B0F453": {
   "a": {
    "category": "IT Support / Technician",
@@ -6339,7 +6385,7 @@
    "section": "Local",
    "verdict": "keep"
   },
-  "at": "2026-12-04T10:13:51Z",
+  "at": "2026-12-04T19:24:52Z",
   "location": "Orlando, FL (West Campus)",
   "seen": "2026-12-04",
   "title": "Specialist, Technical Support",
@@ -6408,7 +6454,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-03T08:21:53Z",
+  "at": "2026-12-04T19:24:52Z",
   "location": "Remote (United States)",
   "seen": "2026-12-04",
   "title": "Cyber Analyst",
@@ -6496,7 +6542,7 @@
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-03T08:21:53Z",
+  "at": "2026-12-04T19:24:52Z",
   "location": "Orlando, FL",
   "seen": "2026-12-04",
   "title": "Operations Analyst",
@@ -6518,7 +6564,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-03T08:21:53Z",
+  "at": "2026-12-04T19:24:52Z",
   "location": "Remote (United States)",
   "seen": "2026-12-04",
   "title": "Intermediate Technical Support Analyst",
@@ -6562,7 +6608,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-03T08:21:53Z",
+  "at": "2026-12-04T19:24:52Z",
   "location": "Remote (United States)",
   "seen": "2026-12-04",
   "title": "Support Engineer – Enterprise",
@@ -6590,6 +6636,28 @@
   "title": "Technical Support Specialist",
   "v": 5
  },
+ "rippling:rippling:4edd1242-98ee-4f94-b100-01ff9c9a8a9a": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": null,
+   "posted_at_source": null,
+   "reason": "unconfirmed-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-04T19:24:52Z",
+  "location": "Remote (United States)",
+  "seen": "2026-12-04",
+  "title": "Customer Support Specialist, Docs & Work Auth",
+  "v": 5
+ },
  "rippling:rippling:c86a2631-f926-418b-b4e1-0f48cd0c5b6b": {
   "a": {
    "category": "IT Support / Technician",
@@ -6606,7 +6674,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-03T08:21:53Z",
+  "at": "2026-12-04T19:24:52Z",
   "location": "Remote (United States)",
   "seen": "2026-12-04",
   "title": "Benefits Support Analyst, Missed Enrollments (US)",
@@ -6628,7 +6696,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-03T08:21:53Z",
+  "at": "2026-12-04T19:24:52Z",
   "location": "Remote (United States)",
   "seen": "2026-12-04",
   "title": "Technical Support Specialist, Platform",
@@ -6700,6 +6768,31 @@
   "location": "Remote, UNITED STATES, United States (Hybrid)",
   "seen": "2026-12-04",
   "title": "Radiology System Support Specialist I - DICOM / Linux / Backend",
+  "v": 5
+ },
+ "smartrecruiters:Intuitive:744000165308269": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "1-3 years of Field Service Experience preferred",
+   "experience": "None required — 1 year preferred",
+   "fit": "stretch",
+   "miles": 17.1,
+   "notes": [
+    "Level II title",
+    "Shift work mentioned: second shift"
+   ],
+   "posted_at": "2026-12-04T18:18:59.241Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Local",
+   "verdict": "keep"
+  },
+  "at": "2026-12-04T19:24:52Z",
+  "location": "Orlando, FL, United States (Remote)",
+  "seen": "2026-12-04",
+  "title": "Field Service Support Engineer 2",
   "v": 5
  },
  "smartrecruiters:LinkSolutionsInc:744000152736767": {

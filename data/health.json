@@ -1134,6 +1134,61 @@
     "last_attempt_at": "2026-12-02T03:51:41Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
+  "neogov:casselberry": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-04T10:14:56Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:clermontfl": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-04T10:14:56Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:kissimmeefl": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-04T10:14:56Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:kua": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-04T10:14:56Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:maitland": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-04T10:14:56Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:ocoee": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-04T10:14:56Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:osceola": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-04T10:14:56Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:oviedo": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-04T10:14:56Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:seminolecountyfl": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-04T10:14:56Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:stcloud": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-04T10:14:56Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:winterpark": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-04T10:14:56Z",
+    "last_error": "ConnectTimeout: "
+  },
   "oracle:fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com:cx_1002": {
     "consecutive_failures": 4,
     "last_attempt_at": "2026-12-04T08:23:03Z",

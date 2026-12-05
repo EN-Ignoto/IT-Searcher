@@ -1627,6 +1627,50 @@
   "title": "IT Support Specialist",
   "v": 5
  },
+ "greenhouse:evio:4747846005": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-10-26T17:42:41-04:00",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-05T18:55:28Z",
+  "location": "Remote",
+  "seen": "2026-12-05",
+  "title": "Systems Analyst",
+  "v": 5
+ },
+ "greenhouse:evio:4760465005": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-04T13:15:21-05:00",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-05T18:55:28Z",
+  "location": "Remote, United States",
+  "seen": "2026-12-05",
+  "title": "Product Operations Analyst - Digital Health",
+  "v": 5
+ },
  "greenhouse:expel:8936554002": {
   "a": {
    "category": "Security (entry)",
@@ -6385,7 +6429,7 @@
    "section": "Local",
    "verdict": "keep"
   },
-  "at": "2026-12-05T10:32:40Z",
+  "at": "2026-12-05T18:55:28Z",
   "location": "Orlando, FL (West Campus)",
   "seen": "2026-12-05",
   "title": "Specialist, Technical Support",

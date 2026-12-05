@@ -82,3 +82,4 @@
 {"ts": "2026-12-05T02:03:40Z", "scope": "local", "open": 47, "local": 11, "new": 0, "boards": 15, "ok_rate": 0.133, "secs": 79.9}
 {"ts": "2026-12-05T08:39:42Z", "scope": "full", "open": 46, "local": 10, "new": 0, "boards": 3894, "ok_rate": 0.841, "secs": 536.4}
 {"ts": "2026-12-05T10:33:25Z", "scope": "local", "open": 46, "local": 10, "new": 0, "boards": 15, "ok_rate": 0.867, "secs": 45.9}
+{"ts": "2026-12-05T19:05:19Z", "scope": "full", "open": 45, "local": 10, "new": 0, "boards": 3903, "ok_rate": 0.861, "secs": 590.6}

@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T10:33:25Z",
- "data_as_of": "2026-12-05T10:33:25Z",
- "rendered_at": "2026-12-05T10:33:25Z",
+ "generated_at": "2026-12-05T19:05:19Z",
+ "data_as_of": "2026-12-05T19:05:19Z",
+ "rendered_at": "2026-12-05T19:05:19Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 46,
+ "count": 45,
  "jobs": [
   {
    "id": "smartrecruiters:Intuitive:744000165308269",
@@ -727,27 +727,6 @@
    "first_seen_at": "2026-11-12T09:25:22Z",
    "salary": null,
    "source": "workday"
-  },
-  {
-   "id": "lever:versapay:764d379d-7cd8-4cf4-8066-377d99f1d220",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "Technical Support Specialist",
-   "company": "Versapay",
-   "location": "United States (Remote)",
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "fit": "beginner",
-   "experience": "No years of experience stated",
-   "evidence": "",
-   "notes": [],
-   "url": "https://jobs.lever.co/versapay/764d379d-7cd8-4cf4-8066-377d99f1d220",
-   "posted_at": "2026-11-09T16:47:24Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-12T09:25:22Z",
-   "salary": "70,000–75,000 USD/yr",
-   "source": "lever"
   },
   {
    "id": "workday:zoetis:/job/US-Remote/Diagnostics-Technical-Support-Representative_JR00021901",

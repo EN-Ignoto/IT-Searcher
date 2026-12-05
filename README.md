@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 05, 2026 10:33 UTC · 46 open roles: 10 local, 5 nearby, 31 remote._
+_Data as of Dec 05, 2026 19:05 UTC · 45 open roles: 10 local, 5 nearby, 30 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -25,7 +25,7 @@ _Within 30 miles of Kissimmee._
 | 🆕 [Field Service Support Engineer 2](https://jobs.smartrecruiters.com/Intuitive/744000165308269) | Intuitive Surgical | Orlando, FL, United States (Remote) · 17 mi | Not stated | Stretch | None required — 1 year preferred · Level II title; Shift work mentioned: second shift | Dec 4 |
 | 🆕 [AIT Associate IT Service Desk Analyst](https://dejobs.org/altamonte-springs-fl/ait-associate-it-service-desk-analyst/DB139D4579824AD9A7B279EAF9513BD7/job/) | AdventHealth | Altamonte Springs, FL · 26 mi | Full-time | Beginner-friendly | None required — 3 years preferred · Mentions Security+/Network+ | Dec 4 |
 | 🆕 [Technical Support Analyst I (Bilingual English / Spanish)](https://dejobs.org/maitland-fl/technical-support-analyst-i-bilingual-english-spanish/566ECFE8AA7640CE84A7D37C5AE541BC/job/) | ADP | Maitland, FL · 23 mi | Not stated | Beginner-friendly | No years of experience stated · Asks 1 year customer-service-type experience | Dec 3 |
-| 🆕 [Field Service Technician](https://dejobs.org/orlando-fl/field-service-technician/94A67BBB3B7A4E96BC74DA0B7C469272/job/) | Xylem | Orlando, FL · 17 mi | Not stated | Beginner-friendly | No years of experience stated | Dec 2 |
+| [Field Service Technician](https://dejobs.org/orlando-fl/field-service-technician/94A67BBB3B7A4E96BC74DA0B7C469272/job/) | Xylem | Orlando, FL · 17 mi | Not stated | Beginner-friendly | No years of experience stated | Dec 2 |
 | [Specialist, Technical Support](https://valenciacollege.peopleadmin.com/postings/44403) | Valencia College | Orlando, FL (West Campus) · 17 mi | Part-time | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Nov 30 |
 | [Linux System Administrator](https://dejobs.org/orlando-fl/linux-system-administrator/209929B0D251439F9B6FD89E1BE95D97/job/) | Actalent | Orlando, FL · 17 mi | Temporary / contract | Beginner-friendly | Entry-level / no experience required | Nov 25 |
 | [Network Engineering Intern- Orlando, FL](https://dejobs.org/orlando-fl/network-engineering-intern-orlando-fl/981A8B9398FA460BB894DEF12A4839BC/job/) | Serco | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated · Clearance must be obtainable; Mentions Security+/Network+ | Nov 24 |
@@ -45,7 +45,7 @@ _30 to 50 miles from Kissimmee._
 | [Systems Administrator](https://dejobs.org/melbourne-fl/systems-administrator/BA38F247D143423F9128A685CDE65234/job/) | V2X | Melbourne, FL · 48 mi | Not stated | Stretch | None required — 5 years preferred · Clearance must be obtainable; No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 3 |
 | [IT Associate I](https://boards.greenhouse.io/relativity/jobs/8910062002?gh_jid=8910062002) | Relativity Space | Cape Canaveral, Florida, United States · 49 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Mentions Security+/Network+ | Oct 23 |
 
-## Remote (31)
+## Remote (30)
 
 _Remote, and open to Florida residents._
 
@@ -68,7 +68,6 @@ _Remote, and open to Florida residents._
 | [Associate Systems Administrator - Supply Chain Rapid Response Team](https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/Associate-Systems-Administrator---Supply-Chain-Rapid-Response-Team_R-141717-1) | Ferguson | Remote | Not stated | Stretch | 1 year required · Mentions Security+/Network+; Remote region not stated | Nov 10 |
 | [Technical Support Technician - Tech Apps](https://cpsi.wd1.myworkdayjobs.com/CPSI/job/Remote---US/Technical-Support-Technican---Tech-Apps_JR102541) | TruBridge | Remote - US | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Nov 10 |
 | [Technical Support Representative - Remote](https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Technical-Support-Representative--US-_3100) | BigCommerce | United States - Remote | Not stated | Beginner-friendly | No years of experience stated | Nov 9 |
-| [Technical Support Specialist](https://jobs.lever.co/versapay/764d379d-7cd8-4cf4-8066-377d99f1d220) | Versapay | United States (Remote) | Not stated | Beginner-friendly | No years of experience stated | Nov 9 |
 | [Diagnostics Technical Support Representative](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/US-Remote/Diagnostics-Technical-Support-Representative_JR00021901) | Zoetis | US Remote | Not stated | Beginner-friendly | None required — 3 years preferred | Nov 6 |
 | [Cloud Systems Administrator](https://job-boards.greenhouse.io/oneimaging/jobs/4484490009) | OneImaging | Remote | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Remote region not stated | Nov 7 |
 | [Security & IT Operations Engineer](https://jobs.ashbyhq.com/prefect/6bc102cc-112f-441f-adc8-d53dc83a93ec) | Prefect | Remote | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Remote region not stated | Nov 6 |

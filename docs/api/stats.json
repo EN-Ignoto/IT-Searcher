@@ -1,37 +1,58 @@
 {
- "generated_at": "2026-12-05T02:03:40Z",
- "fetched_at": "2026-12-05T02:03:40Z",
- "scope": "local",
- "duration_seconds": 79.9,
- "boards_total": 15,
+ "generated_at": "2026-12-05T08:39:42Z",
+ "fetched_at": "2026-12-05T08:39:42Z",
+ "scope": "full",
+ "duration_seconds": 536.4,
+ "boards_total": 3894,
  "boards_by_source": {
   "nlx": 1,
   "neogov": 11,
   "peopleadmin": 1,
-  "workday": 2
+  "workday": 252,
+  "greenhouse": 1243,
+  "lever": 458,
+  "ashby": 948,
+  "recruitee": 7,
+  "smartrecruiters": 323,
+  "rippling": 199,
+  "workable": 264,
+  "oracle": 165,
+  "amazon": 1,
+  "breezy": 20,
+  "eightfold": 1
  },
- "quarantined": 0,
- "fetched_ok": 2,
- "fetch_errors": 13,
+ "quarantined": 40,
+ "fetched_ok": 3241,
+ "fetch_errors": 613,
  "errors_by_source": {
   "neogov": 11,
-  "workday": 2
+  "workday": 224,
+  "greenhouse": 70,
+  "recruitee": 2,
+  "rippling": 8,
+  "ashby": 79,
+  "lever": 39,
+  "workable": 180
  },
- "fetch_success_rate": 0.133,
- "snapshots_complete": 2,
- "snapshots_partial": 0,
- "jobs_seen": 660,
- "roles_matched": 11,
+ "fetch_success_rate": 0.841,
+ "snapshots_complete": 3087,
+ "snapshots_partial": 154,
+ "jobs_seen": 206080,
+ "roles_matched": 32,
  "dropped_by_reason": {
-  "active-clearance-required": 3,
-  "not-it-role": 609,
-  "requires-2-years-experience": 4,
-  "requires-3-years-experience": 2,
-  "requires-4-years-experience": 2,
-  "requires-5-years-experience": 4,
-  "requires-8-years-experience": 2,
-  "senior-title": 17,
-  "stale-posting": 6
+  "active-clearance-required": 29,
+  "level-2-unverifiable": 1,
+  "not-it-role": 199325,
+  "outside-area": 5231,
+  "requires-2-years-experience": 10,
+  "requires-3-years-experience": 12,
+  "requires-4-years-experience": 4,
+  "requires-5-years-experience": 12,
+  "requires-7-years-experience": 1,
+  "requires-8-years-experience": 1,
+  "senior-title": 1378,
+  "stale-posting": 38,
+  "unconfirmed-it-role": 6
  },
  "detail_fetches": 1,
  "closed_by_posting_check": 0,
@@ -163,7 +184,7 @@
    "key": "nlx:kissimmee-fl",
    "name": "NLx / DEJobs (50 mi of Kissimmee)",
    "ats": "nlx",
-   "jobs": 649,
+   "jobs": 646,
    "kept": 10,
    "complete": true,
    "error": null,
@@ -206,21 +227,21 @@
  ],
  "local_sources_ok": 2,
  "local_sources_total": 15,
- "open_total": 47,
+ "open_total": 46,
  "open_by_section": {
   "Remote": 31,
   "Nearby": 5,
-  "Local": 11
+  "Local": 10
  },
  "open_by_fit": {
   "beginner": 28,
-  "stretch": 17,
+  "stretch": 16,
   "unverified": 2
  },
  "open_by_category": {
   "IT Operations": 5,
   "IT Support / Technician": 27,
-  "Network / NOC": 3,
+  "Network / NOC": 2,
   "Security (entry)": 2,
   "Systems / Infrastructure": 5,
   "Help Desk / Service Desk": 3,
@@ -229,7 +250,7 @@
  "open_by_employment": {
   "Internship": 6,
   "Temporary / contract": 3,
-  "Not stated": 36,
+  "Not stated": 35,
   "Full-time": 1,
   "Part-time": 1
  },
@@ -237,7 +258,7 @@
   "ashby": 8,
   "greenhouse": 8,
   "lever": 1,
-  "nlx": 11,
+  "nlx": 10,
   "peopleadmin": 1,
   "recruitee": 1,
   "rippling": 2,
@@ -247,38 +268,48 @@
  },
  "posted_date_coverage": 0.957,
  "last_full": {
-  "fetched_at": "2026-12-04T21:26:02Z",
-  "duration_seconds": 656.4,
+  "fetched_at": "2026-12-05T08:39:42Z",
+  "duration_seconds": 536.4,
   "boards_total": 3894,
-  "fetched_ok": 3232,
-  "fetch_errors": 427,
-  "fetch_success_rate": 0.883,
-  "jobs_seen": 205499,
-  "roles_matched": 34,
+  "fetched_ok": 3241,
+  "fetch_errors": 613,
+  "fetch_success_rate": 0.841,
+  "jobs_seen": 206080,
+  "roles_matched": 32,
   "errors_by_source": {
    "neogov": 11,
-   "workday": 233,
-   "greenhouse": 1,
-   "oracle": 1,
-   "workable": 180,
-   "ashby": 1
+   "workday": 224,
+   "greenhouse": 70,
+   "recruitee": 2,
+   "rippling": 8,
+   "ashby": 79,
+   "lever": 39,
+   "workable": 180
   }
  },
- "provider_outages": {},
- "workday_cursor": 323,
+ "provider_outages": {
+  "workable": 0.682,
+  "workday": 0.888
+ },
+ "workday_cursor": 573,
  "provider_last_ok": {
-  "greenhouse": "2026-12-04T21:26:02Z",
-  "lever": "2026-12-04T21:26:02Z",
-  "ashby": "2026-12-04T21:26:02Z",
-  "smartrecruiters": "2026-12-04T21:26:02Z",
-  "rippling": "2026-12-04T21:26:02Z",
-  "oracle": "2026-12-04T21:26:02Z",
-  "breezy": "2026-12-04T21:26:02Z"
+  "greenhouse": "2026-12-05T08:39:42Z",
+  "lever": "2026-12-05T08:39:42Z",
+  "ashby": "2026-12-05T08:39:42Z",
+  "smartrecruiters": "2026-12-05T08:39:42Z",
+  "rippling": "2026-12-05T08:39:42Z",
+  "oracle": "2026-12-05T08:39:42Z",
+  "breezy": "2026-12-05T08:39:42Z"
  },
  "provider_failing_since": {
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
- "quarantined_by_source": {},
- "rendered_at": "2026-12-05T02:03:40Z"
+ "quarantined_by_source": {
+  "lever": 12,
+  "greenhouse": 11,
+  "ashby": 16,
+  "oracle": 1
+ },
+ "rendered_at": "2026-12-05T08:39:43Z"
 }

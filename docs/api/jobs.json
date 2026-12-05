@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T02:03:40Z",
- "data_as_of": "2026-12-05T02:03:40Z",
- "rendered_at": "2026-12-05T02:03:40Z",
+ "generated_at": "2026-12-05T08:39:42Z",
+ "data_as_of": "2026-12-05T08:39:42Z",
+ "rendered_at": "2026-12-05T08:39:43Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 47,
+ "count": 46,
  "jobs": [
   {
    "id": "smartrecruiters:Intuitive:744000165308269",
@@ -185,30 +185,6 @@
    "first_seen_at": "2026-11-12T09:25:22Z",
    "salary": null,
    "source": "workday"
-  },
-  {
-   "id": "nlx:kissimmee-fl:BA300695C674418D983FDDC3B445D250",
-   "section": "Local",
-   "miles": 16.7,
-   "remote": false,
-   "title": "Network Engineer",
-   "company": "Robert Half",
-   "location": "Orlando, FL",
-   "category": "Network / NOC",
-   "employment": "Not stated",
-   "fit": "stretch",
-   "experience": "None required — 2 years preferred",
-   "evidence": "4–6 years of infrastructure-focused technology experience preferred; candidates with 2 or more years of relevant hands-on experience will also be considered.",
-   "notes": [
-    "No experience stated, but this title usually expects some",
-    "Bachelor's degree listed"
-   ],
-   "url": "https://dejobs.org/orlando-fl/network-engineer/BA300695C674418D983FDDC3B445D250/job/",
-   "posted_at": "2026-11-04T01:08:32Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-12T08:17:17Z",
-   "salary": null,
-   "source": "nlx"
   },
   {
    "id": "nlx:kissimmee-fl:C8E0E27BEA6445E8827427AEA8C3BD9E",

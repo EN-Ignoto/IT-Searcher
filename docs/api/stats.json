@@ -1,56 +1,37 @@
 {
- "generated_at": "2026-12-04T21:26:02Z",
- "fetched_at": "2026-12-04T21:26:02Z",
- "scope": "full",
- "duration_seconds": 656.4,
- "boards_total": 3894,
+ "generated_at": "2026-12-05T02:03:40Z",
+ "fetched_at": "2026-12-05T02:03:40Z",
+ "scope": "local",
+ "duration_seconds": 79.9,
+ "boards_total": 15,
  "boards_by_source": {
   "nlx": 1,
   "neogov": 11,
   "peopleadmin": 1,
-  "workday": 252,
-  "greenhouse": 1243,
-  "lever": 458,
-  "ashby": 948,
-  "recruitee": 7,
-  "smartrecruiters": 323,
-  "rippling": 199,
-  "workable": 264,
-  "oracle": 165,
-  "amazon": 1,
-  "breezy": 20,
-  "eightfold": 1
+  "workday": 2
  },
- "quarantined": 235,
- "fetched_ok": 3232,
- "fetch_errors": 427,
+ "quarantined": 0,
+ "fetched_ok": 2,
+ "fetch_errors": 13,
  "errors_by_source": {
   "neogov": 11,
-  "workday": 233,
-  "greenhouse": 1,
-  "oracle": 1,
-  "workable": 180,
-  "ashby": 1
+  "workday": 2
  },
- "fetch_success_rate": 0.883,
- "snapshots_complete": 3081,
- "snapshots_partial": 151,
- "jobs_seen": 205499,
- "roles_matched": 34,
+ "fetch_success_rate": 0.133,
+ "snapshots_complete": 2,
+ "snapshots_partial": 0,
+ "jobs_seen": 660,
+ "roles_matched": 11,
  "dropped_by_reason": {
-  "active-clearance-required": 28,
-  "level-2-unverifiable": 1,
-  "not-it-role": 198745,
-  "outside-area": 5225,
-  "requires-2-years-experience": 12,
-  "requires-3-years-experience": 14,
-  "requires-4-years-experience": 4,
-  "requires-5-years-experience": 11,
-  "requires-7-years-experience": 1,
+  "active-clearance-required": 3,
+  "not-it-role": 609,
+  "requires-2-years-experience": 4,
+  "requires-3-years-experience": 2,
+  "requires-4-years-experience": 2,
+  "requires-5-years-experience": 4,
   "requires-8-years-experience": 2,
-  "senior-title": 1378,
-  "stale-posting": 38,
-  "unconfirmed-it-role": 6
+  "senior-title": 17,
+  "stale-posting": 6
  },
  "detail_fetches": 1,
  "closed_by_posting_check": 0,
@@ -182,8 +163,8 @@
    "key": "nlx:kissimmee-fl",
    "name": "NLx / DEJobs (50 mi of Kissimmee)",
    "ats": "nlx",
-   "jobs": 650,
-   "kept": 11,
+   "jobs": 649,
+   "kept": 10,
    "complete": true,
    "error": null,
    "partial_reason": null,
@@ -193,7 +174,7 @@
    "key": "peopleadmin:valenciacollege",
    "name": "Valencia College",
    "ats": "peopleadmin",
-   "jobs": 10,
+   "jobs": 11,
    "kept": 1,
    "complete": true,
    "error": null,
@@ -283,10 +264,7 @@
    "ashby": 1
   }
  },
- "provider_outages": {
-  "workable": 0.682,
-  "workday": 0.924
- },
+ "provider_outages": {},
  "workday_cursor": 323,
  "provider_last_ok": {
   "greenhouse": "2026-12-04T21:26:02Z",
@@ -301,13 +279,6 @@
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
- "quarantined_by_source": {
-  "greenhouse": 79,
-  "recruitee": 2,
-  "rippling": 8,
-  "ashby": 94,
-  "lever": 51,
-  "oracle": 1
- },
- "rendered_at": "2026-12-04T21:26:02Z"
+ "quarantined_by_source": {},
+ "rendered_at": "2026-12-05T02:03:40Z"
 }

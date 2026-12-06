@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 06, 2026 08:28 UTC · 45 open roles: 10 local, 5 nearby, 30 remote._
+_Data as of Dec 06, 2026 08:46 UTC · 45 open roles: 10 local, 5 nearby, 30 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -24,7 +24,7 @@ _Within 30 miles of Kissimmee._
 |---|---|---|---|---|---|---|
 | 🆕 [Field Service Support Engineer 2](https://jobs.smartrecruiters.com/Intuitive/744000165308269) | Intuitive Surgical | Orlando, FL, United States (Remote) · 17 mi | Not stated | Stretch | None required — 1 year preferred · Level II title; Shift work mentioned: second shift | Dec 4 |
 | 🆕 [AIT Associate IT Service Desk Analyst](https://dejobs.org/altamonte-springs-fl/ait-associate-it-service-desk-analyst/DB139D4579824AD9A7B279EAF9513BD7/job/) | AdventHealth | Altamonte Springs, FL · 26 mi | Full-time | Beginner-friendly | None required — 3 years preferred · Mentions Security+/Network+ | Dec 4 |
-| 🆕 [Technical Support Analyst I (Bilingual English / Spanish)](https://dejobs.org/maitland-fl/technical-support-analyst-i-bilingual-english-spanish/566ECFE8AA7640CE84A7D37C5AE541BC/job/) | ADP | Maitland, FL · 23 mi | Not stated | Beginner-friendly | No years of experience stated · Asks 1 year customer-service-type experience | Dec 3 |
+| [Technical Support Analyst I (Bilingual English / Spanish)](https://dejobs.org/maitland-fl/technical-support-analyst-i-bilingual-english-spanish/566ECFE8AA7640CE84A7D37C5AE541BC/job/) | ADP | Maitland, FL · 23 mi | Not stated | Beginner-friendly | No years of experience stated · Asks 1 year customer-service-type experience | Dec 3 |
 | [Field Service Technician](https://dejobs.org/orlando-fl/field-service-technician/94A67BBB3B7A4E96BC74DA0B7C469272/job/) | Xylem | Orlando, FL · 17 mi | Not stated | Beginner-friendly | No years of experience stated | Dec 2 |
 | [Specialist, Technical Support](https://valenciacollege.peopleadmin.com/postings/44403) | Valencia College | Orlando, FL (West Campus) · 17 mi | Part-time | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Nov 30 |
 | [Linux System Administrator](https://dejobs.org/orlando-fl/linux-system-administrator/209929B0D251439F9B6FD89E1BE95D97/job/) | Actalent | Orlando, FL · 17 mi | Temporary / contract | Beginner-friendly | Entry-level / no experience required | Nov 25 |

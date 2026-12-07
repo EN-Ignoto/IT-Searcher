@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T08:05:58Z",
- "fetched_at": "2026-12-07T08:05:58Z",
+ "generated_at": "2026-12-07T09:13:50Z",
+ "fetched_at": "2026-12-07T09:13:50Z",
  "scope": "full",
- "duration_seconds": 565.0,
+ "duration_seconds": 577.6,
  "boards_total": 3903,
  "boards_by_source": {
   "nlx": 1,
@@ -21,25 +21,26 @@
   "breezy": 20,
   "eightfold": 1
  },
- "quarantined": 237,
- "fetched_ok": 3241,
- "fetch_errors": 425,
+ "quarantined": 216,
+ "fetched_ok": 3242,
+ "fetch_errors": 445,
  "errors_by_source": {
   "neogov": 11,
-  "workday": 228,
-  "ashby": 2,
-  "greenhouse": 3,
+  "workday": 227,
+  "greenhouse": 9,
+  "lever": 9,
+  "ashby": 8,
   "workable": 181
  },
- "fetch_success_rate": 0.884,
- "snapshots_complete": 3090,
- "snapshots_partial": 151,
- "jobs_seen": 205891,
+ "fetch_success_rate": 0.879,
+ "snapshots_complete": 3094,
+ "snapshots_partial": 148,
+ "jobs_seen": 205558,
  "roles_matched": 32,
  "dropped_by_reason": {
   "active-clearance-required": 29,
   "level-2-unverifiable": 1,
-  "not-it-role": 199126,
+  "not-it-role": 198796,
   "outside-area": 5233,
   "requires-2-years-experience": 10,
   "requires-3-years-experience": 13,
@@ -47,11 +48,11 @@
   "requires-5-years-experience": 12,
   "requires-7-years-experience": 1,
   "requires-8-years-experience": 1,
-  "senior-title": 1385,
+  "senior-title": 1382,
   "stale-posting": 38,
   "unconfirmed-it-role": 6
  },
- "detail_fetches": 2,
+ "detail_fetches": 1,
  "closed_by_posting_check": 0,
  "purged_this_run": 0,
  "new_this_run": 0,
@@ -181,8 +182,8 @@
    "key": "nlx:kissimmee-fl",
    "name": "NLx / DEJobs (50 mi of Kissimmee)",
    "ats": "nlx",
-   "jobs": 626,
-   "kept": 10,
+   "jobs": 624,
+   "kept": 9,
    "complete": true,
    "error": null,
    "partial_reason": null,
@@ -264,47 +265,48 @@
  },
  "posted_date_coverage": 0.956,
  "last_full": {
-  "fetched_at": "2026-12-07T08:05:58Z",
-  "duration_seconds": 565.0,
+  "fetched_at": "2026-12-07T09:13:50Z",
+  "duration_seconds": 577.6,
   "boards_total": 3903,
-  "fetched_ok": 3241,
-  "fetch_errors": 425,
-  "fetch_success_rate": 0.884,
-  "jobs_seen": 205891,
+  "fetched_ok": 3242,
+  "fetch_errors": 445,
+  "fetch_success_rate": 0.879,
+  "jobs_seen": 205558,
   "roles_matched": 32,
   "errors_by_source": {
    "neogov": 11,
-   "workday": 228,
-   "ashby": 2,
-   "greenhouse": 3,
+   "workday": 227,
+   "greenhouse": 9,
+   "lever": 9,
+   "ashby": 8,
    "workable": 181
   }
  },
  "provider_outages": {
-  "workday": 0.904,
-  "workable": 0.683
+  "workable": 0.683,
+  "workday": 0.9
  },
- "workday_cursor": 80,
+ "workday_cursor": 330,
  "provider_last_ok": {
-  "greenhouse": "2026-12-07T08:05:58Z",
-  "lever": "2026-12-07T08:05:58Z",
-  "ashby": "2026-12-07T08:05:58Z",
-  "smartrecruiters": "2026-12-07T08:05:58Z",
-  "rippling": "2026-12-07T08:05:58Z",
-  "oracle": "2026-12-07T08:05:58Z",
-  "breezy": "2026-12-07T08:05:58Z"
+  "greenhouse": "2026-12-07T09:13:50Z",
+  "lever": "2026-12-07T09:13:50Z",
+  "ashby": "2026-12-07T09:13:50Z",
+  "smartrecruiters": "2026-12-07T09:13:50Z",
+  "rippling": "2026-12-07T09:13:50Z",
+  "oracle": "2026-12-07T09:13:50Z",
+  "breezy": "2026-12-07T09:13:50Z"
  },
  "provider_failing_since": {
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
  "quarantined_by_source": {
-  "greenhouse": 80,
+  "greenhouse": 74,
   "recruitee": 2,
+  "ashby": 88,
   "rippling": 8,
-  "ashby": 94,
-  "lever": 51,
+  "lever": 42,
   "oracle": 2
  },
- "rendered_at": "2026-12-07T08:05:58Z"
+ "rendered_at": "2026-12-07T09:13:50Z"
 }

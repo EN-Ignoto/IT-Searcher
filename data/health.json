@@ -540,8 +540,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/atlassand/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:auctane": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T21:09:13Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T21:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/auctane/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:aurorainnovation": {
@@ -598,6 +598,11 @@
     "consecutive_failures": 42,
     "last_attempt_at": "2026-12-05T08:39:42Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/climateai/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
+  },
+  "greenhouse:cribl": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-07T21:54:12Z",
+    "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/cribl/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:cti": {
     "consecutive_failures": 42,
@@ -660,8 +665,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/glossgenius/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "greenhouse:hankooktireamericacorp": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-07T08:05:58Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-07T21:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/hankooktireamericacorp/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   "greenhouse:hightouch": {
@@ -705,8 +710,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/loop/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:lucidbots": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-07T08:05:58Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-07T21:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/lucidbots/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:maintainx": {
@@ -1159,69 +1164,9 @@
     "last_attempt_at": "2026-12-05T08:39:42Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
-  "neogov:casselberry": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T09:13:50Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:clermontfl": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T09:13:50Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:kissimmeefl": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T09:13:50Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:kua": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T09:13:50Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:maitland": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T09:13:50Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:ocoee": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T09:13:50Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:osceola": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T09:13:50Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:oviedo": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T09:13:50Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:seminolecountyfl": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T09:13:50Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:stcloud": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T09:13:50Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:winterpark": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T09:13:50Z",
-    "last_error": "ConnectTimeout: "
-  },
   "oracle:fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com:cx_1002": {
     "consecutive_failures": 6,
     "last_attempt_at": "2026-12-06T08:28:21Z",
-    "last_error": "pagination-stalled"
-  },
-  "oracle:hdpn.fa.us6.oraclecloud.com:cx_1": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T21:09:13Z",
     "last_error": "pagination-stalled"
   },
   "paradox:osceolaschools": {

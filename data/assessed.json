@@ -1050,7 +1050,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-06T20:58:25Z",
+  "at": "2026-12-07T21:44:39Z",
   "location": "Tampa, FL",
   "seen": "2026-12-07",
   "title": "EHRM Ops Support Analyst (Remote Opportunity)",
@@ -1192,6 +1192,30 @@
   "location": "Virtual",
   "seen": "2026-11-13",
   "title": "Technical Support Specialist I",
+  "v": 5
+ },
+ "greenhouse:avidxchangeinc:5315978007": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "This role handles a mix of simple and moderately complex customer issues, managing them from open to close with a focus on providing excellent service and support.</p><h3><b>What Y",
+   "experience": "0+ years — open to no experience",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [
+    "Remote region not stated"
+   ],
+   "posted_at": "2026-12-07T12:28:47-05:00",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": true,
+   "section": "Remote",
+   "verdict": "keep"
+  },
+  "at": "2026-12-07T21:44:39Z",
+  "location": "Virtual",
+  "seen": "2026-12-07",
+  "title": "Product Support Specialist I",
   "v": 5
  },
  "greenhouse:avride:4414523009": {
@@ -1559,6 +1583,28 @@
   "location": "United States - Remote",
   "seen": "2026-12-07",
   "title": "Business Systems Analyst, Procure-to-Pay",
+  "v": 5
+ },
+ "greenhouse:doordashusa:8448731": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "<li>You have 3+ years of experience in Customer Support or Operations within a SaaS, technology, or online platform environment</li>",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-07T09:43:38-05:00",
+   "posted_at_source": null,
+   "reason": "requires-3-years-experience",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-07T21:44:39Z",
+  "location": "Phoenix, AZ; New York, NY; San Francisco, CA; Los Angeles, CA; United States - Remote",
+  "seen": "2026-12-07",
+  "title": "Support Specialist",
   "v": 5
  },
  "greenhouse:dvtrading:4749057005": {
@@ -2354,6 +2400,28 @@
   "title": "IT Service Operations Analyst — Federal Health IT",
   "v": 5
  },
+ "greenhouse:realchemistry:5501438008": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "<li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"1\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:360,&quot;469769226&quot;:&",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-07T15:47:06-05:00",
+   "posted_at_source": null,
+   "reason": "requires-2-years-experience",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-07T21:44:39Z",
+  "location": "Boston - Massachusetts; Carmel - Indiana; Chicago - Illinois; Lambertville - New Jersey; Remote - USA",
+  "seen": "2026-12-07",
+  "title": "Marketing Technology Specialist",
+  "v": 5
+ },
  "greenhouse:relativity:8910062002": {
   "a": {
    "category": "IT Support / Technician",
@@ -2663,6 +2731,28 @@
   "location": "Cape Canaveral, FL",
   "seen": "2026-12-07",
   "title": "IT Network Engineer",
+  "v": 5
+ },
+ "greenhouse:spacex:8944758002": {
+  "a": {
+   "category": "Systems / Infrastructure",
+   "employment": "Not stated",
+   "evidence": "<li>1+ years of professional experience working with industrial controls or instrumentation in a manufacturing or production environment</li>",
+   "experience": "1 year required",
+   "fit": "stretch",
+   "miles": 49.4,
+   "notes": [],
+   "posted_at": "2026-12-07T12:15:33-05:00",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Nearby",
+   "verdict": "keep"
+  },
+  "at": "2026-12-07T21:44:39Z",
+  "location": "Cape Canaveral, FL",
+  "seen": "2026-12-07",
+  "title": "Data & Control Systems Technician (Starship Launch Hardware)",
   "v": 5
  },
  "greenhouse:spacex:8948810002": {
@@ -3247,7 +3337,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-06T20:58:25Z",
+  "at": "2026-12-07T21:44:39Z",
   "location": "Remote",
   "seen": "2026-12-07",
   "title": "Application Systems Analyst II",
@@ -6453,7 +6543,7 @@
    "section": "Local",
    "verdict": "keep"
   },
-  "at": "2026-12-07T09:04:12Z",
+  "at": "2026-12-07T21:44:39Z",
   "location": "Orlando, FL (West Campus)",
   "seen": "2026-12-07",
   "title": "Specialist, Technical Support",
@@ -6522,7 +6612,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-06T20:58:25Z",
+  "at": "2026-12-07T21:44:39Z",
   "location": "Remote (United States)",
   "seen": "2026-12-07",
   "title": "Cyber Analyst",
@@ -6610,7 +6700,7 @@
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-06T20:58:25Z",
+  "at": "2026-12-07T21:44:39Z",
   "location": "Orlando, FL",
   "seen": "2026-12-07",
   "title": "Operations Analyst",
@@ -6632,7 +6722,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-06T20:58:25Z",
+  "at": "2026-12-07T21:44:39Z",
   "location": "Remote (United States)",
   "seen": "2026-12-07",
   "title": "Intermediate Technical Support Analyst",
@@ -6676,7 +6766,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-06T20:58:25Z",
+  "at": "2026-12-07T21:44:39Z",
   "location": "Remote (United States)",
   "seen": "2026-12-07",
   "title": "Support Engineer – Enterprise",
@@ -6720,7 +6810,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-06T20:58:25Z",
+  "at": "2026-12-07T21:44:39Z",
   "location": "Remote (United States)",
   "seen": "2026-12-07",
   "title": "Customer Support Specialist, Docs & Work Auth",
@@ -6742,7 +6832,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-06T20:58:25Z",
+  "at": "2026-12-07T21:44:39Z",
   "location": "Remote (United States)",
   "seen": "2026-12-07",
   "title": "Benefits Support Analyst, Missed Enrollments (US)",
@@ -6764,7 +6854,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-06T20:58:25Z",
+  "at": "2026-12-07T21:44:39Z",
   "location": "Remote (United States)",
   "seen": "2026-12-07",
   "title": "Technical Support Specialist, Platform",
@@ -6836,6 +6926,30 @@
   "location": "Remote, UNITED STATES, United States (Hybrid)",
   "seen": "2026-12-04",
   "title": "Radiology System Support Specialist I - DICOM / Linux / Backend",
+  "v": 5
+ },
+ "smartrecruiters:Intelerad:744000165824509": {
+  "a": {
+   "category": "Systems / Infrastructure",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [
+    "Shift work mentioned: 24/7"
+   ],
+   "posted_at": "2026-12-07T19:04:31.489Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": true,
+   "section": "Remote",
+   "verdict": "keep"
+  },
+  "at": "2026-12-07T21:44:39Z",
+  "location": "Remote, UNITED STATES, United States (Hybrid)",
+  "seen": "2026-12-07",
+  "title": "System Support Analyst I - (Windows/Linux/PACS)",
   "v": 5
  },
  "smartrecruiters:Intuitive:744000165308269": {

@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T09:13:50Z",
- "data_as_of": "2026-12-07T09:13:50Z",
- "rendered_at": "2026-12-07T09:13:50Z",
+ "generated_at": "2026-12-07T21:54:12Z",
+ "data_as_of": "2026-12-07T21:54:12Z",
+ "rendered_at": "2026-12-07T21:54:13Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 45,
+ "count": 47,
  "jobs": [
   {
    "id": "smartrecruiters:Intuitive:744000165308269",
@@ -29,29 +29,6 @@
    "first_seen_at": "2026-12-04T19:34:04Z",
    "salary": null,
    "source": "smartrecruiters"
-  },
-  {
-   "id": "nlx:kissimmee-fl:DB139D4579824AD9A7B279EAF9513BD7",
-   "section": "Local",
-   "miles": 25.8,
-   "remote": false,
-   "title": "AIT Associate IT Service Desk Analyst",
-   "company": "AdventHealth",
-   "location": "Altamonte Springs, FL",
-   "category": "Help Desk / Service Desk",
-   "employment": "Full-time",
-   "fit": "beginner",
-   "experience": "None required — 3 years preferred",
-   "evidence": "+ 3+ years of experience in related field",
-   "notes": [
-    "Mentions Security+/Network+"
-   ],
-   "url": "https://dejobs.org/altamonte-springs-fl/ait-associate-it-service-desk-analyst/DB139D4579824AD9A7B279EAF9513BD7/job/",
-   "posted_at": "2026-12-04T16:56:57Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-04T19:34:04Z",
-   "salary": null,
-   "source": "nlx"
   },
   {
    "id": "nlx:kissimmee-fl:566ECFE8AA7640CE84A7D37C5AE541BC",
@@ -234,6 +211,27 @@
    "source": "nlx"
   },
   {
+   "id": "greenhouse:spacex:8944758002",
+   "section": "Nearby",
+   "miles": 49.4,
+   "remote": false,
+   "title": "Data & Control Systems Technician (Starship Launch Hardware)",
+   "company": "SpaceX",
+   "location": "Cape Canaveral, FL",
+   "category": "Systems / Infrastructure",
+   "employment": "Not stated",
+   "fit": "stretch",
+   "experience": "1 year required",
+   "evidence": "<li>1+ years of professional experience working with industrial controls or instrumentation in a manufacturing or production environment</li>",
+   "notes": [],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8944758002?gh_jid=8944758002",
+   "posted_at": "2026-12-07T12:15:33-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-07T21:54:12Z",
+   "salary": null,
+   "source": "greenhouse"
+  },
+  {
    "id": "nlx:kissimmee-fl:DDAEB1EA359745DE949E6EA4A0B0F453",
    "section": "Nearby",
    "miles": 32.6,
@@ -346,6 +344,52 @@
    "posted_at": "2026-10-23T17:26:03-04:00",
    "posted_at_source": "exact",
    "first_seen_at": "2026-11-12T09:25:22Z",
+   "salary": null,
+   "source": "greenhouse"
+  },
+  {
+   "id": "smartrecruiters:Intelerad:744000165824509",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "System Support Analyst I - (Windows/Linux/PACS)",
+   "company": "Intelerad",
+   "location": "Remote, UNITED STATES, United States (Hybrid)",
+   "category": "Systems / Infrastructure",
+   "employment": "Not stated",
+   "fit": "beginner",
+   "experience": "No years of experience stated",
+   "evidence": "",
+   "notes": [
+    "Shift work mentioned: 24/7"
+   ],
+   "url": "https://jobs.smartrecruiters.com/Intelerad/744000165824509",
+   "posted_at": "2026-12-07T19:04:31.489Z",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-07T21:54:12Z",
+   "salary": null,
+   "source": "smartrecruiters"
+  },
+  {
+   "id": "greenhouse:avidxchangeinc:5315978007",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "Product Support Specialist I",
+   "company": "AvidXchange",
+   "location": "Virtual",
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "fit": "beginner",
+   "experience": "0+ years — open to no experience",
+   "evidence": "This role handles a mix of simple and moderately complex customer issues, managing them from open to close with a focus on providing excellent service and support.</p><h3><b>What Y",
+   "notes": [
+    "Remote region not stated"
+   ],
+   "url": "https://job-boards.greenhouse.io/avidxchangeinc/jobs/5315978007",
+   "posted_at": "2026-12-07T12:28:47-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-07T21:54:12Z",
    "salary": null,
    "source": "greenhouse"
   },

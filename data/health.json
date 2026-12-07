@@ -1,7 +1,7 @@
 {
   "ashby:abaka": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-06T17:57:00Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/abaka?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:aditude": {
@@ -420,8 +420,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/the?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
   },
   "ashby:the-robotics-company": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-05T21:07:09Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/the-robotics-company?includeCompensation=true'\nFor more information check: https://developer.mozill"
   },
   "ashby:tilderesearch": {
@@ -510,8 +510,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/aperaaiinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/"
   },
   "greenhouse:apolloio": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-05T21:07:09Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/apolloio/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40"
   },
   "greenhouse:appliedintuition": {
@@ -660,8 +660,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/glossgenius/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "greenhouse:hankooktireamericacorp": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-06T21:09:13Z",
+    "consecutive_failures": 4,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/hankooktireamericacorp/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   "greenhouse:hightouch": {
@@ -705,8 +705,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/loop/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:lucidbots": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-06T21:09:13Z",
+    "consecutive_failures": 4,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/lucidbots/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:maintainx": {
@@ -1160,58 +1160,58 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "neogov:casselberry": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-07T00:07:26Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:clermontfl": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-07T00:07:26Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:kissimmeefl": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-07T00:07:26Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:kua": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-07T00:07:26Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:maitland": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-07T00:07:26Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:ocoee": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-07T00:07:26Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:osceola": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-07T00:07:26Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:oviedo": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-07T00:07:26Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:seminolecountyfl": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-07T00:07:26Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:stcloud": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-07T00:07:26Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:winterpark": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-07T00:07:26Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-07T08:05:58Z",
     "last_error": "ConnectTimeout: "
   },
   "oracle:fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com:cx_1002": {

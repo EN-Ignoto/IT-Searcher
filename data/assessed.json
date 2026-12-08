@@ -3772,6 +3772,28 @@
   "title": "Network Engineer",
   "v": 5
  },
+ "nlx:kissimmee-fl:25C70DA23C414382A084F8BA6497CD65": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "High School with 3 - 6 years (or commensurate experience)",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 16.7,
+   "notes": [],
+   "posted_at": "2026-12-08T06:31:01Z",
+   "posted_at_source": null,
+   "reason": "requires-3-years-experience",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-08T07:35:47Z",
+  "location": "Orlando, FL",
+  "seen": "2026-12-08",
+  "title": "FAMS Support Engineer - (Orlando, FL)",
+  "v": 5
+ },
  "nlx:kissimmee-fl:2640B0B435274353B950D7263154039F": {
   "a": {
    "category": "IT Support / Technician",
@@ -3944,7 +3966,7 @@
   },
   "at": "2026-11-19T17:17:54Z",
   "location": "Maitland, FL",
-  "seen": "2026-12-01",
+  "seen": "2026-12-08",
   "title": "Operations Support Specialist",
   "v": 5
  },
@@ -4032,7 +4054,7 @@
   },
   "at": "2026-12-04T08:12:08Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-07",
+  "seen": "2026-12-08",
   "title": "Support Engineer",
   "v": 5
  },
@@ -5735,7 +5757,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-05",
+  "seen": "2026-12-08",
   "title": "Support Engineer",
   "v": 5
  },

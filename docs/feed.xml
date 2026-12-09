@@ -5,8 +5,32 @@
   <subtitle>Local first, then remote roles open to Florida. Newest finds first.</subtitle>
   <link href="https://en-ignoto.github.io/IT-Searcher/feed.xml" rel="self"/>
   <link href="https://en-ignoto.github.io/IT-Searcher/"/>
-  <updated>2026-12-08T19:46:57Z</updated>
+  <updated>2026-12-09T04:52:18Z</updated>
   <author><name>IT Searcher</name><uri>https://github.com/EN-Ignoto/IT-Searcher</uri></author>
+  <entry>
+    <id>urn:it-searcher:rippling:aalyria-careers:8a76a852-0e19-4b7b-9dbe-56f840e760b6</id>
+    <title>[Remote] IT Support Specialist — Aalyria</title>
+    <link href="https://ats.rippling.com/aalyria-careers/jobs/8a76a852-0e19-4b7b-9dbe-56f840e760b6"/>
+    <updated>2026-12-09T04:52:18Z</updated>
+    <category term="Remote"/>
+    <summary>Remote (United States) · Not stated · Check requirements · Posting text unavailable — check requirements</summary>
+  </entry>
+  <entry>
+    <id>urn:it-searcher:ashby:ashby:c7ba0874-6528-4abe-9aa5-75389b994c91</id>
+    <title>[Remote] Technical Support Engineer - NAMER — Ashby</title>
+    <link href="https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91"/>
+    <updated>2026-12-09T04:52:18Z</updated>
+    <category term="Remote"/>
+    <summary>Remote - US · Not stated · Stretch · No years of experience stated · No experience stated, but this title usually expects some · Shift work mentioned: 24/7</summary>
+  </entry>
+  <entry>
+    <id>urn:it-searcher:greenhouse:smartsheet:8465823</id>
+    <title>[Remote] Technical Support Specialist II (12 month FTC) — Smartsheet</title>
+    <link href="https://job-boards.greenhouse.io/smartsheet/jobs/8465823"/>
+    <updated>2026-12-09T04:52:18Z</updated>
+    <category term="Remote"/>
+    <summary>-REMOTE, AU- · Temporary / contract · Stretch · 1 year required — or equivalent · Remote region not stated</summary>
+  </entry>
   <entry>
     <id>urn:it-searcher:greenhouse:avidxchangeinc:5315978007</id>
     <title>[Remote] Product Support Specialist I — AvidXchange</title>
@@ -168,14 +192,6 @@
     <summary>Orlando, FL · 17 mi · Internship · Beginner-friendly · Internship — no experience requirement stated · Clearance must be obtainable · Mentions Security+/Network+</summary>
   </entry>
   <entry>
-    <id>urn:it-searcher:workday:merative:/job/Remote--United-States/Technical-Support-Engineer--Healthcare_JR01756</id>
-    <title>[Remote] Technical Support Engineer- Healthcare — Merative</title>
-    <link href="https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Technical-Support-Engineer--Healthcare_JR01756"/>
-    <updated>2026-11-23T11:15:18Z</updated>
-    <category term="Remote"/>
-    <summary>Remote – United States · Not stated · Stretch · None required — 1 year preferred · No experience stated, but this title usually expects some</summary>
-  </entry>
-  <entry>
     <id>urn:it-searcher:rippling:conceptplus:90376de3-25e4-4831-b927-f618ed63c39c</id>
     <title>[Remote] Cyber Analyst — Concept Plus</title>
     <link href="https://ats.rippling.com/conceptplus/jobs/90376de3-25e4-4831-b927-f618ed63c39c"/>
@@ -190,6 +206,14 @@
     <updated>2026-11-14T07:10:38Z</updated>
     <category term="Remote"/>
     <summary>United States (Remote) · Internship · Beginner-friendly · Entry-level / no experience required</summary>
+  </entry>
+  <entry>
+    <id>urn:it-searcher:ashby:ashby:80c20b00-c3c3-441b-95bd-56eb870e77fb</id>
+    <title>[Remote] Product Support Engineer - NAMER — Ashby</title>
+    <link href="https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb"/>
+    <updated>2026-11-13T20:28:37Z</updated>
+    <category term="Remote"/>
+    <summary>Remote - US · Not stated · Stretch · No years of experience stated · No experience stated, but this title usually expects some · Shift work mentioned: 24/7</summary>
   </entry>
   <entry>
     <id>urn:it-searcher:ashby:amplify:ae648c1a-0973-440e-902d-cc41dc60f52f</id>

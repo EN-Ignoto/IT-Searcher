@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T19:46:57Z",
- "data_as_of": "2026-12-08T19:46:57Z",
- "rendered_at": "2026-12-08T19:46:57Z",
+ "generated_at": "2026-12-09T04:52:18Z",
+ "data_as_of": "2026-12-09T04:52:18Z",
+ "rendered_at": "2026-12-09T04:52:18Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 45,
+ "count": 48,
  "jobs": [
   {
    "id": "smartrecruiters:Intuitive:744000165308269",
@@ -304,6 +304,74 @@
    "source": "greenhouse"
   },
   {
+   "id": "rippling:aalyria-careers:8a76a852-0e19-4b7b-9dbe-56f840e760b6",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "IT Support Specialist",
+   "company": "Aalyria",
+   "location": "Remote (United States)",
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "fit": "unverified",
+   "experience": "Posting text unavailable — check requirements",
+   "evidence": "",
+   "notes": [],
+   "url": "https://ats.rippling.com/aalyria-careers/jobs/8a76a852-0e19-4b7b-9dbe-56f840e760b6",
+   "posted_at": null,
+   "posted_at_source": null,
+   "first_seen_at": "2026-12-09T04:52:18Z",
+   "salary": null,
+   "source": "rippling"
+  },
+  {
+   "id": "greenhouse:smartsheet:8465823",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "Technical Support Specialist II (12 month FTC)",
+   "company": "Smartsheet",
+   "location": "-REMOTE, AU-",
+   "category": "IT Support / Technician",
+   "employment": "Temporary / contract",
+   "fit": "stretch",
+   "experience": "1 year required — or equivalent",
+   "evidence": "<li>1+ years of Technical or Customer support experience, or equivalent</li>",
+   "notes": [
+    "Remote region not stated"
+   ],
+   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8465823",
+   "posted_at": "2026-12-08T19:35:01-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-09T04:52:18Z",
+   "salary": null,
+   "source": "greenhouse"
+  },
+  {
+   "id": "ashby:ashby:c7ba0874-6528-4abe-9aa5-75389b994c91",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "Technical Support Engineer - NAMER",
+   "company": "Ashby",
+   "location": "Remote - US",
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "fit": "stretch",
+   "experience": "No years of experience stated",
+   "evidence": "",
+   "notes": [
+    "No experience stated, but this title usually expects some",
+    "Shift work mentioned: 24/7"
+   ],
+   "url": "https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91",
+   "posted_at": "2026-12-08T23:22:26.660+00:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-09T04:52:18Z",
+   "salary": "$75K – $140K • Offers Equity • Multiple Ranges",
+   "source": "ashby"
+  },
+  {
    "id": "smartrecruiters:Intelerad:744000165824509",
    "section": "Remote",
    "miles": null,
@@ -551,29 +619,6 @@
    "source": "rippling"
   },
   {
-   "id": "workday:merative:/job/Remote--United-States/Technical-Support-Engineer--Healthcare_JR01756",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "Technical Support Engineer- Healthcare",
-   "company": "Merative",
-   "location": "Remote – United States",
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "fit": "stretch",
-   "experience": "None required — 1 year preferred",
-   "evidence": "1–3 years of experience with medical information systems such as RIS, PACS, HIS, or EMR",
-   "notes": [
-    "No experience stated, but this title usually expects some"
-   ],
-   "url": "https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Technical-Support-Engineer--Healthcare_JR01756",
-   "posted_at": "2026-11-16T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-11-23T11:15:18Z",
-   "salary": null,
-   "source": "workday"
-  },
-  {
    "id": "workable:bask-health-1:0F7C20F77C",
    "section": "Remote",
    "miles": null,
@@ -593,6 +638,30 @@
    "first_seen_at": "2026-11-14T07:10:38Z",
    "salary": null,
    "source": "workable"
+  },
+  {
+   "id": "ashby:ashby:80c20b00-c3c3-441b-95bd-56eb870e77fb",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "Product Support Engineer - NAMER",
+   "company": "Ashby",
+   "location": "Remote - US",
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "fit": "stretch",
+   "experience": "No years of experience stated",
+   "evidence": "",
+   "notes": [
+    "No experience stated, but this title usually expects some",
+    "Shift work mentioned: 24/7"
+   ],
+   "url": "https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb",
+   "posted_at": "2026-11-13T19:28:59.743+00:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-11-13T20:28:37Z",
+   "salary": "$75K – $140K • Offers Equity • Multiple Ranges",
+   "source": "ashby"
   },
   {
    "id": "rippling:rippling:eae8615d-58fb-4e2f-bf8d-0e4c2bc6dbbd",

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T12:14:23Z",
- "fetched_at": "2026-12-09T12:14:23Z",
+ "generated_at": "2026-12-09T19:01:37Z",
+ "fetched_at": "2026-12-09T19:01:37Z",
  "scope": "full",
- "duration_seconds": 611.4,
+ "duration_seconds": 663.1,
  "boards_total": 3916,
  "boards_by_source": {
   "nlx": 1,
@@ -21,45 +21,46 @@
   "breezy": 20,
   "eightfold": 1
  },
- "quarantined": 239,
- "fetched_ok": 3276,
- "fetch_errors": 401,
+ "quarantined": 235,
+ "fetched_ok": 3290,
+ "fetch_errors": 391,
  "errors_by_source": {
-  "workday": 213,
+  "workday": 207,
+  "lever": 3,
+  "ashby": 4,
   "greenhouse": 3,
-  "workable": 183,
-  "ashby": 2
+  "workable": 174
  },
- "fetch_success_rate": 0.891,
- "snapshots_complete": 3124,
- "snapshots_partial": 152,
- "jobs_seen": 206162,
- "roles_matched": 35,
+ "fetch_success_rate": 0.894,
+ "snapshots_complete": 3132,
+ "snapshots_partial": 158,
+ "jobs_seen": 206637,
+ "roles_matched": 38,
  "dropped_by_reason": {
-  "active-clearance-required": 32,
+  "active-clearance-required": 31,
   "level-2-unverifiable": 1,
-  "not-it-role": 199373,
-  "outside-area": 5238,
-  "requires-2-years-experience": 11,
+  "not-it-role": 199807,
+  "outside-area": 5260,
+  "requires-2-years-experience": 12,
   "requires-3-years-experience": 16,
   "requires-4-years-experience": 4,
   "requires-5-years-experience": 11,
   "requires-7-years-experience": 1,
   "requires-8-years-experience": 1,
-  "senior-title": 1400,
+  "senior-title": 1416,
   "stale-posting": 34,
   "unconfirmed-it-role": 5
  },
- "detail_fetches": 0,
+ "detail_fetches": 1,
  "closed_by_posting_check": 0,
  "purged_this_run": 0,
- "new_this_run": 0,
+ "new_this_run": 3,
  "local_sources": [
   {
    "key": "neogov:casselberry",
    "name": "City of Casselberry",
    "ats": "neogov",
-   "jobs": 5,
+   "jobs": 6,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -169,7 +170,7 @@
    "key": "neogov:winterpark",
    "name": "City of Winter Park",
    "ats": "neogov",
-   "jobs": 1,
+   "jobs": 2,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -180,8 +181,8 @@
    "key": "nlx:kissimmee-fl",
    "name": "NLx / DEJobs (50 mi of Kissimmee)",
    "ats": "nlx",
-   "jobs": 612,
-   "kept": 8,
+   "jobs": 618,
+   "kept": 10,
    "complete": true,
    "error": null,
    "partial_reason": null,
@@ -202,10 +203,10 @@
    "key": "workday:cityoforlando:cityoforlandocareers",
    "name": "City of Orlando",
    "ats": "workday",
-   "jobs": 0,
+   "jobs": 43,
    "kept": 0,
-   "complete": false,
-   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cityoforlando.wd5.myworkdayjobs.com/wday/cxs/cityoforlando/CityofOrlandoCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "complete": true,
+   "error": null,
    "partial_reason": null,
    "partial_detail": null
   },
@@ -213,93 +214,95 @@
    "key": "workday:ucf:careers",
    "name": "University of Central Florida",
    "ats": "workday",
-   "jobs": 0,
+   "jobs": 59,
    "kept": 0,
-   "complete": false,
-   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ucf.wd1.myworkdayjobs.com/wday/cxs/ucf/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "complete": true,
+   "error": null,
    "partial_reason": null,
    "partial_detail": null
   }
  ],
- "local_sources_ok": 13,
+ "local_sources_ok": 15,
  "local_sources_total": 15,
- "open_total": 47,
+ "open_total": 50,
  "open_by_section": {
-  "Remote": 34,
+  "Remote": 35,
   "Nearby": 6,
-  "Local": 7
+  "Local": 9
  },
  "open_by_fit": {
-  "beginner": 25,
-  "stretch": 19,
+  "beginner": 27,
+  "stretch": 20,
   "unverified": 3
  },
  "open_by_category": {
   "IT Operations": 5,
-  "IT Support / Technician": 28,
+  "IT Support / Technician": 30,
   "Network / NOC": 2,
   "Security (entry)": 2,
   "Systems / Infrastructure": 6,
-  "Help Desk / Service Desk": 2,
+  "Help Desk / Service Desk": 3,
   "Technical Support (customer-facing)": 2
  },
  "open_by_employment": {
   "Internship": 5,
-  "Not stated": 39,
-  "Temporary / contract": 3
+  "Not stated": 40,
+  "Temporary / contract": 4,
+  "Full-time": 1
  },
  "open_by_source": {
   "ashby": 10,
-  "greenhouse": 10,
-  "nlx": 8,
+  "greenhouse": 11,
+  "nlx": 10,
   "recruitee": 1,
   "rippling": 3,
   "smartrecruiters": 2,
   "workable": 1,
   "workday": 12
  },
- "posted_date_coverage": 0.936,
+ "posted_date_coverage": 0.94,
  "last_full": {
-  "fetched_at": "2026-12-09T12:14:23Z",
-  "duration_seconds": 611.4,
+  "fetched_at": "2026-12-09T19:01:37Z",
+  "duration_seconds": 663.1,
   "boards_total": 3916,
-  "fetched_ok": 3276,
-  "fetch_errors": 401,
-  "fetch_success_rate": 0.891,
-  "jobs_seen": 206162,
-  "roles_matched": 35,
+  "fetched_ok": 3290,
+  "fetch_errors": 391,
+  "fetch_success_rate": 0.894,
+  "jobs_seen": 206637,
+  "roles_matched": 38,
   "errors_by_source": {
-   "workday": 213,
+   "workday": 207,
+   "lever": 3,
+   "ashby": 4,
    "greenhouse": 3,
-   "workable": 183,
-   "ashby": 2
+   "workable": 174
   }
  },
  "provider_outages": {
-  "workable": 0.688,
-  "workday": 0.844
+  "workable": 0.654,
+  "workday": 0.828
  },
- "workday_cursor": 1580,
+ "workday_cursor": 1830,
  "provider_last_ok": {
-  "greenhouse": "2026-12-09T12:14:23Z",
-  "lever": "2026-12-09T12:14:23Z",
-  "ashby": "2026-12-09T12:14:23Z",
-  "smartrecruiters": "2026-12-09T12:14:23Z",
-  "rippling": "2026-12-09T12:14:23Z",
-  "oracle": "2026-12-09T12:14:23Z",
-  "breezy": "2026-12-09T12:14:23Z"
+  "greenhouse": "2026-12-09T19:01:37Z",
+  "lever": "2026-12-09T19:01:37Z",
+  "ashby": "2026-12-09T19:01:37Z",
+  "smartrecruiters": "2026-12-09T19:01:37Z",
+  "rippling": "2026-12-09T19:01:37Z",
+  "oracle": "2026-12-09T19:01:37Z",
+  "breezy": "2026-12-09T19:01:37Z"
  },
  "provider_failing_since": {
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
  "quarantined_by_source": {
-  "greenhouse": 82,
+  "greenhouse": 83,
   "recruitee": 2,
-  "ashby": 95,
+  "ashby": 93,
   "rippling": 8,
-  "lever": 51,
+  "lever": 48,
   "oracle": 1
  },
- "rendered_at": "2026-12-09T12:14:23Z"
+ "rendered_at": "2026-12-09T19:01:37Z"
 }

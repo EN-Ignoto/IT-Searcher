@@ -1588,6 +1588,30 @@
   "title": "AI & Technology Support Intern (Job 1552)",
   "v": 5
  },
+ "greenhouse:doma:8464091": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Temporary / contract",
+   "evidence": "This is a development-focused opportunity for someone with approximately one to two years of experience who wants to build a strong foundation in IT operations",
+   "experience": "1 year required",
+   "fit": "stretch",
+   "miles": null,
+   "notes": [
+    "Mentions Security+/Network+"
+   ],
+   "posted_at": "2026-12-09T09:31:32-05:00",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": true,
+   "section": "Remote",
+   "verdict": "keep"
+  },
+  "at": "2026-12-09T18:50:34Z",
+  "location": "Remote USA",
+  "seen": "2026-12-09",
+  "title": "IT Specialist",
+  "v": 5
+ },
  "greenhouse:doordashusa:8267987": {
   "a": {
    "category": "IT Support / Technician",
@@ -3302,6 +3326,28 @@
   "title": "Application Systems Admin (Bilingual-Spanish)",
   "v": 5
  },
+ "lever:makpar:226f1ad5-260c-4c08-89b2-99317a54a791": {
+  "a": {
+   "category": "Help Desk / Service Desk",
+   "employment": "Not stated",
+   "evidence": "Two (2) or more years of customer service, help desk, service desk, technical support, or related end-user support experience.",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-11-20T20:34:37Z",
+   "posted_at_source": null,
+   "reason": "requires-2-years-experience",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-09T18:50:34Z",
+  "location": "Remote, US-Based",
+  "seen": "2026-12-09",
+  "title": "Help Desk Specialist",
+  "v": 5
+ },
  "lever:makpar:54e2c175-5bb1-4347-9d3b-c5a7ff4c087a": {
   "a": {
    "category": "Help Desk / Service Desk",
@@ -3663,6 +3709,30 @@
   "location": "Orlando, FL",
   "seen": "2026-11-23",
   "title": "eCommerce Specialist-Internet Help Desk, DC (Orlando, FL) Bench - FT",
+  "v": 5
+ },
+ "nlx:kissimmee-fl:0EB41322ED8F4001B5CE5A7A7696FEA6": {
+  "a": {
+   "category": "Help Desk / Service Desk",
+   "employment": "Full-time",
+   "evidence": "+ 3+ years of experience in related field",
+   "experience": "None required — 3 years preferred",
+   "fit": "beginner",
+   "miles": 25.8,
+   "notes": [
+    "Mentions Security+/Network+"
+   ],
+   "posted_at": "2026-12-09T16:58:25Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Local",
+   "verdict": "keep"
+  },
+  "at": "2026-12-09T18:50:34Z",
+  "location": "Altamonte Springs, FL",
+  "seen": "2026-12-09",
+  "title": "Associate IT Service Desk Analyst",
   "v": 5
  },
  "nlx:kissimmee-fl:120798FCE087496FA4B281D51958B409": {
@@ -5372,6 +5442,28 @@
   "title": "Information Technology Analyst",
   "v": 5
  },
+ "nlx:kissimmee-fl:AFC76DBEEC054422AC4C4C708E2B3882": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "beginner",
+   "miles": 16.7,
+   "notes": [],
+   "posted_at": "2026-12-09T15:04:05Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Local",
+   "verdict": "keep"
+  },
+  "at": "2026-12-09T18:50:34Z",
+  "location": "Orlando, FL",
+  "seen": "2026-12-09",
+  "title": "Microsoft Technology Associate (SLED)",
+  "v": 5
+ },
  "nlx:kissimmee-fl:B05E968851864B6DBD9E45D4E91C8BE5": {
   "a": {
    "category": "IT Support / Technician",
@@ -6366,7 +6458,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Nashville, TN, United States; Orlando, FL, United States; Kansas City, MO, United States; United States",
-  "seen": "2026-12-02",
+  "seen": "2026-12-09",
   "title": "Support Engineer - Incident",
   "v": 5
  },
@@ -6951,6 +7043,28 @@
   "location": "Remote (United States)",
   "seen": "2026-12-09",
   "title": "Customer Support Specialist, Docs & Work Auth",
+  "v": 5
+ },
+ "rippling:rippling:add8e850-af10-41a8-9f44-f8461c07e1ef": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": null,
+   "posted_at_source": null,
+   "reason": "unconfirmed-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-09T18:50:34Z",
+  "location": "Remote (United States)",
+  "seen": "2026-12-09",
+  "title": "Customer Support Specialist, Contractor Hub",
   "v": 5
  },
  "rippling:rippling:c86a2631-f926-418b-b4e1-0f48cd0c5b6b": {
@@ -7690,7 +7804,7 @@
   },
   "at": "2026-11-22T07:34:48Z",
   "location": "Orlando - FL",
-  "seen": "2026-12-06",
+  "seen": "2026-12-09",
   "title": "Community Crisis Support Specialist (OPD)",
   "v": 5
  },

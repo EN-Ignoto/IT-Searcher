@@ -5,8 +5,32 @@
   <subtitle>Local first, then remote roles open to Florida. Newest finds first.</subtitle>
   <link href="https://en-ignoto.github.io/IT-Searcher/feed.xml" rel="self"/>
   <link href="https://en-ignoto.github.io/IT-Searcher/"/>
-  <updated>2026-12-09T12:14:23Z</updated>
+  <updated>2026-12-09T19:01:37Z</updated>
   <author><name>IT Searcher</name><uri>https://github.com/EN-Ignoto/IT-Searcher</uri></author>
+  <entry>
+    <id>urn:it-searcher:nlx:kissimmee-fl:0EB41322ED8F4001B5CE5A7A7696FEA6</id>
+    <title>[Local] Associate IT Service Desk Analyst — AdventHealth</title>
+    <link href="https://dejobs.org/altamonte-springs-fl/associate-it-service-desk-analyst/0EB41322ED8F4001B5CE5A7A7696FEA6/job/"/>
+    <updated>2026-12-09T19:01:37Z</updated>
+    <category term="Local"/>
+    <summary>Altamonte Springs, FL · 26 mi · Full-time · Beginner-friendly · None required — 3 years preferred · Mentions Security+/Network+</summary>
+  </entry>
+  <entry>
+    <id>urn:it-searcher:nlx:kissimmee-fl:AFC76DBEEC054422AC4C4C708E2B3882</id>
+    <title>[Local] Microsoft Technology Associate (SLED) — Softchoice</title>
+    <link href="https://dejobs.org/orlando-fl/microsoft-technology-associate-sled/AFC76DBEEC054422AC4C4C708E2B3882/job/"/>
+    <updated>2026-12-09T19:01:37Z</updated>
+    <category term="Local"/>
+    <summary>Orlando, FL · 17 mi · Not stated · Beginner-friendly · No years of experience stated</summary>
+  </entry>
+  <entry>
+    <id>urn:it-searcher:greenhouse:doma:8464091</id>
+    <title>[Remote] IT Specialist — Doma</title>
+    <link href="https://job-boards.greenhouse.io/doma/jobs/8464091"/>
+    <updated>2026-12-09T19:01:37Z</updated>
+    <category term="Remote"/>
+    <summary>Remote USA · Temporary / contract · Stretch · 1 year required · Mentions Security+/Network+</summary>
+  </entry>
   <entry>
     <id>urn:it-searcher:ashby:ashby:c7ba0874-6528-4abe-9aa5-75389b994c91</id>
     <title>[Remote] Technical Support Engineer - NAMER — Ashby</title>

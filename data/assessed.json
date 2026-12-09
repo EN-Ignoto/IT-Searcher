@@ -3599,6 +3599,28 @@
   "title": "Wholesale Payments Dedicated Support Specialist",
   "v": 5
  },
+ "nlx:kissimmee-fl:06B72AA79CFB4F3187A440B0436732E8": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Internship",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 38.8,
+   "notes": [],
+   "posted_at": "2026-12-09T05:02:58Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": false,
+   "section": "Nearby",
+   "verdict": "reject"
+  },
+  "at": "2026-12-09T12:04:12Z",
+  "location": "Lakeland, FL",
+  "seen": "2026-12-09",
+  "title": "Technical Analyst Intern PRN",
+  "v": 5
+ },
  "nlx:kissimmee-fl:09D679410B004DACB96FE254FA680834": {
   "a": {
    "category": "IT Support / Technician",
@@ -3685,6 +3707,28 @@
   "location": "Lake Mary, FL",
   "seen": "2026-12-09",
   "title": "IT Specialist",
+  "v": 5
+ },
+ "nlx:kissimmee-fl:14689CE2CEDF420A858F690EA1551085": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "n both indoor and outdoor locations.\n+ Excellent written and oral communication skills.\n+ Active DoD Secret clearance. (U.S. Citizenship is required)\n+ Must be a resident of Orland",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 16.7,
+   "notes": [],
+   "posted_at": "2026-12-09T06:55:20Z",
+   "posted_at_source": null,
+   "reason": "active-clearance-required",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-09T12:04:12Z",
+  "location": "Orlando, FL",
+  "seen": "2026-12-09",
+  "title": "Field Service Technician",
   "v": 5
  },
  "nlx:kissimmee-fl:1BF8A4C751A5403B9CF04355D244A2C1": {

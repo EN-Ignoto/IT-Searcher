@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T04:52:18Z",
- "data_as_of": "2026-12-09T04:52:18Z",
- "rendered_at": "2026-12-09T04:52:18Z",
+ "generated_at": "2026-12-09T12:14:23Z",
+ "data_as_of": "2026-12-09T12:14:23Z",
+ "rendered_at": "2026-12-09T12:14:23Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 48,
+ "count": 47,
  "jobs": [
   {
    "id": "smartrecruiters:Intuitive:744000165308269",
@@ -414,27 +414,6 @@
    "posted_at": "2026-12-07T12:28:47-05:00",
    "posted_at_source": "exact",
    "first_seen_at": "2026-12-07T21:54:12Z",
-   "salary": null,
-   "source": "greenhouse"
-  },
-  {
-   "id": "greenhouse:dlhcorporation:5316431007",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "AI & Technology Support Intern (Job 1552)",
-   "company": "DLH",
-   "location": "United States - Remote",
-   "category": "IT Support / Technician",
-   "employment": "Internship",
-   "fit": "beginner",
-   "experience": "Internship — no experience requirement stated",
-   "evidence": "",
-   "notes": [],
-   "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
-   "posted_at": "2026-12-04T13:17:13-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-04T19:34:04Z",
    "salary": null,
    "source": "greenhouse"
   },

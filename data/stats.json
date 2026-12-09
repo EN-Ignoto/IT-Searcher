@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T04:52:18Z",
-  "fetched_at": "2026-12-09T04:52:18Z",
+  "generated_at": "2026-12-09T12:14:23Z",
+  "fetched_at": "2026-12-09T12:14:23Z",
   "scope": "full",
-  "duration_seconds": 556.7,
+  "duration_seconds": 611.4,
   "boards_total": 3916,
   "boards_by_source": {
     "nlx": 1,
@@ -22,38 +22,38 @@
     "eightfold": 1
   },
   "quarantined": 239,
-  "fetched_ok": 3260,
-  "fetch_errors": 417,
+  "fetched_ok": 3276,
+  "fetch_errors": 401,
   "errors_by_source": {
-    "workday": 228,
-    "greenhouse": 4,
+    "workday": 213,
+    "greenhouse": 3,
     "workable": 183,
-    "oracle": 2
+    "ashby": 2
   },
-  "fetch_success_rate": 0.887,
-  "snapshots_complete": 3105,
-  "snapshots_partial": 155,
-  "jobs_seen": 205389,
+  "fetch_success_rate": 0.891,
+  "snapshots_complete": 3124,
+  "snapshots_partial": 152,
+  "jobs_seen": 206162,
   "roles_matched": 35,
   "dropped_by_reason": {
-    "active-clearance-required": 31,
+    "active-clearance-required": 32,
     "level-2-unverifiable": 1,
-    "not-it-role": 198583,
-    "outside-area": 5236,
+    "not-it-role": 199373,
+    "outside-area": 5238,
     "requires-2-years-experience": 11,
     "requires-3-years-experience": 16,
     "requires-4-years-experience": 4,
     "requires-5-years-experience": 11,
     "requires-7-years-experience": 1,
     "requires-8-years-experience": 1,
-    "senior-title": 1416,
-    "stale-posting": 38,
+    "senior-title": 1400,
+    "stale-posting": 34,
     "unconfirmed-it-role": 5
   },
-  "detail_fetches": 1,
+  "detail_fetches": 0,
   "closed_by_posting_check": 0,
   "purged_this_run": 0,
-  "new_this_run": 4,
+  "new_this_run": 0,
   "local_sources": [
     {
       "key": "neogov:casselberry",
@@ -125,7 +125,7 @@
       "key": "neogov:osceola",
       "name": "Osceola County",
       "ats": "neogov",
-      "jobs": 17,
+      "jobs": 10,
       "kept": 0,
       "complete": true,
       "error": null,
@@ -180,7 +180,7 @@
       "key": "nlx:kissimmee-fl",
       "name": "NLx / DEJobs (50 mi of Kissimmee)",
       "ats": "nlx",
-      "jobs": 615,
+      "jobs": 612,
       "kept": 8,
       "complete": true,
       "error": null,
@@ -223,20 +223,20 @@
   ],
   "local_sources_ok": 13,
   "local_sources_total": 15,
-  "open_total": 48,
+  "open_total": 47,
   "open_by_section": {
-    "Remote": 35,
+    "Remote": 34,
     "Nearby": 6,
     "Local": 7
   },
   "open_by_fit": {
-    "beginner": 26,
+    "beginner": 25,
     "stretch": 19,
     "unverified": 3
   },
   "open_by_category": {
     "IT Operations": 5,
-    "IT Support / Technician": 29,
+    "IT Support / Technician": 28,
     "Network / NOC": 2,
     "Security (entry)": 2,
     "Systems / Infrastructure": 6,
@@ -244,13 +244,13 @@
     "Technical Support (customer-facing)": 2
   },
   "open_by_employment": {
-    "Internship": 6,
+    "Internship": 5,
     "Not stated": 39,
     "Temporary / contract": 3
   },
   "open_by_source": {
     "ashby": 10,
-    "greenhouse": 11,
+    "greenhouse": 10,
     "nlx": 8,
     "recruitee": 1,
     "rippling": 3,
@@ -258,48 +258,48 @@
     "workable": 1,
     "workday": 12
   },
-  "posted_date_coverage": 0.938,
+  "posted_date_coverage": 0.936,
   "last_full": {
-    "fetched_at": "2026-12-09T04:52:18Z",
-    "duration_seconds": 556.7,
+    "fetched_at": "2026-12-09T12:14:23Z",
+    "duration_seconds": 611.4,
     "boards_total": 3916,
-    "fetched_ok": 3260,
-    "fetch_errors": 417,
-    "fetch_success_rate": 0.887,
-    "jobs_seen": 205389,
+    "fetched_ok": 3276,
+    "fetch_errors": 401,
+    "fetch_success_rate": 0.891,
+    "jobs_seen": 206162,
     "roles_matched": 35,
     "errors_by_source": {
-      "workday": 228,
-      "greenhouse": 4,
+      "workday": 213,
+      "greenhouse": 3,
       "workable": 183,
-      "oracle": 2
+      "ashby": 2
     }
   },
   "provider_outages": {
-    "workday": 0.904,
-    "workable": 0.688
+    "workable": 0.688,
+    "workday": 0.844
   },
-  "workday_cursor": 1330,
+  "workday_cursor": 1580,
   "provider_last_ok": {
-    "greenhouse": "2026-12-09T04:52:18Z",
-    "lever": "2026-12-09T04:52:18Z",
-    "ashby": "2026-12-09T04:52:18Z",
-    "smartrecruiters": "2026-12-09T04:52:18Z",
-    "rippling": "2026-12-09T04:52:18Z",
-    "oracle": "2026-12-09T04:52:18Z",
-    "breezy": "2026-12-09T04:52:18Z"
+    "greenhouse": "2026-12-09T12:14:23Z",
+    "lever": "2026-12-09T12:14:23Z",
+    "ashby": "2026-12-09T12:14:23Z",
+    "smartrecruiters": "2026-12-09T12:14:23Z",
+    "rippling": "2026-12-09T12:14:23Z",
+    "oracle": "2026-12-09T12:14:23Z",
+    "breezy": "2026-12-09T12:14:23Z"
   },
   "provider_failing_since": {
     "workday": "2026-11-26T12:46:42Z",
     "workable": "2026-11-26T12:46:42Z"
   },
   "quarantined_by_source": {
-    "greenhouse": 81,
+    "greenhouse": 82,
     "recruitee": 2,
-    "ashby": 96,
+    "ashby": 95,
     "rippling": 8,
     "lever": 51,
     "oracle": 1
   },
-  "rendered_at": "2026-12-09T04:52:18Z"
+  "rendered_at": "2026-12-09T12:14:23Z"
 }

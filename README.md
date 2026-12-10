@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 10, 2026 03:56 UTC · 51 open roles: 10 local, 6 nearby, 35 remote._
+_Data as of Dec 10, 2026 08:14 UTC · 50 open roles: 9 local, 6 nearby, 35 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -16,7 +16,7 @@ Someone starting in IT: Network+ and Security+, customer-service experience, stu
 - **Stretch**: about a year is required, a requirement may be met by education or certifications, or the title is a level II.
 - **Check requirements**: the posting text could not be read; open it before applying.
 
-## Local (10)
+## Local (9)
 
 _Within 30 miles of Kissimmee._
 
@@ -28,7 +28,6 @@ _Within 30 miles of Kissimmee._
 | [Field Service Support Engineer 2](https://jobs.smartrecruiters.com/Intuitive/744000165308269) | Intuitive Surgical | Orlando, FL, United States (Remote) · 17 mi | Not stated | Stretch | None required — 1 year preferred · Level II title; Shift work mentioned: second shift | Dec 4 |
 | [Technical Support Analyst I (Bilingual English / Spanish)](https://dejobs.org/maitland-fl/technical-support-analyst-i-bilingual-english-spanish/566ECFE8AA7640CE84A7D37C5AE541BC/job/) | ADP | Maitland, FL · 23 mi | Not stated | Beginner-friendly | No years of experience stated · Asks 1 year customer-service-type experience | Dec 3 |
 | [Field Service Technician](https://dejobs.org/orlando-fl/field-service-technician/94A67BBB3B7A4E96BC74DA0B7C469272/job/) | Xylem | Orlando, FL · 17 mi | Not stated | Beginner-friendly | No years of experience stated | Dec 2 |
-| [Network Engineering Intern- Orlando, FL](https://dejobs.org/orlando-fl/network-engineering-intern-orlando-fl/981A8B9398FA460BB894DEF12A4839BC/job/) | Serco | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated · Clearance must be obtainable; Mentions Security+/Network+ | Nov 24 |
 | [Jr. IT Support Specialist](https://halma.wd3.myworkdayjobs.com/halma/job/Orlando/Jr-IT-Support-Specialist_JR26_001243) | Ocean Optics | Orlando · 17 mi | Not stated | Beginner-friendly | 0+ years — open to no experience | Nov 11 |
 | [Systems Analyst II](https://dejobs.org/orlando-fl/systems-analyst-ii/C8E0E27BEA6445E8827427AEA8C3BD9E/job/) | CAI | Orlando, FL · 17 mi | Not stated | Stretch | No years of experience stated · Level II title; Mentions Security+/Network+ | Sep 11 |
 | [Help Desk Specialist](https://dejobs.org/orlando-fl/help-desk-specialist/6925AE191E7245C2AFF834232A57D1C2/job/) | Chenega Corporation | Orlando, FL · 17 mi | Not stated | Stretch | 1 year required · Shift work mentioned: rotating shift | Aug 21 |

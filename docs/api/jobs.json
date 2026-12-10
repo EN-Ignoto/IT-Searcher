@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T03:56:17Z",
- "data_as_of": "2026-12-10T03:56:17Z",
- "rendered_at": "2026-12-10T03:56:17Z",
+ "generated_at": "2026-12-10T08:14:24Z",
+ "data_as_of": "2026-12-10T08:14:24Z",
+ "rendered_at": "2026-12-10T08:14:24Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 51,
+ "count": 50,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:D09483EAF45E45C4A28C0FEDEEB5B0FB",
@@ -138,30 +138,6 @@
    "posted_at": "2026-12-02T05:40:30Z",
    "posted_at_source": "exact",
    "first_seen_at": "2026-12-02T18:20:03Z",
-   "salary": null,
-   "source": "nlx"
-  },
-  {
-   "id": "nlx:kissimmee-fl:981A8B9398FA460BB894DEF12A4839BC",
-   "section": "Local",
-   "miles": 16.7,
-   "remote": false,
-   "title": "Network Engineering Intern- Orlando, FL",
-   "company": "Serco",
-   "location": "Orlando, FL",
-   "category": "IT Operations",
-   "employment": "Internship",
-   "fit": "beginner",
-   "experience": "Internship — no experience requirement stated",
-   "evidence": "",
-   "notes": [
-    "Clearance must be obtainable",
-    "Mentions Security+/Network+"
-   ],
-   "url": "https://dejobs.org/orlando-fl/network-engineering-intern-orlando-fl/981A8B9398FA460BB894DEF12A4839BC/job/",
-   "posted_at": "2026-11-24T05:26:33Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-24T18:53:01Z",
    "salary": null,
    "source": "nlx"
   },

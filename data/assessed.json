@@ -4155,6 +4155,28 @@
   "title": "IT Systems Analyst Advisor",
   "v": 5
  },
+ "nlx:kissimmee-fl:41ADB2B506294C2AAF19CA4D27EE9603": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Full-time",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 16.7,
+   "notes": [],
+   "posted_at": "2026-12-10T07:18:30Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-10T08:13:20Z",
+  "location": "Orlando, FL",
+  "seen": "2026-12-10",
+  "title": "Full-Time Costuming Production Support Specialist, Walt Disney World",
+  "v": 5
+ },
  "nlx:kissimmee-fl:45560892642640C7AC2DD9E90F8A124C": {
   "a": {
    "category": "IT Support / Technician",
@@ -4307,6 +4329,28 @@
   "location": "Orlando, FL",
   "seen": "2026-12-10",
   "title": "Wholesale Payments Dedicated Support Specialist",
+  "v": 5
+ },
+ "nlx:kissimmee-fl:5391F111D4A44E6EAA523794EE6E1D41": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 47.8,
+   "notes": [],
+   "posted_at": "2026-12-10T07:26:06Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": false,
+   "section": "Nearby",
+   "verdict": "reject"
+  },
+  "at": "2026-12-10T08:13:20Z",
+  "location": "Melbourne, FL",
+  "seen": "2026-12-10",
+  "title": "Facilities Field Technician",
   "v": 5
  },
  "nlx:kissimmee-fl:553C486B55914816BD999B885D2CE197": {
@@ -4621,6 +4665,28 @@
   "location": "Winter Park, FL",
   "seen": "2026-12-02",
   "title": "Fiduciary Support Specialist II",
+  "v": 5
+ },
+ "nlx:kissimmee-fl:6AD9DE92D5B744248E9877366A775CE4": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Full-time",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 10.6,
+   "notes": [],
+   "posted_at": "2026-12-10T07:18:30Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-10T08:13:20Z",
+  "location": "Lake Buena Vista, FL",
+  "seen": "2026-12-10",
+  "title": "Full-Time Costuming Production Support Specialist, Walt Disney World",
   "v": 5
  },
  "nlx:kissimmee-fl:6C20E9F66111424E9F28E6738478B841": {

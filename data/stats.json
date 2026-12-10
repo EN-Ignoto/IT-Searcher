@@ -1,60 +1,42 @@
 {
-  "generated_at": "2026-12-10T03:56:17Z",
-  "fetched_at": "2026-12-10T03:56:17Z",
-  "scope": "full",
-  "duration_seconds": 609.5,
-  "boards_total": 3923,
+  "generated_at": "2026-12-10T08:14:24Z",
+  "fetched_at": "2026-12-10T08:14:24Z",
+  "scope": "local",
+  "duration_seconds": 64.4,
+  "boards_total": 15,
   "boards_by_source": {
     "nlx": 1,
     "neogov": 11,
     "peopleadmin": 1,
-    "workday": 252,
-    "greenhouse": 1255,
-    "lever": 459,
-    "ashby": 959,
-    "recruitee": 8,
-    "smartrecruiters": 323,
-    "rippling": 200,
-    "workable": 267,
-    "oracle": 165,
-    "amazon": 1,
-    "breezy": 20,
-    "eightfold": 1
+    "workday": 2
   },
-  "quarantined": 234,
-  "fetched_ok": 3270,
-  "fetch_errors": 419,
+  "quarantined": 0,
+  "fetched_ok": 2,
+  "fetch_errors": 13,
   "errors_by_source": {
     "neogov": 11,
-    "workday": 214,
-    "greenhouse": 5,
-    "workable": 182,
-    "ashby": 7
+    "workday": 2
   },
-  "fetch_success_rate": 0.886,
-  "snapshots_complete": 3121,
-  "snapshots_partial": 149,
-  "jobs_seen": 205967,
-  "roles_matched": 36,
+  "fetch_success_rate": 0.133,
+  "snapshots_complete": 2,
+  "snapshots_partial": 0,
+  "jobs_seen": 629,
+  "roles_matched": 10,
   "dropped_by_reason": {
-    "active-clearance-required": 30,
-    "level-2-unverifiable": 1,
-    "not-it-role": 199143,
-    "outside-area": 5253,
-    "requires-2-years-experience": 12,
-    "requires-3-years-experience": 16,
-    "requires-4-years-experience": 4,
-    "requires-5-years-experience": 11,
-    "requires-7-years-experience": 1,
+    "active-clearance-required": 4,
+    "not-it-role": 587,
+    "requires-2-years-experience": 4,
+    "requires-3-years-experience": 1,
+    "requires-4-years-experience": 2,
+    "requires-5-years-experience": 3,
     "requires-8-years-experience": 1,
-    "senior-title": 1420,
-    "stale-posting": 34,
-    "unconfirmed-it-role": 5
+    "senior-title": 15,
+    "stale-posting": 2
   },
   "detail_fetches": 0,
   "closed_by_posting_check": 0,
   "purged_this_run": 0,
-  "new_this_run": 1,
+  "new_this_run": 0,
   "local_sources": [
     {
       "key": "neogov:casselberry",
@@ -181,7 +163,7 @@
       "key": "nlx:kissimmee-fl",
       "name": "NLx / DEJobs (50 mi of Kissimmee)",
       "ats": "nlx",
-      "jobs": 615,
+      "jobs": 621,
       "kept": 10,
       "complete": true,
       "error": null,
@@ -224,19 +206,19 @@
   ],
   "local_sources_ok": 2,
   "local_sources_total": 15,
-  "open_total": 51,
+  "open_total": 50,
   "open_by_section": {
     "Remote": 35,
     "Nearby": 6,
-    "Local": 10
+    "Local": 9
   },
   "open_by_fit": {
-    "beginner": 27,
+    "beginner": 26,
     "stretch": 21,
     "unverified": 3
   },
   "open_by_category": {
-    "IT Operations": 5,
+    "IT Operations": 4,
     "IT Support / Technician": 31,
     "Network / NOC": 2,
     "Security (entry)": 2,
@@ -245,7 +227,7 @@
     "Technical Support (customer-facing)": 2
   },
   "open_by_employment": {
-    "Internship": 5,
+    "Internship": 4,
     "Not stated": 41,
     "Temporary / contract": 4,
     "Full-time": 1
@@ -253,14 +235,14 @@
   "open_by_source": {
     "ashby": 10,
     "greenhouse": 11,
-    "nlx": 11,
+    "nlx": 10,
     "recruitee": 1,
     "rippling": 3,
     "smartrecruiters": 2,
     "workable": 1,
     "workday": 12
   },
-  "posted_date_coverage": 0.941,
+  "posted_date_coverage": 0.94,
   "last_full": {
     "fetched_at": "2026-12-10T03:56:17Z",
     "duration_seconds": 609.5,
@@ -278,10 +260,7 @@
       "ashby": 7
     }
   },
-  "provider_outages": {
-    "workday": 0.848,
-    "workable": 0.682
-  },
+  "provider_outages": {},
   "workday_cursor": 81,
   "provider_last_ok": {
     "greenhouse": "2026-12-10T03:56:17Z",
@@ -296,13 +275,6 @@
     "workday": "2026-11-26T12:46:42Z",
     "workable": "2026-11-26T12:46:42Z"
   },
-  "quarantined_by_source": {
-    "greenhouse": 81,
-    "recruitee": 2,
-    "ashby": 91,
-    "rippling": 8,
-    "lever": 51,
-    "oracle": 1
-  },
-  "rendered_at": "2026-12-10T03:56:17Z"
+  "quarantined_by_source": {},
+  "rendered_at": "2026-12-10T08:14:24Z"
 }

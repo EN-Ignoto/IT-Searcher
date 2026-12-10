@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 10, 2026 08:14 UTC · 50 open roles: 9 local, 6 nearby, 35 remote._
+_Data as of Dec 10, 2026 23:47 UTC · 49 open roles: 9 local, 7 nearby, 33 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -32,20 +32,21 @@ _Within 30 miles of Kissimmee._
 | [Systems Analyst II](https://dejobs.org/orlando-fl/systems-analyst-ii/C8E0E27BEA6445E8827427AEA8C3BD9E/job/) | CAI | Orlando, FL · 17 mi | Not stated | Stretch | No years of experience stated · Level II title; Mentions Security+/Network+ | Sep 11 |
 | [Help Desk Specialist](https://dejobs.org/orlando-fl/help-desk-specialist/6925AE191E7245C2AFF834232A57D1C2/job/) | Chenega Corporation | Orlando, FL · 17 mi | Not stated | Stretch | 1 year required · Shift work mentioned: rotating shift | Aug 21 |
 
-## Nearby (6)
+## Nearby (7)
 
 _30 to 50 miles from Kissimmee._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
-| 🆕 [Data & Control Systems Technician (Starship Launch Hardware)](https://boards.greenhouse.io/spacex/jobs/8944758002?gh_jid=8944758002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 1 year required | Dec 7 |
+| 🆕 [IT Support Technician](https://boards.greenhouse.io/spacex/jobs/8981821002?gh_jid=8981821002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 1 year required · Mentions Security+/Network+; Shift work mentioned: 24x7 | Dec 10 |
+| [Data & Control Systems Technician (Starship Launch Hardware)](https://boards.greenhouse.io/spacex/jobs/8944758002?gh_jid=8944758002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 1 year required | Dec 7 |
 | [Data and Technology Specialist](https://dejobs.org/lake-mary-fl/data-and-technology-specialist/DDAEB1EA359745DE949E6EA4A0B0F453/job/) | Deloitte | Lake Mary, FL · 33 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Asks 4 years customer-service-type experience; Bachelor's degree listed | Nov 12 |
 | [RSC IT Coordinator, 1st shift](https://acehardware.wd1.myworkdayjobs.com/External/job/FL---Plant-City/RSC-IT-Coordinator--1st-shift_REQ-35089) | Ace Hardware | FL - Plant City · 47 mi | Not stated | Beginner-friendly | No years of experience stated | Nov 11 |
 | [Technology Support Contractor: 0-2 years (Entry) / Contract / Onsite](https://dejobs.org/lake-mary-fl/technology-support-contractor-0-2-years-entry-contract-onsite/5B713C96FFEA4AA999C7F143B7BA15D1/job/) | Kelly Services | Lake Mary, FL · 33 mi | Temporary / contract | Beginner-friendly | 0+ years — open to no experience | Nov 3 |
 | [Systems Administrator](https://dejobs.org/melbourne-fl/systems-administrator/BA38F247D143423F9128A685CDE65234/job/) | V2X | Melbourne, FL · 48 mi | Not stated | Stretch | None required — 5 years preferred · Clearance must be obtainable; No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 3 |
 | [IT Associate I](https://boards.greenhouse.io/relativity/jobs/8910062002?gh_jid=8910062002) | Relativity Space | Cape Canaveral, Florida, United States · 49 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Mentions Security+/Network+ | Oct 23 |
 
-## Remote (35)
+## Remote (33)
 
 _Remote, and open to Florida residents._
 
@@ -54,9 +55,8 @@ _Remote, and open to Florida residents._
 | 🆕 [IT Specialist](https://job-boards.greenhouse.io/doma/jobs/8464091) | Doma | Remote USA | Temporary / contract | Stretch | 1 year required · Mentions Security+/Network+ | Dec 9 |
 | 🆕 [IT Support Specialist](https://ats.rippling.com/aalyria-careers/jobs/8a76a852-0e19-4b7b-9dbe-56f840e760b6) | Aalyria | Remote (United States) | Not stated | Check requirements | Posting text unavailable — check requirements | found Dec 9 |
 | 🆕 [Technical Support Specialist II (12 month FTC)](https://job-boards.greenhouse.io/smartsheet/jobs/8465823) | Smartsheet | -REMOTE, AU- | Temporary / contract | Stretch | 1 year required — or equivalent · Remote region not stated | Dec 9 |
-| 🆕 [Technical Support Engineer - NAMER](https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91) | Ashby | Remote - US | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Dec 8 |
-| 🆕 [System Support Analyst I - (Windows/Linux/PACS)](https://jobs.smartrecruiters.com/Intelerad/744000165824509) | Intelerad | Remote, UNITED STATES, United States (Hybrid) | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24/7 | Dec 7 |
-| 🆕 [Product Support Specialist I](https://job-boards.greenhouse.io/avidxchangeinc/jobs/5315978007) | AvidXchange | Virtual | Not stated | Beginner-friendly | 0+ years — open to no experience · Remote region not stated | Dec 7 |
+| [System Support Analyst I - (Windows/Linux/PACS)](https://jobs.smartrecruiters.com/Intelerad/744000165824509) | Intelerad | Remote, UNITED STATES, United States (Hybrid) | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24/7 | Dec 7 |
+| [Product Support Specialist I](https://job-boards.greenhouse.io/avidxchangeinc/jobs/5315978007) | AvidXchange | Virtual | Not stated | Beginner-friendly | 0+ years — open to no experience · Remote region not stated | Dec 7 |
 | [Customer Support Specialist, B2B and Healthcare](https://jobs.ashbyhq.com/tonal/8770237d-f7e9-4dfe-b45f-3acc1d5f1043) | Tonal | US, Remote | Not stated | Beginner-friendly | Entry-level / no experience required | Dec 3 |
 | [Technical Support Engineer - Mobile](https://jobs.ashbyhq.com/iterable/a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca) | Iterable | REMOTE - US | Not stated | Stretch | 1 year required | Dec 3 |
 | [Support Specialist, Contract](https://jobs.ashbyhq.com/handshake/e9507060-81b9-44e2-b98e-c6dcf4c4c77b) | Handshake | Remote (USA) | Temporary / contract | Beginner-friendly | No years of experience stated | Dec 3 |
@@ -66,7 +66,6 @@ _Remote, and open to Florida residents._
 | [Application Support Specialist - Weekend Days (Fri, Sat, Sun, Mon)](https://job-boards.greenhouse.io/sironamedical/jobs/4757748005) | Sirona Medical | Remote | Not stated | Beginner-friendly | No years of experience stated · Asks 3 years customer-service-type experience; Remote region not stated | Nov 23 |
 | [Cyber Analyst](https://ats.rippling.com/conceptplus/jobs/90376de3-25e4-4831-b927-f618ed63c39c) | Concept Plus | Remote (United States) | Not stated | Check requirements | Posting text unavailable — check requirements | found Nov 20 |
 | [Technical Support Intern](https://apply.workable.com/bask-health-1/j/0F7C20F77C/) | Bask Health | United States (Remote) | Internship | Beginner-friendly | Entry-level / no experience required | Nov 13 |
-| [Product Support Engineer - NAMER](https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb) | Ashby | Remote - US | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 13 |
 | [Technical Support Specialist, Platform](https://ats.rippling.com/rippling/jobs/eae8615d-58fb-4e2f-bf8d-0e4c2bc6dbbd) | Rippling | Remote (United States) | Not stated | Check requirements | Posting text unavailable — check requirements | found Nov 12 |
 | [NOC Engineer](https://hardrockdigital.recruitee.com/o/noc-engineer-5) | Hard Rock Digital | United States, Florida, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Shift work mentioned: 2nd shifts | found Nov 12 |
 | [Service Desk Analyst I](https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Service-Desk-Analyst-I_R-188253-1) | Republic Services | Remote - USA | Not stated | Beginner-friendly | None required — 1 year preferred | Nov 10 |

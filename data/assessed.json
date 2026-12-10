@@ -1075,7 +1075,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-09T04:43:02Z",
+  "at": "2026-12-10T23:37:03Z",
   "location": "Tampa, FL",
   "seen": "2026-12-10",
   "title": "EHRM Ops Support Analyst (Remote Opportunity)",
@@ -1446,6 +1446,28 @@
   "location": "Remote - USA",
   "seen": "2026-11-24",
   "title": "Social Support Specialist I",
+  "v": 5
+ },
+ "greenhouse:coinbase:8474238": {
+  "a": {
+   "category": "Network / NOC",
+   "employment": "Not stated",
+   "evidence": "<li>5+ years of network engineering experience, including implementing, monitoring, and supporting production networks.</li>",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-10T18:05:32-05:00",
+   "posted_at_source": null,
+   "reason": "requires-5-years-experience",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-10T23:37:03Z",
+  "location": "Remote - USA",
+  "seen": "2026-12-10",
+  "title": "Network Engineer",
   "v": 5
  },
  "greenhouse:colabsoftware:5491010008": {
@@ -2894,6 +2916,31 @@
   "title": "Telecommunications Technician (Night Shift)",
   "v": 5
  },
+ "greenhouse:spacex:8981821002": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "<li>1+ years of professional experience building, deploying and troubleshooting computer systems, hardware, printers, software, and IP networks within an enterprise environment.</l",
+   "experience": "1 year required",
+   "fit": "stretch",
+   "miles": 49.4,
+   "notes": [
+    "Mentions Security+/Network+",
+    "Shift work mentioned: 24x7"
+   ],
+   "posted_at": "2026-12-10T18:13:03-05:00",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Nearby",
+   "verdict": "keep"
+  },
+  "at": "2026-12-10T23:37:03Z",
+  "location": "Cape Canaveral, FL",
+  "seen": "2026-12-10",
+  "title": "IT Support Technician",
+  "v": 5
+ },
  "greenhouse:spycloud:8221778003": {
   "a": {
    "category": "IT Support / Technician",
@@ -2954,10 +3001,10 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-11-24T18:50:08Z",
+  "at": "2026-12-10T23:37:03Z",
   "location": "Chicago, Atlanta, US-Remote, Toro",
   "seen": "2026-12-10",
-  "title": "Risk Operations Analyst - Restricted Business Operations",
+  "title": "Risk Operations Analyst",
   "v": 5
  },
  "greenhouse:supplyhouse:6140301004": {
@@ -3432,7 +3479,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-09T04:43:02Z",
+  "at": "2026-12-10T23:37:03Z",
   "location": "Remote",
   "seen": "2026-12-10",
   "title": "Application Systems Analyst II",
@@ -6887,7 +6934,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-09T04:43:02Z",
+  "at": "2026-12-10T23:37:03Z",
   "location": "Remote (United States)",
   "seen": "2026-12-10",
   "title": "IT Support Specialist",
@@ -6931,7 +6978,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-09T04:43:02Z",
+  "at": "2026-12-10T23:37:03Z",
   "location": "Remote (United States)",
   "seen": "2026-12-10",
   "title": "Cyber Analyst",
@@ -7129,7 +7176,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-09T04:43:02Z",
+  "at": "2026-12-10T23:37:03Z",
   "location": "Remote (United States)",
   "seen": "2026-12-10",
   "title": "Customer Support Specialist, Docs & Work Auth",
@@ -7151,7 +7198,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-09T18:50:34Z",
+  "at": "2026-12-10T23:37:03Z",
   "location": "Remote (United States)",
   "seen": "2026-12-10",
   "title": "Customer Support Specialist, Contractor Hub",
@@ -7173,7 +7220,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-09T04:43:02Z",
+  "at": "2026-12-10T23:37:03Z",
   "location": "Remote (United States)",
   "seen": "2026-12-10",
   "title": "Benefits Support Analyst, Missed Enrollments (US)",
@@ -7195,7 +7242,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-09T04:43:02Z",
+  "at": "2026-12-10T23:37:03Z",
   "location": "Remote (United States)",
   "seen": "2026-12-10",
   "title": "Technical Support Specialist, Platform",
@@ -7736,7 +7783,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "United States - Remote",
-  "seen": "2026-12-07",
+  "seen": "2026-12-10",
   "title": "Technical Support Representative - Remote",
   "v": 5
  },
@@ -7894,7 +7941,7 @@
   },
   "at": "2026-11-22T07:34:48Z",
   "location": "Orlando - FL",
-  "seen": "2026-12-09",
+  "seen": "2026-12-10",
   "title": "Community Crisis Support Specialist (OPD)",
   "v": 5
  },

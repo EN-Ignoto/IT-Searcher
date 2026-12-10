@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 09, 2026 19:01 UTC · 50 open roles: 9 local, 6 nearby, 35 remote._
+_Data as of Dec 10, 2026 03:56 UTC · 51 open roles: 10 local, 6 nearby, 35 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -16,12 +16,13 @@ Someone starting in IT: Network+ and Security+, customer-service experience, stu
 - **Stretch**: about a year is required, a requirement may be met by education or certifications, or the title is a level II.
 - **Check requirements**: the posting text could not be read; open it before applying.
 
-## Local (9)
+## Local (10)
 
 _Within 30 miles of Kissimmee._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
+| 🆕 [Technical Analyst](https://dejobs.org/kissimmee-fl/technical-analyst/D09483EAF45E45C4A28C0FEDEEB5B0FB/job/) | HCA Healthcare | Kissimmee, FL · 2 mi | Not stated | Stretch | 1 year required · Shift work mentioned: 24x7 | Dec 10 |
 | 🆕 [Microsoft Technology Associate (SLED)](https://dejobs.org/orlando-fl/microsoft-technology-associate-sled/AFC76DBEEC054422AC4C4C708E2B3882/job/) | Softchoice | Orlando, FL · 17 mi | Not stated | Beginner-friendly | No years of experience stated | Dec 9 |
 | 🆕 [Associate IT Service Desk Analyst](https://dejobs.org/altamonte-springs-fl/associate-it-service-desk-analyst/0EB41322ED8F4001B5CE5A7A7696FEA6/job/) | AdventHealth | Altamonte Springs, FL · 26 mi | Full-time | Beginner-friendly | None required — 3 years preferred · Mentions Security+/Network+ | Dec 9 |
 | [Field Service Support Engineer 2](https://jobs.smartrecruiters.com/Intuitive/744000165308269) | Intuitive Surgical | Orlando, FL, United States (Remote) · 17 mi | Not stated | Stretch | None required — 1 year preferred · Level II title; Shift work mentioned: second shift | Dec 4 |

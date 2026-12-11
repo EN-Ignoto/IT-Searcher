@@ -1,60 +1,33 @@
 {
- "generated_at": "2026-12-10T23:47:17Z",
- "fetched_at": "2026-12-10T23:47:17Z",
- "scope": "full",
- "duration_seconds": 613.6,
- "boards_total": 3923,
+ "generated_at": "2026-12-11T01:58:27Z",
+ "fetched_at": "2026-12-11T01:58:27Z",
+ "scope": "local",
+ "duration_seconds": 43.1,
+ "boards_total": 15,
  "boards_by_source": {
   "nlx": 1,
   "neogov": 11,
   "peopleadmin": 1,
-  "workday": 252,
-  "greenhouse": 1255,
-  "lever": 459,
-  "ashby": 959,
-  "recruitee": 8,
-  "smartrecruiters": 323,
-  "rippling": 200,
-  "workable": 267,
-  "oracle": 165,
-  "amazon": 1,
-  "breezy": 20,
-  "eightfold": 1
+  "workday": 2
  },
- "quarantined": 216,
- "fetched_ok": 3273,
- "fetch_errors": 434,
+ "quarantined": 0,
+ "fetched_ok": 14,
+ "fetch_errors": 1,
  "errors_by_source": {
-  "workday": 219,
-  "lever": 10,
-  "ashby": 11,
-  "greenhouse": 11,
-  "workable": 182,
-  "rippling": 1
+  "nlx": 1
  },
- "fetch_success_rate": 0.883,
- "snapshots_complete": 3121,
- "snapshots_partial": 152,
- "jobs_seen": 205589,
- "roles_matched": 37,
+ "fetch_success_rate": 0.933,
+ "snapshots_complete": 14,
+ "snapshots_partial": 0,
+ "jobs_seen": 166,
+ "roles_matched": 0,
  "dropped_by_reason": {
-  "active-clearance-required": 29,
-  "not-it-role": 198814,
-  "outside-area": 5246,
-  "requires-2-years-experience": 12,
-  "requires-3-years-experience": 13,
-  "requires-4-years-experience": 4,
-  "requires-5-years-experience": 12,
-  "requires-7-years-experience": 1,
-  "requires-8-years-experience": 1,
-  "senior-title": 1381,
-  "stale-posting": 34,
-  "unconfirmed-it-role": 5
+  "not-it-role": 166
  },
- "detail_fetches": 3,
+ "detail_fetches": 0,
  "closed_by_posting_check": 0,
  "purged_this_run": 0,
- "new_this_run": 1,
+ "new_this_run": 0,
  "local_sources": [
   {
    "key": "neogov:casselberry",
@@ -181,10 +154,10 @@
    "key": "nlx:kissimmee-fl",
    "name": "NLx / DEJobs (50 mi of Kissimmee)",
    "ats": "nlx",
-   "jobs": 622,
-   "kept": 10,
-   "complete": true,
-   "error": null,
+   "jobs": 0,
+   "kept": 0,
+   "complete": false,
+   "error": "HTTPStatusError: Server error '504 Gateway Time-out' for url 'https://prod-search-api.jobsyn.org/api/v1/solr/search?location=Kissimmee%2C+FL&r=50&q=%22CompTIA%22&page=2'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/504",
    "partial_reason": null,
    "partial_detail": null
   },
@@ -214,10 +187,10 @@
    "key": "workday:ucf:careers",
    "name": "University of Central Florida",
    "ats": "workday",
-   "jobs": 0,
+   "jobs": 56,
    "kept": 0,
-   "complete": false,
-   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ucf.wd1.myworkdayjobs.com/wday/cxs/ucf/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "complete": true,
+   "error": null,
    "partial_reason": null,
    "partial_detail": null
   }
@@ -279,10 +252,7 @@
    "rippling": 1
   }
  },
- "provider_outages": {
-  "workable": 0.682,
-  "workday": 0.872
- },
+ "provider_outages": {},
  "workday_cursor": 331,
  "provider_last_ok": {
   "greenhouse": "2026-12-10T23:47:17Z",
@@ -297,13 +267,6 @@
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
- "quarantined_by_source": {
-  "greenhouse": 76,
-  "recruitee": 2,
-  "rippling": 8,
-  "ashby": 87,
-  "lever": 42,
-  "oracle": 1
- },
- "rendered_at": "2026-12-10T23:47:17Z"
+ "quarantined_by_source": {},
+ "rendered_at": "2026-12-11T01:58:27Z"
 }

@@ -1194,6 +1194,11 @@
     "last_attempt_at": "2026-12-08T19:19:23Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
+  "nlx:kissimmee-fl": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-11T01:58:27Z",
+    "last_error": "HTTPStatusError: Server error '504 Gateway Time-out' for url 'https://prod-search-api.jobsyn.org/api/v1/solr/search?location=Kissimmee%2C+FL&r=50&q=%22CompTIA%22&page=2'\nFor more information check: ht"
+  },
   "oracle:fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com:cx_1002": {
     "consecutive_failures": 7,
     "last_attempt_at": "2026-12-08T19:19:23Z",

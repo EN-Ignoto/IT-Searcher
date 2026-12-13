@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T10:06:17Z",
- "fetched_at": "2026-12-12T10:06:17Z",
+ "generated_at": "2026-12-13T01:39:41Z",
+ "fetched_at": "2026-12-13T01:39:41Z",
  "scope": "full",
- "duration_seconds": 548.8,
+ "duration_seconds": 550.6,
  "boards_total": 3938,
  "boards_by_source": {
   "nlx": 1,
@@ -21,37 +21,40 @@
   "breezy": 20,
   "eightfold": 1
  },
- "quarantined": 249,
- "fetched_ok": 3276,
- "fetch_errors": 413,
+ "quarantined": 232,
+ "fetched_ok": 3275,
+ "fetch_errors": 431,
  "errors_by_source": {
   "workday": 230,
-  "workable": 182,
-  "lever": 1
+  "lever": 5,
+  "greenhouse": 5,
+  "ashby": 7,
+  "workable": 183,
+  "rippling": 1
  },
- "fetch_success_rate": 0.888,
- "snapshots_complete": 3126,
- "snapshots_partial": 150,
- "jobs_seen": 205350,
- "roles_matched": 38,
+ "fetch_success_rate": 0.884,
+ "snapshots_complete": 3118,
+ "snapshots_partial": 157,
+ "jobs_seen": 206074,
+ "roles_matched": 39,
  "dropped_by_reason": {
   "active-clearance-required": 29,
-  "not-it-role": 198556,
-  "outside-area": 5253,
+  "not-it-role": 199262,
+  "outside-area": 5264,
   "requires-2-years-experience": 14,
-  "requires-3-years-experience": 13,
+  "requires-3-years-experience": 12,
   "requires-4-years-experience": 4,
   "requires-5-years-experience": 10,
   "requires-7-years-experience": 1,
   "requires-8-years-experience": 1,
-  "senior-title": 1388,
-  "stale-posting": 37,
+  "senior-title": 1394,
+  "stale-posting": 38,
   "unconfirmed-it-role": 6
  },
- "detail_fetches": 0,
+ "detail_fetches": 1,
  "closed_by_posting_check": 0,
  "purged_this_run": 0,
- "new_this_run": 0,
+ "new_this_run": 1,
  "local_sources": [
   {
    "key": "neogov:casselberry",
@@ -123,7 +126,7 @@
    "key": "neogov:osceola",
    "name": "Osceola County",
    "ats": "neogov",
-   "jobs": 17,
+   "jobs": 10,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -200,10 +203,10 @@
    "key": "workday:cityoforlando:cityoforlandocareers",
    "name": "City of Orlando",
    "ats": "workday",
-   "jobs": 45,
+   "jobs": 0,
    "kept": 0,
-   "complete": true,
-   "error": null,
+   "complete": false,
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cityoforlando.wd5.myworkdayjobs.com/wday/cxs/cityoforlando/CityofOrlandoCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "partial_reason": null,
    "partial_detail": null
   },
@@ -219,22 +222,22 @@
    "partial_detail": null
   }
  ],
- "local_sources_ok": 14,
+ "local_sources_ok": 13,
  "local_sources_total": 15,
- "open_total": 51,
+ "open_total": 52,
  "open_by_section": {
-  "Remote": 34,
+  "Remote": 35,
   "Nearby": 7,
   "Local": 10
  },
  "open_by_fit": {
   "beginner": 27,
-  "stretch": 21,
+  "stretch": 22,
   "unverified": 3
  },
  "open_by_category": {
   "IT Operations": 4,
-  "IT Support / Technician": 32,
+  "IT Support / Technician": 33,
   "Network / NOC": 2,
   "Security (entry)": 3,
   "Systems / Infrastructure": 6,
@@ -244,7 +247,7 @@
  "open_by_employment": {
   "Internship": 5,
   "Temporary / contract": 4,
-  "Not stated": 42
+  "Not stated": 43
  },
  "open_by_source": {
   "ashby": 8,
@@ -254,49 +257,52 @@
   "rippling": 3,
   "smartrecruiters": 2,
   "workable": 1,
-  "workday": 12
+  "workday": 13
  },
- "posted_date_coverage": 0.941,
+ "posted_date_coverage": 0.942,
  "last_full": {
-  "fetched_at": "2026-12-12T10:06:17Z",
-  "duration_seconds": 548.8,
+  "fetched_at": "2026-12-13T01:39:41Z",
+  "duration_seconds": 550.6,
   "boards_total": 3938,
-  "fetched_ok": 3276,
-  "fetch_errors": 413,
-  "fetch_success_rate": 0.888,
-  "jobs_seen": 205350,
-  "roles_matched": 38,
+  "fetched_ok": 3275,
+  "fetch_errors": 431,
+  "fetch_success_rate": 0.884,
+  "jobs_seen": 206074,
+  "roles_matched": 39,
   "errors_by_source": {
    "workday": 230,
-   "workable": 182,
-   "lever": 1
+   "lever": 5,
+   "greenhouse": 5,
+   "ashby": 7,
+   "workable": 183,
+   "rippling": 1
   }
  },
  "provider_outages": {
-  "workable": 0.679,
-  "workday": 0.916
+  "workday": 0.912,
+  "workable": 0.683
  },
- "workday_cursor": 1081,
+ "workday_cursor": 1331,
  "provider_last_ok": {
-  "greenhouse": "2026-12-12T10:06:17Z",
-  "lever": "2026-12-12T10:06:17Z",
-  "ashby": "2026-12-12T10:06:17Z",
-  "smartrecruiters": "2026-12-12T10:06:17Z",
-  "rippling": "2026-12-12T10:06:17Z",
-  "oracle": "2026-12-12T10:06:17Z",
-  "breezy": "2026-12-12T10:06:17Z"
+  "greenhouse": "2026-12-13T01:39:41Z",
+  "lever": "2026-12-13T01:39:41Z",
+  "ashby": "2026-12-13T01:39:41Z",
+  "smartrecruiters": "2026-12-13T01:39:41Z",
+  "rippling": "2026-12-13T01:39:41Z",
+  "oracle": "2026-12-13T01:39:41Z",
+  "breezy": "2026-12-13T01:39:41Z"
  },
  "provider_failing_since": {
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
  "quarantined_by_source": {
-  "greenhouse": 87,
+  "greenhouse": 82,
   "recruitee": 2,
-  "lever": 52,
-  "ashby": 98,
-  "rippling": 9,
+  "ashby": 91,
+  "rippling": 8,
+  "lever": 48,
   "oracle": 1
  },
- "rendered_at": "2026-12-12T10:06:17Z"
+ "rendered_at": "2026-12-13T01:39:41Z"
 }

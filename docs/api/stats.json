@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T05:07:20Z",
- "fetched_at": "2026-12-13T05:07:20Z",
+ "generated_at": "2026-12-13T15:07:57Z",
+ "fetched_at": "2026-12-13T15:07:57Z",
  "scope": "full",
- "duration_seconds": 640.4,
+ "duration_seconds": 556.6,
  "boards_total": 3938,
  "boards_by_source": {
   "nlx": 1,
@@ -21,33 +21,34 @@
   "breezy": 20,
   "eightfold": 1
  },
- "quarantined": 242,
- "fetched_ok": 3292,
- "fetch_errors": 404,
+ "quarantined": 244,
+ "fetched_ok": 3281,
+ "fetch_errors": 413,
  "errors_by_source": {
-  "workday": 207,
-  "greenhouse": 3,
-  "workable": 182,
-  "ashby": 5,
-  "oracle": 7
+  "workday": 226,
+  "lever": 2,
+  "ashby": 1,
+  "workable": 181,
+  "greenhouse": 2,
+  "rippling": 1
  },
- "fetch_success_rate": 0.891,
- "snapshots_complete": 3145,
- "snapshots_partial": 147,
- "jobs_seen": 204955,
+ "fetch_success_rate": 0.888,
+ "snapshots_complete": 3130,
+ "snapshots_partial": 151,
+ "jobs_seen": 206180,
  "roles_matched": 37,
  "dropped_by_reason": {
   "active-clearance-required": 29,
-  "not-it-role": 198181,
-  "outside-area": 5245,
+  "not-it-role": 199366,
+  "outside-area": 5267,
   "requires-10-years-experience": 1,
   "requires-2-years-experience": 14,
-  "requires-3-years-experience": 12,
+  "requires-3-years-experience": 11,
   "requires-4-years-experience": 4,
   "requires-5-years-experience": 10,
   "requires-7-years-experience": 1,
   "requires-8-years-experience": 1,
-  "senior-title": 1376,
+  "senior-title": 1395,
   "stale-posting": 38,
   "unconfirmed-it-role": 6
  },
@@ -71,7 +72,7 @@
    "key": "neogov:clermontfl",
    "name": "City of Clermont",
    "ats": "neogov",
-   "jobs": 10,
+   "jobs": 15,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -181,7 +182,7 @@
    "key": "nlx:kissimmee-fl",
    "name": "NLx / DEJobs (50 mi of Kissimmee)",
    "ats": "nlx",
-   "jobs": 625,
+   "jobs": 621,
    "kept": 10,
    "complete": true,
    "error": null,
@@ -224,20 +225,20 @@
  ],
  "local_sources_ok": 13,
  "local_sources_total": 15,
- "open_total": 52,
+ "open_total": 51,
  "open_by_section": {
   "Remote": 35,
-  "Nearby": 7,
+  "Nearby": 6,
   "Local": 10
  },
  "open_by_fit": {
   "beginner": 27,
-  "stretch": 22,
+  "stretch": 21,
   "unverified": 3
  },
  "open_by_category": {
   "IT Operations": 4,
-  "IT Support / Technician": 33,
+  "IT Support / Technician": 32,
   "Network / NOC": 2,
   "Security (entry)": 3,
   "Systems / Infrastructure": 6,
@@ -247,61 +248,62 @@
  "open_by_employment": {
   "Internship": 5,
   "Temporary / contract": 4,
-  "Not stated": 43
+  "Not stated": 42
  },
  "open_by_source": {
   "ashby": 8,
   "greenhouse": 13,
-  "nlx": 11,
+  "nlx": 10,
   "recruitee": 1,
   "rippling": 3,
   "smartrecruiters": 2,
   "workable": 1,
   "workday": 13
  },
- "posted_date_coverage": 0.942,
+ "posted_date_coverage": 0.941,
  "last_full": {
-  "fetched_at": "2026-12-13T05:07:20Z",
-  "duration_seconds": 640.4,
+  "fetched_at": "2026-12-13T15:07:57Z",
+  "duration_seconds": 556.6,
   "boards_total": 3938,
-  "fetched_ok": 3292,
-  "fetch_errors": 404,
-  "fetch_success_rate": 0.891,
-  "jobs_seen": 204955,
+  "fetched_ok": 3281,
+  "fetch_errors": 413,
+  "fetch_success_rate": 0.888,
+  "jobs_seen": 206180,
   "roles_matched": 37,
   "errors_by_source": {
-   "workday": 207,
-   "greenhouse": 3,
-   "workable": 182,
-   "ashby": 5,
-   "oracle": 7
+   "workday": 226,
+   "lever": 2,
+   "ashby": 1,
+   "workable": 181,
+   "greenhouse": 2,
+   "rippling": 1
   }
  },
  "provider_outages": {
-  "workable": 0.679,
-  "workday": 0.82
+  "workable": 0.675,
+  "workday": 0.896
  },
- "workday_cursor": 1581,
+ "workday_cursor": 1831,
  "provider_last_ok": {
-  "greenhouse": "2026-12-13T05:07:20Z",
-  "lever": "2026-12-13T05:07:20Z",
-  "ashby": "2026-12-13T05:07:20Z",
-  "smartrecruiters": "2026-12-13T05:07:20Z",
-  "rippling": "2026-12-13T05:07:20Z",
-  "oracle": "2026-12-13T05:07:20Z",
-  "breezy": "2026-12-13T05:07:20Z"
+  "greenhouse": "2026-12-13T15:07:57Z",
+  "lever": "2026-12-13T15:07:57Z",
+  "ashby": "2026-12-13T15:07:57Z",
+  "smartrecruiters": "2026-12-13T15:07:57Z",
+  "rippling": "2026-12-13T15:07:57Z",
+  "oracle": "2026-12-13T15:07:57Z",
+  "breezy": "2026-12-13T15:07:57Z"
  },
  "provider_failing_since": {
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
  "quarantined_by_source": {
-  "greenhouse": 84,
+  "greenhouse": 85,
   "recruitee": 2,
-  "lever": 53,
-  "ashby": 93,
-  "rippling": 9,
+  "ashby": 97,
+  "rippling": 8,
+  "lever": 51,
   "oracle": 1
  },
- "rendered_at": "2026-12-13T05:07:21Z"
+ "rendered_at": "2026-12-13T15:07:57Z"
 }

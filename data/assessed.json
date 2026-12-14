@@ -1119,7 +1119,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-13T14:58:41Z",
+  "at": "2026-12-14T23:22:48Z",
   "location": "Tampa, FL",
   "seen": "2026-12-14",
   "title": "EHRM Ops Support Analyst (Remote Opportunity)",
@@ -1701,25 +1701,23 @@
  "greenhouse:doma:8464091": {
   "a": {
    "category": "IT Support / Technician",
-   "employment": "Temporary / contract",
-   "evidence": "This is a development-focused opportunity for someone with approximately one to two years of experience who wants to build a strong foundation in IT operations",
-   "experience": "1 year required",
-   "fit": "stretch",
+   "employment": "Full-time",
+   "evidence": "<p>Doma Technology is seeking a IT Analyst ll with approximately three to five years of experience to provide hands-on support across our employee technology environment",
+   "experience": "",
+   "fit": "beginner",
    "miles": null,
-   "notes": [
-    "Mentions Security+/Network+"
-   ],
+   "notes": [],
    "posted_at": "2026-12-09T09:31:32-05:00",
    "posted_at_source": null,
-   "reason": null,
+   "reason": "requires-3-years-experience",
    "remote": true,
    "section": "Remote",
-   "verdict": "keep"
+   "verdict": "reject"
   },
-  "at": "2026-12-09T18:50:34Z",
+  "at": "2026-12-14T23:22:48Z",
   "location": "Remote USA",
   "seen": "2026-12-14",
-  "title": "IT Specialist",
+  "title": "IT Analyst ll",
   "v": 5
  },
  "greenhouse:doordashusa:8267987": {
@@ -3592,7 +3590,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-13T14:58:41Z",
+  "at": "2026-12-14T23:22:48Z",
   "location": "Remote",
   "seen": "2026-12-14",
   "title": "Application Systems Analyst II",
@@ -7248,7 +7246,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-13T14:58:41Z",
+  "at": "2026-12-14T23:22:48Z",
   "location": "Remote (United States)",
   "seen": "2026-12-14",
   "title": "IT Support Specialist",
@@ -7292,7 +7290,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-13T14:58:41Z",
+  "at": "2026-12-14T23:22:48Z",
   "location": "Remote (United States)",
   "seen": "2026-12-14",
   "title": "Cyber Analyst",
@@ -7402,7 +7400,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-13T14:58:41Z",
+  "at": "2026-12-14T23:22:48Z",
   "location": "Remote (United States)",
   "seen": "2026-12-14",
   "title": "Operations Analyst, Final Mile",
@@ -7512,7 +7510,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-13T14:58:41Z",
+  "at": "2026-12-14T23:22:48Z",
   "location": "Remote (United States)",
   "seen": "2026-12-14",
   "title": "Customer Support Specialist, Docs & Work Auth",
@@ -7534,7 +7532,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-13T14:58:41Z",
+  "at": "2026-12-14T23:22:48Z",
   "location": "Remote (United States)",
   "seen": "2026-12-14",
   "title": "Customer Support Specialist, Contractor Hub",
@@ -7556,7 +7554,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-13T14:58:41Z",
+  "at": "2026-12-14T23:22:48Z",
   "location": "Remote (United States)",
   "seen": "2026-12-14",
   "title": "Benefits Support Analyst, Missed Enrollments (US)",
@@ -7578,7 +7576,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-13T14:58:41Z",
+  "at": "2026-12-14T23:22:48Z",
   "location": "Remote (United States)",
   "seen": "2026-12-14",
   "title": "Technical Support Specialist, Platform",

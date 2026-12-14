@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T15:08:32Z",
- "data_as_of": "2026-12-14T15:08:32Z",
- "rendered_at": "2026-12-14T15:08:32Z",
+ "generated_at": "2026-12-14T23:33:19Z",
+ "data_as_of": "2026-12-14T23:33:19Z",
+ "rendered_at": "2026-12-14T23:33:19Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 50,
+ "count": 49,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:AF358665084144B1948D80DC4E3ABD61",
@@ -413,29 +413,6 @@
    "first_seen_at": "2026-12-13T01:39:41Z",
    "salary": null,
    "source": "workday"
-  },
-  {
-   "id": "greenhouse:doma:8464091",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "IT Specialist",
-   "company": "Doma",
-   "location": "Remote USA",
-   "category": "IT Support / Technician",
-   "employment": "Temporary / contract",
-   "fit": "stretch",
-   "experience": "1 year required",
-   "evidence": "This is a development-focused opportunity for someone with approximately one to two years of experience who wants to build a strong foundation in IT operations",
-   "notes": [
-    "Mentions Security+/Network+"
-   ],
-   "url": "https://job-boards.greenhouse.io/doma/jobs/8464091",
-   "posted_at": "2026-12-09T09:31:32-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-09T19:01:37Z",
-   "salary": null,
-   "source": "greenhouse"
   },
   {
    "id": "rippling:aalyria-careers:8a76a852-0e19-4b7b-9dbe-56f840e760b6",

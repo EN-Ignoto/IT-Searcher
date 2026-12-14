@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 14, 2026 15:08 UTC · 50 open roles: 10 local, 6 nearby, 34 remote._
+_Data as of Dec 14, 2026 23:33 UTC · 49 open roles: 10 local, 6 nearby, 33 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -23,7 +23,7 @@ _Within 30 miles of Kissimmee._
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
 | 🆕 [Technical Support Engineer-Turbine Blades & Vanes](https://dejobs.org/orlando-fl/technical-support-engineer-turbine-blades-vanes/AF358665084144B1948D80DC4E3ABD61/job/) | Omterra | Orlando, FL · 17 mi | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Bachelor's degree listed | Dec 12 |
-| 🆕 [Classified Cyber Security Intern- Orlando, FL](https://dejobs.org/orlando-fl/classified-cyber-security-intern-orlando-fl/CA122696C71342D0B0E805B8C2B2A5F3/job/) | Lockheed Martin | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 11 |
+| [Classified Cyber Security Intern- Orlando, FL](https://dejobs.org/orlando-fl/classified-cyber-security-intern-orlando-fl/CA122696C71342D0B0E805B8C2B2A5F3/job/) | Lockheed Martin | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 11 |
 | [Technical Analyst](https://dejobs.org/kissimmee-fl/technical-analyst/D09483EAF45E45C4A28C0FEDEEB5B0FB/job/) | HCA Healthcare | Kissimmee, FL · 2 mi | Not stated | Stretch | 1 year required · Shift work mentioned: 24x7 | Dec 10 |
 | [Microsoft Technology Associate (SLED)](https://dejobs.org/orlando-fl/microsoft-technology-associate-sled/AFC76DBEEC054422AC4C4C708E2B3882/job/) | Softchoice | Orlando, FL · 17 mi | Not stated | Beginner-friendly | No years of experience stated | Dec 9 |
 | [Field Service Support Engineer 2](https://jobs.smartrecruiters.com/Intuitive/744000165308269) | Intuitive Surgical | Orlando, FL, United States (Remote) · 17 mi | Not stated | Stretch | None required — 1 year preferred · Level II title; Shift work mentioned: second shift | Dec 4 |
@@ -46,15 +46,14 @@ _30 to 50 miles from Kissimmee._
 | [Systems Administrator](https://dejobs.org/melbourne-fl/systems-administrator/BA38F247D143423F9128A685CDE65234/job/) | V2X | Melbourne, FL · 48 mi | Not stated | Stretch | None required — 5 years preferred · Clearance must be obtainable; No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 3 |
 | [IT Associate I](https://boards.greenhouse.io/relativity/jobs/8910062002?gh_jid=8910062002) | Relativity Space | Cape Canaveral, Florida, United States · 49 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Mentions Security+/Network+ | Oct 23 |
 
-## Remote (34)
+## Remote (33)
 
 _Remote, and open to Florida residents._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
-| 🆕 [Customer Support Specialist](https://job-boards.greenhouse.io/scotch/jobs/5508475008) | Scotch | Remote | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: on-call rotation; Remote region not stated | Dec 11 |
+| [Customer Support Specialist](https://job-boards.greenhouse.io/scotch/jobs/5508475008) | Scotch | Remote | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: on-call rotation; Remote region not stated | Dec 11 |
 | 🆕 [Technical Support Engineer I](https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Technical-Support-Engineer-I_JR01777) | Merative | Remote – United States | Not stated | Stretch | None required — 1 year preferred · No experience stated, but this title usually expects some | Dec 9 |
-| [IT Specialist](https://job-boards.greenhouse.io/doma/jobs/8464091) | Doma | Remote USA | Temporary / contract | Stretch | 1 year required · Mentions Security+/Network+ | Dec 9 |
 | [IT Support Specialist](https://ats.rippling.com/aalyria-careers/jobs/8a76a852-0e19-4b7b-9dbe-56f840e760b6) | Aalyria | Remote (United States) | Not stated | Check requirements | Posting text unavailable — check requirements | found Dec 9 |
 | [Technical Support Specialist II (12 month FTC)](https://job-boards.greenhouse.io/smartsheet/jobs/8465823) | Smartsheet | -REMOTE, AU- | Temporary / contract | Stretch | 1 year required — or equivalent · Remote region not stated | Dec 9 |
 | [System Support Analyst I - (Windows/Linux/PACS)](https://jobs.smartrecruiters.com/Intelerad/744000165824509) | Intelerad | Remote, UNITED STATES, United States (Hybrid) | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24/7 | Dec 7 |

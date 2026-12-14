@@ -385,6 +385,28 @@
   "title": "Support Specialist, Contract",
   "v": 5
  },
+ "ashby:horizon3ai:1366439c-bf8f-4bb8-ace7-dc5c94595bc2": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "3+ years of experience in IT, business systems administration, or SaaS platform administration",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-14T12:34:33.814+00:00",
+   "posted_at_source": null,
+   "reason": "requires-3-years-experience",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-14T14:57:09Z",
+  "location": "US, Remote",
+  "seen": "2026-12-14",
+  "title": "IT Administrator, GTM & RevOps",
+  "v": 5
+ },
  "ashby:horizon3ai:28bb7a90-e106-424b-92e9-627e6ca843ee": {
   "a": {
    "category": "IT Support / Technician",
@@ -7943,6 +7965,28 @@
   "title": "Junior Revenue Operations Analyst",
   "v": 5
  },
+ "workable:staffordgray:285945462B": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Temporary / contract",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-11-20T00:00:00.000Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-14T14:57:09Z",
+  "location": "Tallahassee, Florida, United States (Remote)",
+  "seen": "2026-12-14",
+  "title": "Remote Application Support Engineer (Dynamics 365)",
+  "v": 5
+ },
  "workday:abcfinancial:/job/Remote-United-States/Customer-Support-Specialist_REQ-1635": {
   "a": {
    "category": "IT Support / Technician",
@@ -8323,7 +8367,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote - US",
-  "seen": "2026-11-15",
+  "seen": "2026-12-14",
   "title": "Technical Support Technician - Tech Apps",
   "v": 5
  },

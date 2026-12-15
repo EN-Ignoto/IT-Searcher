@@ -5,8 +5,16 @@
   <subtitle>Local first, then remote roles open to Florida. Newest finds first.</subtitle>
   <link href="https://en-ignoto.github.io/IT-Searcher/feed.xml" rel="self"/>
   <link href="https://en-ignoto.github.io/IT-Searcher/"/>
-  <updated>2026-12-14T23:33:19Z</updated>
+  <updated>2026-12-15T14:39:00Z</updated>
   <author><name>IT Searcher</name><uri>https://github.com/EN-Ignoto/IT-Searcher</uri></author>
+  <entry>
+    <id>urn:it-searcher:nlx:kissimmee-fl:C163EC84B9F64C77A571878426382D79</id>
+    <title>[Nearby] Field Technician — TEKsystems</title>
+    <link href="https://dejobs.org/melbourne-fl/field-technician/C163EC84B9F64C77A571878426382D79/job/"/>
+    <updated>2026-12-15T14:39:00Z</updated>
+    <category term="Nearby"/>
+    <summary>Melbourne, FL · 48 mi · Temporary / contract · Beginner-friendly · No years of experience stated</summary>
+  </entry>
   <entry>
     <id>urn:it-searcher:workday:merative:/job/Remote--United-States/Technical-Support-Engineer-I_JR01777</id>
     <title>[Remote] Technical Support Engineer I — Merative</title>
@@ -27,9 +35,9 @@
     <id>urn:it-searcher:greenhouse:scotch:5508475008</id>
     <title>[Remote] Customer Support Specialist — Scotch</title>
     <link href="https://job-boards.greenhouse.io/scotch/jobs/5508475008"/>
-    <updated>2026-12-11T16:04:28Z</updated>
+    <updated>2026-12-15T14:39:00Z</updated>
     <category term="Remote"/>
-    <summary>Remote · Not stated · Beginner-friendly · No years of experience stated · Shift work mentioned: on-call rotation · Remote region not stated</summary>
+    <summary>Remote · Not stated · Beginner-friendly · No years of experience stated · Shift work mentioned: on-call rotation · Remote region not stated · status: closed</summary>
   </entry>
   <entry>
     <id>urn:it-searcher:nlx:kissimmee-fl:CA122696C71342D0B0E805B8C2B2A5F3</id>
@@ -73,8 +81,8 @@
   </entry>
   <entry>
     <id>urn:it-searcher:nlx:kissimmee-fl:AFC76DBEEC054422AC4C4C708E2B3882</id>
-    <title>[Local] Microsoft Technology Associate (SLED) — Softchoice</title>
-    <link href="https://dejobs.org/orlando-fl/microsoft-technology-associate-sled/AFC76DBEEC054422AC4C4C708E2B3882/job/"/>
+    <title>[Local] Microsoft Technology Associate, SLED (Florida, Georgia, North Carolina) — Softchoice</title>
+    <link href="https://dejobs.org/orlando-fl/microsoft-technology-associate-sled-florida-georgia-north-carolina/AFC76DBEEC054422AC4C4C708E2B3882/job/"/>
     <updated>2026-12-09T19:01:37Z</updated>
     <category term="Local"/>
     <summary>Orlando, FL · 17 mi · Not stated · Beginner-friendly · No years of experience stated</summary>
@@ -123,9 +131,9 @@
     <id>urn:it-searcher:smartrecruiters:Intelerad:744000165824509</id>
     <title>[Remote] System Support Analyst I - (Windows/Linux/PACS) — Intelerad</title>
     <link href="https://jobs.smartrecruiters.com/Intelerad/744000165824509"/>
-    <updated>2026-12-07T21:54:12Z</updated>
+    <updated>2026-12-15T14:39:00Z</updated>
     <category term="Remote"/>
-    <summary>Remote, UNITED STATES, United States (Hybrid) · Not stated · Beginner-friendly · No years of experience stated · Shift work mentioned: 24/7</summary>
+    <summary>Remote, UNITED STATES, United States (Hybrid) · Not stated · Beginner-friendly · No years of experience stated · Shift work mentioned: 24/7 · status: closed</summary>
   </entry>
   <entry>
     <id>urn:it-searcher:greenhouse:dlhcorporation:5316431007</id>
@@ -198,14 +206,6 @@
     <updated>2026-12-01T23:14:44Z</updated>
     <category term="Remote"/>
     <summary>Remote · Not stated · Stretch · No years of experience stated · No experience stated, but this title usually expects some · Remote region not stated</summary>
-  </entry>
-  <entry>
-    <id>urn:it-searcher:peopleadmin:valenciacollege:44403</id>
-    <title>[Local] Specialist, Technical Support — Valencia College</title>
-    <link href="https://valenciacollege.peopleadmin.com/postings/44403"/>
-    <updated>2026-12-08T19:19:23Z</updated>
-    <category term="Local"/>
-    <summary>Orlando, FL (West Campus) · 17 mi · Part-time · Beginner-friendly · No years of experience stated · Mentions Security+/Network+ · status: closed</summary>
   </entry>
   <entry>
     <id>urn:it-searcher:greenhouse:chainguard:4728655006</id>

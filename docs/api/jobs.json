@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T23:33:19Z",
- "data_as_of": "2026-12-14T23:33:19Z",
- "rendered_at": "2026-12-14T23:33:19Z",
+ "generated_at": "2026-12-15T14:39:00Z",
+ "data_as_of": "2026-12-15T14:39:00Z",
+ "rendered_at": "2026-12-15T14:39:00Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 49,
+ "count": 48,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:AF358665084144B1948D80DC4E3ABD61",
@@ -79,7 +79,7 @@
    "section": "Local",
    "miles": 16.7,
    "remote": false,
-   "title": "Microsoft Technology Associate (SLED)",
+   "title": "Microsoft Technology Associate, SLED (Florida, Georgia, North Carolina)",
    "company": "Softchoice",
    "location": "Orlando, FL",
    "category": "IT Support / Technician",
@@ -88,7 +88,7 @@
    "experience": "No years of experience stated",
    "evidence": "",
    "notes": [],
-   "url": "https://dejobs.org/orlando-fl/microsoft-technology-associate-sled/AFC76DBEEC054422AC4C4C708E2B3882/job/",
+   "url": "https://dejobs.org/orlando-fl/microsoft-technology-associate-sled-florida-georgia-north-carolina/AFC76DBEEC054422AC4C4C708E2B3882/job/",
    "posted_at": "2026-12-09T15:04:05Z",
    "posted_at_source": "exact",
    "first_seen_at": "2026-12-09T19:01:37Z",
@@ -232,6 +232,27 @@
    "source": "nlx"
   },
   {
+   "id": "nlx:kissimmee-fl:C163EC84B9F64C77A571878426382D79",
+   "section": "Nearby",
+   "miles": 47.8,
+   "remote": false,
+   "title": "Field Technician",
+   "company": "TEKsystems",
+   "location": "Melbourne, FL",
+   "category": "IT Support / Technician",
+   "employment": "Temporary / contract",
+   "fit": "beginner",
+   "experience": "No years of experience stated",
+   "evidence": "",
+   "notes": [],
+   "url": "https://dejobs.org/melbourne-fl/field-technician/C163EC84B9F64C77A571878426382D79/job/",
+   "posted_at": "2026-12-15T02:37:59Z",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-15T14:39:00Z",
+   "salary": null,
+   "source": "nlx"
+  },
+  {
    "id": "greenhouse:spacex:8981821002",
    "section": "Nearby",
    "miles": 49.4,
@@ -368,30 +389,6 @@
    "source": "greenhouse"
   },
   {
-   "id": "greenhouse:scotch:5508475008",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "Customer Support Specialist",
-   "company": "Scotch",
-   "location": "Remote",
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "fit": "beginner",
-   "experience": "No years of experience stated",
-   "evidence": "",
-   "notes": [
-    "Shift work mentioned: on-call rotation",
-    "Remote region not stated"
-   ],
-   "url": "https://job-boards.greenhouse.io/scotch/jobs/5508475008",
-   "posted_at": "2026-12-10T19:43:40-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-11T16:04:28Z",
-   "salary": null,
-   "source": "greenhouse"
-  },
-  {
    "id": "workday:merative:/job/Remote--United-States/Technical-Support-Engineer-I_JR01777",
    "section": "Remote",
    "miles": null,
@@ -457,29 +454,6 @@
    "first_seen_at": "2026-12-09T04:52:18Z",
    "salary": null,
    "source": "greenhouse"
-  },
-  {
-   "id": "smartrecruiters:Intelerad:744000165824509",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "System Support Analyst I - (Windows/Linux/PACS)",
-   "company": "Intelerad",
-   "location": "Remote, UNITED STATES, United States (Hybrid)",
-   "category": "Systems / Infrastructure",
-   "employment": "Not stated",
-   "fit": "beginner",
-   "experience": "No years of experience stated",
-   "evidence": "",
-   "notes": [
-    "Shift work mentioned: 24/7"
-   ],
-   "url": "https://jobs.smartrecruiters.com/Intelerad/744000165824509",
-   "posted_at": "2026-12-07T19:04:31.489Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-07T21:54:12Z",
-   "salary": null,
-   "source": "smartrecruiters"
   },
   {
    "id": "greenhouse:avidxchangeinc:5315978007",

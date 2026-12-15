@@ -1,64 +1,42 @@
 {
-  "generated_at": "2026-12-15T14:39:00Z",
-  "fetched_at": "2026-12-15T14:39:00Z",
-  "scope": "full",
-  "duration_seconds": 594.7,
-  "boards_total": 3948,
+  "generated_at": "2026-12-15T17:01:02Z",
+  "fetched_at": "2026-12-15T17:01:02Z",
+  "scope": "local",
+  "duration_seconds": 65.0,
+  "boards_total": 15,
   "boards_by_source": {
     "nlx": 1,
     "neogov": 11,
     "peopleadmin": 1,
-    "workday": 252,
-    "greenhouse": 1259,
-    "lever": 463,
-    "ashby": 969,
-    "recruitee": 10,
-    "smartrecruiters": 324,
-    "rippling": 200,
-    "workable": 270,
-    "oracle": 165,
-    "amazon": 1,
-    "breezy": 21,
-    "eightfold": 1
+    "workday": 2
   },
-  "quarantined": 54,
-  "fetched_ok": 3275,
-  "fetch_errors": 619,
+  "quarantined": 0,
+  "fetched_ok": 2,
+  "fetch_errors": 13,
   "errors_by_source": {
     "neogov": 11,
-    "workday": 225,
-    "greenhouse": 69,
-    "recruitee": 2,
-    "rippling": 8,
-    "ashby": 79,
-    "lever": 40,
-    "oracle": 1,
-    "workable": 184
+    "workday": 2
   },
-  "fetch_success_rate": 0.841,
-  "snapshots_complete": 3128,
-  "snapshots_partial": 147,
-  "jobs_seen": 203392,
-  "roles_matched": 34,
+  "fetch_success_rate": 0.133,
+  "snapshots_complete": 2,
+  "snapshots_partial": 0,
+  "jobs_seen": 624,
+  "roles_matched": 10,
   "dropped_by_reason": {
-    "active-clearance-required": 29,
-    "not-it-role": 196709,
-    "outside-area": 5175,
+    "active-clearance-required": 4,
+    "not-it-role": 581,
     "requires-10-years-experience": 1,
-    "requires-2-years-experience": 14,
-    "requires-3-years-experience": 12,
-    "requires-4-years-experience": 4,
-    "requires-5-years-experience": 10,
-    "requires-7-years-experience": 1,
+    "requires-2-years-experience": 5,
+    "requires-4-years-experience": 2,
+    "requires-5-years-experience": 2,
     "requires-8-years-experience": 1,
-    "senior-title": 1360,
-    "stale-posting": 36,
-    "unconfirmed-it-role": 6
+    "senior-title": 16,
+    "stale-posting": 2
   },
-  "detail_fetches": 1,
+  "detail_fetches": 0,
   "closed_by_posting_check": 0,
   "purged_this_run": 0,
-  "new_this_run": 1,
+  "new_this_run": 0,
   "local_sources": [
     {
       "key": "neogov:casselberry",
@@ -196,7 +174,7 @@
       "key": "peopleadmin:valenciacollege",
       "name": "Valencia College",
       "ats": "peopleadmin",
-      "jobs": 4,
+      "jobs": 5,
       "kept": 0,
       "complete": true,
       "error": null,
@@ -218,30 +196,30 @@
       "key": "workday:ucf:careers",
       "name": "University of Central Florida",
       "ats": "workday",
-      "jobs": 60,
+      "jobs": 0,
       "kept": 0,
-      "complete": true,
-      "error": null,
+      "complete": false,
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ucf.wd1.myworkdayjobs.com/wday/cxs/ucf/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "partial_reason": null,
       "partial_detail": null
     }
   ],
-  "local_sources_ok": 3,
+  "local_sources_ok": 2,
   "local_sources_total": 15,
-  "open_total": 48,
+  "open_total": 47,
   "open_by_section": {
     "Remote": 31,
     "Nearby": 7,
-    "Local": 10
+    "Local": 9
   },
   "open_by_fit": {
     "beginner": 25,
-    "stretch": 20,
+    "stretch": 19,
     "unverified": 3
   },
   "open_by_category": {
     "IT Operations": 3,
-    "IT Support / Technician": 31,
+    "IT Support / Technician": 30,
     "Network / NOC": 2,
     "Security (entry)": 3,
     "Systems / Infrastructure": 5,
@@ -251,19 +229,19 @@
   "open_by_employment": {
     "Internship": 4,
     "Temporary / contract": 4,
-    "Not stated": 40
+    "Not stated": 39
   },
   "open_by_source": {
     "ashby": 8,
     "greenhouse": 11,
-    "nlx": 11,
+    "nlx": 10,
     "recruitee": 1,
     "rippling": 3,
     "smartrecruiters": 1,
     "workable": 1,
     "workday": 12
   },
-  "posted_date_coverage": 0.938,
+  "posted_date_coverage": 0.936,
   "last_full": {
     "fetched_at": "2026-12-15T14:39:00Z",
     "duration_seconds": 594.7,
@@ -285,10 +263,7 @@
       "workable": 184
     }
   },
-  "provider_outages": {
-    "workable": 0.681,
-    "workday": 0.896
-  },
+  "provider_outages": {},
   "workday_cursor": 1076,
   "provider_last_ok": {
     "greenhouse": "2026-12-15T14:39:00Z",
@@ -303,11 +278,6 @@
     "workday": "2026-11-26T12:46:42Z",
     "workable": "2026-11-26T12:46:42Z"
   },
-  "quarantined_by_source": {
-    "lever": 14,
-    "ashby": 19,
-    "greenhouse": 20,
-    "rippling": 1
-  },
-  "rendered_at": "2026-12-15T14:39:00Z"
+  "quarantined_by_source": {},
+  "rendered_at": "2026-12-15T17:01:03Z"
 }

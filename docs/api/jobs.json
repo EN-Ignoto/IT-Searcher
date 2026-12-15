@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T14:39:00Z",
- "data_as_of": "2026-12-15T14:39:00Z",
- "rendered_at": "2026-12-15T14:39:00Z",
+ "generated_at": "2026-12-15T17:01:02Z",
+ "data_as_of": "2026-12-15T17:01:02Z",
+ "rendered_at": "2026-12-15T17:01:03Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 48,
+ "count": 47,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:AF358665084144B1948D80DC4E3ABD61",
@@ -183,30 +183,6 @@
    "first_seen_at": "2026-11-12T09:25:22Z",
    "salary": null,
    "source": "workday"
-  },
-  {
-   "id": "nlx:kissimmee-fl:C8E0E27BEA6445E8827427AEA8C3BD9E",
-   "section": "Local",
-   "miles": 16.7,
-   "remote": false,
-   "title": "Systems Analyst II",
-   "company": "CAI",
-   "location": "Orlando, FL",
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "fit": "stretch",
-   "experience": "No years of experience stated",
-   "evidence": "",
-   "notes": [
-    "Level II title",
-    "Mentions Security+/Network+"
-   ],
-   "url": "https://dejobs.org/orlando-fl/systems-analyst-ii/C8E0E27BEA6445E8827427AEA8C3BD9E/job/",
-   "posted_at": "2026-09-11T06:58:14Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-12T08:17:17Z",
-   "salary": null,
-   "source": "nlx"
   },
   {
    "id": "nlx:kissimmee-fl:6925AE191E7245C2AFF834232A57D1C2",

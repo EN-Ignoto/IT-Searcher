@@ -3328,6 +3328,28 @@
   "title": "Cloud FinOps Consulting Intern",
   "v": 4
  },
+ "greenhouse:twistbioscience:8495045": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-16T11:43:30-05:00",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-16T18:52:09Z",
+  "location": "USA - Remote",
+  "seen": "2026-12-16",
+  "title": "Customer Support Specialist",
+  "v": 5
+ },
  "greenhouse:voyagertechnologiesinc:4410292009": {
   "a": {
    "category": "Systems / Infrastructure",

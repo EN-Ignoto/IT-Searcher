@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-15T17:01:02Z",
- "data_as_of": "2026-12-15T17:01:02Z",
- "rendered_at": "2026-12-15T17:01:03Z",
+ "generated_at": "2026-12-16T08:09:31Z",
+ "data_as_of": "2026-12-16T08:09:31Z",
+ "rendered_at": "2026-12-16T08:09:31Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
  "count": 47,
@@ -361,6 +361,30 @@
    "posted_at": "2026-10-23T17:26:03-04:00",
    "posted_at_source": "exact",
    "first_seen_at": "2026-11-12T09:25:22Z",
+   "salary": null,
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:perfectserve:6293522004",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "Support Specialist - Tier 1 - US Remote",
+   "company": "PerfectServe",
+   "location": "Remote",
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "fit": "beginner",
+   "experience": "No years of experience stated",
+   "evidence": "",
+   "notes": [
+    "Shift work mentioned: 24/7",
+    "Remote region not stated"
+   ],
+   "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6293522004",
+   "posted_at": "2026-12-15T16:00:31-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-16T08:09:31Z",
    "salary": null,
    "source": "greenhouse"
   },
@@ -948,29 +972,6 @@
    "first_seen_at": "2026-11-12T09:25:22Z",
    "salary": "$30 per hour",
    "source": "ashby"
-  },
-  {
-   "id": "workday:modmed:/job/Remote---USA/Product-Support-Specialist-1_R5073",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "Product Support Specialist 1",
-   "company": "Modernizing Medicine",
-   "location": "Remote - USA",
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "fit": "stretch",
-   "experience": "1 year required",
-   "evidence": "1-2 years of experience in handling customer support in an Omni Channel Environment.",
-   "notes": [
-    "Bachelor's degree listed"
-   ],
-   "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Remote---USA/Product-Support-Specialist-1_R5073",
-   "posted_at": "2026-10-08T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-11-12T09:25:22Z",
-   "salary": null,
-   "source": "workday"
   },
   {
    "id": "greenhouse:axios:8262622",

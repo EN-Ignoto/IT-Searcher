@@ -3416,6 +3416,28 @@
   "title": "Product Support Engineer",
   "v": 5
  },
+ "lever:aledade:059e4b38-cf31-4aeb-9296-893d6584b819": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "Minimum of four year’s experience in troubleshooting Application issues in healthcare settings.",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-10T23:22:47Z",
+   "posted_at_source": null,
+   "reason": "requires-4-years-experience",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-16T21:26:09Z",
+  "location": "Remote, United States",
+  "seen": "2026-12-16",
+  "title": "Practice Support Specialist - Integrations",
+  "v": 5
+ },
  "lever:daniels-sharpsmart:6bdcbb00-3471-4006-993d-9dd2f0e98fbb": {
   "a": {
    "category": "IT Support / Technician",

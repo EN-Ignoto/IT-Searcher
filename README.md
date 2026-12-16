@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 16, 2026 08:09 UTC · 47 open roles: 9 local, 7 nearby, 31 remote._
+_Data as of Dec 16, 2026 09:02 UTC · 45 open roles: 8 local, 7 nearby, 30 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -16,7 +16,7 @@ Someone starting in IT: Network+ and Security+, customer-service experience, stu
 - **Stretch**: about a year is required, a requirement may be met by education or certifications, or the title is a level II.
 - **Check requirements**: the posting text could not be read; open it before applying.
 
-## Local (9)
+## Local (8)
 
 _Within 30 miles of Kissimmee._
 
@@ -25,7 +25,6 @@ _Within 30 miles of Kissimmee._
 | [Technical Support Engineer-Turbine Blades & Vanes](https://dejobs.org/orlando-fl/technical-support-engineer-turbine-blades-vanes/AF358665084144B1948D80DC4E3ABD61/job/) | Omterra | Orlando, FL · 17 mi | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Bachelor's degree listed | Dec 12 |
 | [Classified Cyber Security Intern- Orlando, FL](https://dejobs.org/orlando-fl/classified-cyber-security-intern-orlando-fl/CA122696C71342D0B0E805B8C2B2A5F3/job/) | Lockheed Martin | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 11 |
 | [Technical Analyst](https://dejobs.org/kissimmee-fl/technical-analyst/D09483EAF45E45C4A28C0FEDEEB5B0FB/job/) | HCA Healthcare | Kissimmee, FL · 2 mi | Not stated | Stretch | 1 year required · Shift work mentioned: 24x7 | Dec 10 |
-| [Microsoft Technology Associate, SLED (Florida, Georgia, North Carolina)](https://dejobs.org/orlando-fl/microsoft-technology-associate-sled-florida-georgia-north-carolina/AFC76DBEEC054422AC4C4C708E2B3882/job/) | Softchoice | Orlando, FL · 17 mi | Not stated | Beginner-friendly | No years of experience stated | Dec 9 |
 | [Field Service Support Engineer 2](https://jobs.smartrecruiters.com/Intuitive/744000165308269) | Intuitive Surgical | Orlando, FL, United States (Remote) · 17 mi | Not stated | Stretch | None required — 1 year preferred · Level II title; Shift work mentioned: second shift | Dec 4 |
 | [Technical Support Analyst I (Bilingual English / Spanish)](https://dejobs.org/maitland-fl/technical-support-analyst-i-bilingual-english-spanish/566ECFE8AA7640CE84A7D37C5AE541BC/job/) | ADP | Maitland, FL · 23 mi | Not stated | Beginner-friendly | No years of experience stated · Asks 1 year customer-service-type experience | Dec 3 |
 | [Field Service Technician](https://dejobs.org/orlando-fl/field-service-technician/94A67BBB3B7A4E96BC74DA0B7C469272/job/) | Xylem | Orlando, FL · 17 mi | Not stated | Beginner-friendly | No years of experience stated | Dec 2 |
@@ -46,7 +45,7 @@ _30 to 50 miles from Kissimmee._
 | [Systems Administrator](https://dejobs.org/melbourne-fl/systems-administrator/BA38F247D143423F9128A685CDE65234/job/) | V2X | Melbourne, FL · 48 mi | Not stated | Stretch | None required — 5 years preferred · Clearance must be obtainable; No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 3 |
 | [IT Associate I](https://boards.greenhouse.io/relativity/jobs/8910062002?gh_jid=8910062002) | Relativity Space | Cape Canaveral, Florida, United States · 49 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Mentions Security+/Network+ | Oct 23 |
 
-## Remote (31)
+## Remote (30)
 
 _Remote, and open to Florida residents._
 
@@ -78,7 +77,6 @@ _Remote, and open to Florida residents._
 | [POS Tech Support Specialist](https://nabancard.wd1.myworkdayjobs.com/nab/job/US---Remote/POS-Tech-Support-Specialist_JR102005) | NorthAB | US - Remote | Not stated | Beginner-friendly | No years of experience stated · Asks 3 years customer-service-type experience; Shift work mentioned: evening shift | Nov 3 |
 | [Network Specialist - Launch Team](https://jobs.ashbyhq.com/skydio/8ba69d85-b786-4399-a5c0-ee0969054315) | Skydio | US Remote | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Oct 23 |
 | [Technical Support Specialist , US East Coast](https://jobs.ashbyhq.com/Nash/48e32fea-837b-4c7c-8246-c347543d1861) | Nash | Remote, US | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24/7 | Oct 20 |
-| [Summer 2027: IT Services Intern](https://jobs.ashbyhq.com/amplify/ae648c1a-0973-440e-902d-cc41dc60f52f) | Amplify | Remote - United States | Internship | Beginner-friendly | Internship — no experience requirement stated | Oct 19 |
 | [IT Security Specialist](https://job-boards.greenhouse.io/axios/jobs/8262622) | Axios | Remote | Not stated | Beginner-friendly | No years of experience stated · Remote region not stated | Oct 7 |
 | [IT Support Specialist](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/IT-Support-Specialist_P751346-2) | Zillow | Remote-USA | Not stated | Beginner-friendly | 0+ years — open to no experience | Sep 23 |
 | [Summer 2027 Technology Intern](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/United-States-Remote/Summer-2027-Technology-Intern_JR0033187) | Voya Financial | United States-Remote | Internship | Beginner-friendly | Internship — no experience requirement stated | Sep 11 |

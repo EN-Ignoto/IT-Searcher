@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 17, 2026 06:53 UTC · 45 open roles: 8 local, 7 nearby, 30 remote._
+_Data as of Dec 17, 2026 07:09 UTC · 44 open roles: 7 local, 7 nearby, 30 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -16,7 +16,7 @@ Someone starting in IT: Network+ and Security+, customer-service experience, stu
 - **Stretch**: about a year is required, a requirement may be met by education or certifications, or the title is a level II.
 - **Check requirements**: the posting text could not be read; open it before applying.
 
-## Local (8)
+## Local (7)
 
 _Within 30 miles of Kissimmee._
 
@@ -24,7 +24,6 @@ _Within 30 miles of Kissimmee._
 |---|---|---|---|---|---|---|
 | [Technical Support Engineer-Turbine Blades & Vanes](https://dejobs.org/orlando-fl/technical-support-engineer-turbine-blades-vanes/AF358665084144B1948D80DC4E3ABD61/job/) | Omterra | Orlando, FL · 17 mi | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Bachelor's degree listed | Dec 12 |
 | [Classified Cyber Security Intern- Orlando, FL](https://dejobs.org/orlando-fl/classified-cyber-security-intern-orlando-fl/CA122696C71342D0B0E805B8C2B2A5F3/job/) | Lockheed Martin | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 11 |
-| [Technical Analyst](https://dejobs.org/kissimmee-fl/technical-analyst/D09483EAF45E45C4A28C0FEDEEB5B0FB/job/) | HCA Healthcare | Kissimmee, FL · 2 mi | Not stated | Stretch | 1 year required · Shift work mentioned: 24x7 | Dec 10 |
 | [Field Service Support Engineer 2](https://jobs.smartrecruiters.com/Intuitive/744000165308269) | Intuitive Surgical | Orlando, FL, United States (Remote) · 17 mi | Not stated | Stretch | None required — 1 year preferred · Level II title; Shift work mentioned: second shift | Dec 4 |
 | [Technical Support Analyst I (Bilingual English / Spanish)](https://dejobs.org/maitland-fl/technical-support-analyst-i-bilingual-english-spanish/566ECFE8AA7640CE84A7D37C5AE541BC/job/) | ADP | Maitland, FL · 23 mi | Not stated | Beginner-friendly | No years of experience stated · Asks 1 year customer-service-type experience | Dec 3 |
 | [Field Service Technician](https://dejobs.org/orlando-fl/field-service-technician/94A67BBB3B7A4E96BC74DA0B7C469272/job/) | Xylem | Orlando, FL · 17 mi | Not stated | Beginner-friendly | No years of experience stated | Dec 2 |

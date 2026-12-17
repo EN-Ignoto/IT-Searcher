@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T06:53:49Z",
- "data_as_of": "2026-12-17T06:53:49Z",
- "rendered_at": "2026-12-17T06:53:49Z",
+ "generated_at": "2026-12-17T07:09:07Z",
+ "data_as_of": "2026-12-17T07:09:07Z",
+ "rendered_at": "2026-12-17T07:09:07Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 45,
+ "count": 44,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:AF358665084144B1948D80DC4E3ABD61",
@@ -48,29 +48,6 @@
    "posted_at": "2026-12-11T02:54:23Z",
    "posted_at_source": "exact",
    "first_seen_at": "2026-12-11T16:04:28Z",
-   "salary": null,
-   "source": "nlx"
-  },
-  {
-   "id": "nlx:kissimmee-fl:D09483EAF45E45C4A28C0FEDEEB5B0FB",
-   "section": "Local",
-   "miles": 2.4,
-   "remote": false,
-   "title": "Technical Analyst",
-   "company": "HCA Healthcare",
-   "location": "Kissimmee, FL",
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "fit": "stretch",
-   "experience": "1 year required",
-   "evidence": "Must have one year IT experience",
-   "notes": [
-    "Shift work mentioned: 24x7"
-   ],
-   "url": "https://dejobs.org/kissimmee-fl/technical-analyst/D09483EAF45E45C4A28C0FEDEEB5B0FB/job/",
-   "posted_at": "2026-12-10T02:41:12Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-10T03:56:17Z",
    "salary": null,
    "source": "nlx"
   },

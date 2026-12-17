@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T19:17:44Z",
- "data_as_of": "2026-12-17T19:17:44Z",
- "rendered_at": "2026-12-17T19:17:44Z",
+ "generated_at": "2026-12-17T22:45:15Z",
+ "data_as_of": "2026-12-17T22:45:15Z",
+ "rendered_at": "2026-12-17T22:45:15Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 44,
+ "count": 46,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:AF358665084144B1948D80DC4E3ABD61",
@@ -319,6 +319,51 @@
    "first_seen_at": "2026-11-12T09:25:22Z",
    "salary": null,
    "source": "greenhouse"
+  },
+  {
+   "id": "rippling:netwrix-corporation:df171fe4-9535-4d8d-a380-119d6a702e64",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "Technical Support Engineer- OH or TX",
+   "company": "Netwrix",
+   "location": "Remote (United States)",
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "fit": "unverified",
+   "experience": "Posting text unavailable — check requirements",
+   "evidence": "",
+   "notes": [],
+   "url": "https://ats.rippling.com/netwrix-corporation/jobs/df171fe4-9535-4d8d-a380-119d6a702e64",
+   "posted_at": null,
+   "posted_at_source": null,
+   "first_seen_at": "2026-12-17T22:45:15Z",
+   "salary": null,
+   "source": "rippling"
+  },
+  {
+   "id": "ashby:tensorwave:b9238cb0-61b6-4a3c-a366-170e028c0c1e",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "Regional Leader, Data Center Operations",
+   "company": "TensorWave",
+   "location": "Remote",
+   "category": "Systems / Infrastructure",
+   "employment": "Not stated",
+   "fit": "beginner",
+   "experience": "No years of experience stated",
+   "evidence": "",
+   "notes": [
+    "Shift work mentioned: 24x7",
+    "Remote region not stated"
+   ],
+   "url": "https://jobs.ashbyhq.com/TensorWave/b9238cb0-61b6-4a3c-a366-170e028c0c1e",
+   "posted_at": "2026-12-17T17:52:03.215+00:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-17T22:45:15Z",
+   "salary": null,
+   "source": "ashby"
   },
   {
    "id": "greenhouse:perfectserve:6293522004",

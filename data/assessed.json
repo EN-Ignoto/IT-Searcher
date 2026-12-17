@@ -991,6 +991,31 @@
   "title": "Staff Designated Support Engineer",
   "v": 4
  },
+ "ashby:tensorwave:b9238cb0-61b6-4a3c-a366-170e028c0c1e": {
+  "a": {
+   "category": "Systems / Infrastructure",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [
+    "Shift work mentioned: 24x7",
+    "Remote region not stated"
+   ],
+   "posted_at": "2026-12-17T17:52:03.215+00:00",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": true,
+   "section": "Remote",
+   "verdict": "keep"
+  },
+  "at": "2026-12-17T22:34:36Z",
+  "location": "Remote",
+  "seen": "2026-12-17",
+  "title": "Regional Leader, Data Center Operations",
+  "v": 5
+ },
  "ashby:tensorwave:ffbb8ec2-16e8-4f5c-91ff-bf60786e4f47": {
   "a": {
    "category": "Network / NOC",
@@ -3432,10 +3457,10 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-16T21:26:09Z",
+  "at": "2026-12-17T22:34:36Z",
   "location": "Remote, United States",
   "seen": "2026-12-17",
-  "title": "Practice Support Specialist - Integrations",
+  "title": "Practice Support Specialist",
   "v": 5
  },
  "lever:daniels-sharpsmart:6bdcbb00-3471-4006-993d-9dd2f0e98fbb": {
@@ -7693,6 +7718,28 @@
   "location": "Remote (United States)",
   "seen": "2026-12-09",
   "title": "Support Engineer – Enterprise",
+  "v": 5
+ },
+ "rippling:netwrix-corporation:df171fe4-9535-4d8d-a380-119d6a702e64": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "Posting text unavailable — check requirements",
+   "fit": "unverified",
+   "miles": null,
+   "notes": [],
+   "posted_at": null,
+   "posted_at_source": null,
+   "reason": null,
+   "remote": true,
+   "section": "Remote",
+   "verdict": "keep"
+  },
+  "at": "2026-12-17T22:34:36Z",
+  "location": "Remote (United States)",
+  "seen": "2026-12-17",
+  "title": "Technical Support Engineer- OH or TX",
   "v": 5
  },
  "rippling:patientnow:19feb150-fa2b-4a72-85a0-f678a7f7c070": {

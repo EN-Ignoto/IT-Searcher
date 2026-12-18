@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 18, 2026 15:43 UTC · 45 open roles: 7 local, 7 nearby, 31 remote._
+_Data as of Dec 18, 2026 20:38 UTC · 48 open roles: 7 local, 8 nearby, 33 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -30,12 +30,13 @@ _Within 30 miles of Kissimmee._
 | [Jr. IT Support Specialist](https://halma.wd3.myworkdayjobs.com/halma/job/Orlando/Jr-IT-Support-Specialist_JR26_001243) | Ocean Optics | Orlando · 17 mi | Not stated | Beginner-friendly | 0+ years — open to no experience | Nov 11 |
 | [Help Desk Specialist](https://dejobs.org/orlando-fl/help-desk-specialist/6925AE191E7245C2AFF834232A57D1C2/job/) | Chenega Corporation | Orlando, FL · 17 mi | Not stated | Stretch | 1 year required · Shift work mentioned: rotating shift | Aug 21 |
 
-## Nearby (7)
+## Nearby (8)
 
 _30 to 50 miles from Kissimmee._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
+| 🆕 [IT Systems Administrator, Mission Systems - 3rd Shift](https://boards.greenhouse.io/spacex/jobs/8987349002?gh_jid=8987349002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 2 years required — education/certs may substitute · Shift work mentioned: 3rd shift | Dec 18 |
 | [Field Technician](https://dejobs.org/melbourne-fl/field-technician/C163EC84B9F64C77A571878426382D79/job/) | TEKsystems | Melbourne, FL · 48 mi | Temporary / contract | Beginner-friendly | No years of experience stated | Dec 15 |
 | [IT Support Technician](https://boards.greenhouse.io/spacex/jobs/8981821002?gh_jid=8981821002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 1 year required · Mentions Security+/Network+; Shift work mentioned: 24x7 | Dec 10 |
 | [Data & Control Systems Technician (Starship Launch Hardware)](https://boards.greenhouse.io/spacex/jobs/8944758002?gh_jid=8944758002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 1 year required | Dec 7 |
@@ -44,12 +45,14 @@ _30 to 50 miles from Kissimmee._
 | [Systems Administrator](https://dejobs.org/melbourne-fl/systems-administrator/BA38F247D143423F9128A685CDE65234/job/) | V2X | Melbourne, FL · 48 mi | Not stated | Stretch | None required — 5 years preferred · Clearance must be obtainable; No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 3 |
 | [IT Associate I](https://boards.greenhouse.io/relativity/jobs/8910062002?gh_jid=8910062002) | Relativity Space | Cape Canaveral, Florida, United States · 49 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Mentions Security+/Network+ | Oct 23 |
 
-## Remote (31)
+## Remote (33)
 
 _Remote, and open to Florida residents._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
+| 🆕 [Systems Administrator](https://jobs.smartrecruiters.com/JobsForHumanity/744000167903575) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some | Dec 18 |
+| 🆕 [Technical Support Specialist](https://job-boards.greenhouse.io/higherlogic/jobs/8210964003) | Higher Logic | US-Remote | Not stated | Stretch | 2 years required — education/certs may substitute | Dec 18 |
 | 🆕 [Technical Support Engineer- OH or TX](https://ats.rippling.com/netwrix-corporation/jobs/df171fe4-9535-4d8d-a380-119d6a702e64) | Netwrix | Remote (United States) | Not stated | Check requirements | Posting text unavailable — check requirements | found Dec 17 |
 | 🆕 [Regional Leader, Data Center Operations](https://jobs.ashbyhq.com/TensorWave/b9238cb0-61b6-4a3c-a366-170e028c0c1e) | TensorWave | Remote | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24x7; Remote region not stated | Dec 17 |
 | 🆕 [Support Specialist - Tier 1 - US Remote](https://job-boards.greenhouse.io/perfectserve/jobs/6293522004) | PerfectServe | Remote | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24/7; Remote region not stated | Dec 15 |

@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 18, 2026 02:08 UTC · 46 open roles: 7 local, 7 nearby, 32 remote._
+_Data as of Dec 18, 2026 06:07 UTC · 45 open roles: 7 local, 7 nearby, 31 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -44,7 +44,7 @@ _30 to 50 miles from Kissimmee._
 | [Systems Administrator](https://dejobs.org/melbourne-fl/systems-administrator/BA38F247D143423F9128A685CDE65234/job/) | V2X | Melbourne, FL · 48 mi | Not stated | Stretch | None required — 5 years preferred · Clearance must be obtainable; No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 3 |
 | [IT Associate I](https://boards.greenhouse.io/relativity/jobs/8910062002?gh_jid=8910062002) | Relativity Space | Cape Canaveral, Florida, United States · 49 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Mentions Security+/Network+ | Oct 23 |
 
-## Remote (32)
+## Remote (31)
 
 _Remote, and open to Florida residents._
 
@@ -56,7 +56,6 @@ _Remote, and open to Florida residents._
 | [Technical Support Engineer I](https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Technical-Support-Engineer-I_JR01777) | Merative | Remote – United States | Not stated | Stretch | None required — 1 year preferred · No experience stated, but this title usually expects some | Dec 9 |
 | [IT Support Specialist](https://ats.rippling.com/aalyria-careers/jobs/8a76a852-0e19-4b7b-9dbe-56f840e760b6) | Aalyria | Remote (United States) | Not stated | Check requirements | Posting text unavailable — check requirements | found Dec 9 |
 | [Technical Support Specialist II (12 month FTC)](https://job-boards.greenhouse.io/smartsheet/jobs/8465823) | Smartsheet | -REMOTE, AU- | Temporary / contract | Stretch | 1 year required — or equivalent · Remote region not stated | Dec 9 |
-| [Product Support Specialist I](https://job-boards.greenhouse.io/avidxchangeinc/jobs/5315978007) | AvidXchange | Virtual | Not stated | Beginner-friendly | 0+ years — open to no experience · Remote region not stated | Dec 7 |
 | [Customer Support Specialist, B2B and Healthcare](https://jobs.ashbyhq.com/tonal/8770237d-f7e9-4dfe-b45f-3acc1d5f1043) | Tonal | US, Remote | Not stated | Beginner-friendly | Entry-level / no experience required | Dec 3 |
 | [Technical Support Engineer - Mobile](https://jobs.ashbyhq.com/iterable/a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca) | Iterable | REMOTE - US | Not stated | Stretch | 1 year required | Dec 3 |
 | [Support Specialist, Contract](https://jobs.ashbyhq.com/handshake/e9507060-81b9-44e2-b98e-c6dcf4c4c77b) | Handshake | Remote (USA) | Temporary / contract | Beginner-friendly | No years of experience stated | Dec 3 |

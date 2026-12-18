@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T20:38:49Z",
- "data_as_of": "2026-12-18T20:38:49Z",
- "rendered_at": "2026-12-18T20:38:49Z",
+ "generated_at": "2026-12-18T22:40:01Z",
+ "data_as_of": "2026-12-18T22:40:01Z",
+ "rendered_at": "2026-12-18T22:40:01Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 48,
+ "count": 49,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:AF358665084144B1948D80DC4E3ABD61",
@@ -342,6 +342,30 @@
    "first_seen_at": "2026-11-12T09:25:22Z",
    "salary": null,
    "source": "greenhouse"
+  },
+  {
+   "id": "smartrecruiters:JobsForHumanity:744000167965099",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "Copy of Copy of Network Engineer",
+   "company": "Jobs for Humanity",
+   "location": "Miami, FL, United States (Remote)",
+   "category": "Network / NOC",
+   "employment": "Not stated",
+   "fit": "stretch",
+   "experience": "No years of experience stated",
+   "evidence": "",
+   "notes": [
+    "No experience stated, but this title usually expects some",
+    "Mentions Security+/Network+"
+   ],
+   "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167965099",
+   "posted_at": "2026-12-18T21:17:33.217Z",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-18T22:40:01Z",
+   "salary": null,
+   "source": "smartrecruiters"
   },
   {
    "id": "smartrecruiters:JobsForHumanity:744000167903575",

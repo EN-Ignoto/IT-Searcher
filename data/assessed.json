@@ -2607,6 +2607,28 @@
   "title": "Support Specialist - Tier 1 - US Remote",
   "v": 5
  },
+ "greenhouse:pinterest:8495523": {
+  "a": {
+   "category": "Help Desk / Service Desk",
+   "employment": "Not stated",
+   "evidence": "<li>Minimum of 5 years of IT support experience, including Tier 2 or escalation work.</li>",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-18T16:29:06-05:00",
+   "posted_at_source": null,
+   "reason": "requires-5-years-experience",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-18T22:29:32Z",
+  "location": "San Francisco, CA, US; Remote, US",
+  "seen": "2026-12-18",
+  "title": "IT Helpdesk Specialist II",
+  "v": 5
+ },
  "greenhouse:precisionaq:6249837004": {
   "a": {
    "category": "IT Support / Technician",
@@ -8081,6 +8103,31 @@
   "location": "Miami, FL, United States (Remote)",
   "seen": "2026-12-18",
   "title": "Systems Administrator",
+  "v": 5
+ },
+ "smartrecruiters:JobsForHumanity:744000167965099": {
+  "a": {
+   "category": "Network / NOC",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "stretch",
+   "miles": null,
+   "notes": [
+    "No experience stated, but this title usually expects some",
+    "Mentions Security+/Network+"
+   ],
+   "posted_at": "2026-12-18T21:17:33.217Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": true,
+   "section": "Remote",
+   "verdict": "keep"
+  },
+  "at": "2026-12-18T22:29:32Z",
+  "location": "Miami, FL, United States (Remote)",
+  "seen": "2026-12-18",
+  "title": "Copy of Copy of Network Engineer",
   "v": 5
  },
  "smartrecruiters:LinkSolutionsInc:744000152736767": {

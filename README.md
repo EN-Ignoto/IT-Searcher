@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 18, 2026 13:39 UTC · 45 open roles: 7 local, 7 nearby, 31 remote._
+_Data as of Dec 18, 2026 15:43 UTC · 45 open roles: 7 local, 7 nearby, 31 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -36,7 +36,7 @@ _30 to 50 miles from Kissimmee._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
-| 🆕 [Field Technician](https://dejobs.org/melbourne-fl/field-technician/C163EC84B9F64C77A571878426382D79/job/) | TEKsystems | Melbourne, FL · 48 mi | Temporary / contract | Beginner-friendly | No years of experience stated | Dec 15 |
+| [Field Technician](https://dejobs.org/melbourne-fl/field-technician/C163EC84B9F64C77A571878426382D79/job/) | TEKsystems | Melbourne, FL · 48 mi | Temporary / contract | Beginner-friendly | No years of experience stated | Dec 15 |
 | [IT Support Technician](https://boards.greenhouse.io/spacex/jobs/8981821002?gh_jid=8981821002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 1 year required · Mentions Security+/Network+; Shift work mentioned: 24x7 | Dec 10 |
 | [Data & Control Systems Technician (Starship Launch Hardware)](https://boards.greenhouse.io/spacex/jobs/8944758002?gh_jid=8944758002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 1 year required | Dec 7 |
 | [RSC IT Coordinator, 1st shift](https://acehardware.wd1.myworkdayjobs.com/External/job/FL---Plant-City/RSC-IT-Coordinator--1st-shift_REQ-35089) | Ace Hardware | FL - Plant City · 47 mi | Not stated | Beginner-friendly | No years of experience stated | Nov 11 |

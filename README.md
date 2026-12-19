@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 19, 2026 05:57 UTC · 47 open roles: 6 local, 8 nearby, 33 remote._
+_Data as of Dec 19, 2026 10:40 UTC · 47 open roles: 6 local, 8 nearby, 33 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -54,7 +54,7 @@ _Remote, and open to Florida residents._
 | 🆕 [Systems Administrator](https://jobs.smartrecruiters.com/JobsForHumanity/744000167903575) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some | Dec 18 |
 | 🆕 [Technical Support Engineer- OH or TX](https://ats.rippling.com/netwrix-corporation/jobs/df171fe4-9535-4d8d-a380-119d6a702e64) | Netwrix | Remote (United States) | Not stated | Check requirements | Posting text unavailable — check requirements | found Dec 17 |
 | 🆕 [Regional Leader, Data Center Operations](https://jobs.ashbyhq.com/TensorWave/b9238cb0-61b6-4a3c-a366-170e028c0c1e) | TensorWave | Remote | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24x7; Remote region not stated | Dec 17 |
-| 🆕 [Support Specialist - Tier 1 - US Remote](https://job-boards.greenhouse.io/perfectserve/jobs/6293522004) | PerfectServe | Remote | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24/7; Remote region not stated | Dec 15 |
+| [Support Specialist - Tier 1 - US Remote](https://job-boards.greenhouse.io/perfectserve/jobs/6293522004) | PerfectServe | Remote | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24/7; Remote region not stated | Dec 15 |
 | [Technical Support Engineer I](https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Technical-Support-Engineer-I_JR01777) | Merative | Remote – United States | Not stated | Stretch | None required — 1 year preferred · No experience stated, but this title usually expects some | Dec 9 |
 | [IT Support Specialist](https://ats.rippling.com/aalyria-careers/jobs/8a76a852-0e19-4b7b-9dbe-56f840e760b6) | Aalyria | Remote (United States) | Not stated | Check requirements | Posting text unavailable — check requirements | found Dec 9 |
 | [Technical Support Specialist II (12 month FTC)](https://job-boards.greenhouse.io/smartsheet/jobs/8465823) | Smartsheet | -REMOTE, AU- | Temporary / contract | Stretch | 1 year required — or equivalent · Remote region not stated | Dec 9 |

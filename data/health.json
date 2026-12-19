@@ -35,8 +35,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/beaconsoftware?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/"
   },
   "ashby:bridger": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-19T17:34:46Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-19T21:54:42Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/bridger?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "ashby:brightstar-ai": {
@@ -85,8 +85,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/context?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "ashby:corvus-robotics": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-19T17:34:46Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-19T21:54:42Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/corvus-robotics?includeCompensation=true'\nFor more information check: https://developer.mozilla.org"
   },
   "ashby:cursor": {
@@ -95,8 +95,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:dittoai": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-19T17:34:46Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-19T21:54:42Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/dittoai?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "ashby:dosespot": {

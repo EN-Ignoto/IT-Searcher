@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T23:53:19Z",
- "data_as_of": "2026-12-18T23:53:19Z",
- "rendered_at": "2026-12-18T23:53:19Z",
+ "generated_at": "2026-12-19T05:06:53Z",
+ "data_as_of": "2026-12-19T05:06:53Z",
+ "rendered_at": "2026-12-19T05:06:53Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 49,
+ "count": 47,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:AF358665084144B1948D80DC4E3ABD61",
@@ -139,29 +139,6 @@
    "first_seen_at": "2026-11-12T09:25:22Z",
    "salary": null,
    "source": "workday"
-  },
-  {
-   "id": "nlx:kissimmee-fl:6925AE191E7245C2AFF834232A57D1C2",
-   "section": "Local",
-   "miles": 16.7,
-   "remote": false,
-   "title": "Help Desk Specialist",
-   "company": "Chenega Corporation",
-   "location": "Orlando, FL",
-   "category": "Help Desk / Service Desk",
-   "employment": "Not stated",
-   "fit": "stretch",
-   "experience": "1 year required",
-   "evidence": "+ 1+ year of IT Help Desk or Technical Customer Support experience.",
-   "notes": [
-    "Shift work mentioned: rotating shift"
-   ],
-   "url": "https://dejobs.org/orlando-fl/help-desk-specialist/6925AE191E7245C2AFF834232A57D1C2/job/",
-   "posted_at": "2026-08-21T19:49:03Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-12T08:17:17Z",
-   "salary": null,
-   "source": "nlx"
   },
   {
    "id": "greenhouse:spacex:8987349002",
@@ -389,27 +366,6 @@
    "first_seen_at": "2026-12-18T20:38:49Z",
    "salary": null,
    "source": "smartrecruiters"
-  },
-  {
-   "id": "greenhouse:higherlogic:8210964003",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "Technical Support Specialist",
-   "company": "Higher Logic",
-   "location": "US-Remote",
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "fit": "stretch",
-   "experience": "2 years required — education/certs may substitute",
-   "evidence": "<p>* Typically requires a minimum of two years of technical customer-service experience, preferably in a SaaS environment.<br>* Technical aptitude developed through professional ex",
-   "notes": [],
-   "url": "https://job-boards.greenhouse.io/higherlogic/jobs/8210964003",
-   "posted_at": "2026-12-18T10:23:58-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-18T20:38:49Z",
-   "salary": null,
-   "source": "greenhouse"
   },
   {
    "id": "rippling:netwrix-corporation:df171fe4-9535-4d8d-a380-119d6a702e64",

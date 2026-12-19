@@ -5,7 +5,7 @@
   <subtitle>Local first, then remote roles open to Florida. Newest finds first.</subtitle>
   <link href="https://en-ignoto.github.io/IT-Searcher/feed.xml" rel="self"/>
   <link href="https://en-ignoto.github.io/IT-Searcher/"/>
-  <updated>2026-12-18T23:53:19Z</updated>
+  <updated>2026-12-19T05:06:53Z</updated>
   <author><name>IT Searcher</name><uri>https://github.com/EN-Ignoto/IT-Searcher</uri></author>
   <entry>
     <id>urn:it-searcher:smartrecruiters:JobsForHumanity:744000167965099</id>
@@ -19,9 +19,9 @@
     <id>urn:it-searcher:greenhouse:higherlogic:8210964003</id>
     <title>[Remote] Technical Support Specialist — Higher Logic</title>
     <link href="https://job-boards.greenhouse.io/higherlogic/jobs/8210964003"/>
-    <updated>2026-12-18T20:38:49Z</updated>
+    <updated>2026-12-19T05:06:53Z</updated>
     <category term="Remote"/>
-    <summary>US-Remote · Not stated · Stretch · 2 years required — education/certs may substitute</summary>
+    <summary>US-Remote · Not stated · Stretch · 2 years required — education/certs may substitute · status: closed</summary>
   </entry>
   <entry>
     <id>urn:it-searcher:greenhouse:spacex:8987349002</id>
@@ -446,14 +446,6 @@
     <updated>2026-11-12T08:17:17Z</updated>
     <category term="Nearby"/>
     <summary>Lake Mary, FL · 33 mi · Temporary / contract · Beginner-friendly · 0+ years — open to no experience</summary>
-  </entry>
-  <entry>
-    <id>urn:it-searcher:nlx:kissimmee-fl:6925AE191E7245C2AFF834232A57D1C2</id>
-    <title>[Local] Help Desk Specialist — Chenega Corporation</title>
-    <link href="https://dejobs.org/orlando-fl/help-desk-specialist/6925AE191E7245C2AFF834232A57D1C2/job/"/>
-    <updated>2026-11-12T08:17:17Z</updated>
-    <category term="Local"/>
-    <summary>Orlando, FL · 17 mi · Not stated · Stretch · 1 year required · Shift work mentioned: rotating shift</summary>
   </entry>
   <entry>
     <id>urn:it-searcher:nlx:kissimmee-fl:BA38F247D143423F9128A685CDE65234</id>

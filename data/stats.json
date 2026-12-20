@@ -1,56 +1,37 @@
 {
-  "generated_at": "2026-12-20T13:05:44Z",
-  "fetched_at": "2026-12-20T13:05:44Z",
-  "scope": "full",
-  "duration_seconds": 646.4,
-  "boards_total": 3985,
+  "generated_at": "2026-12-20T14:23:24Z",
+  "fetched_at": "2026-12-20T14:23:24Z",
+  "scope": "local",
+  "duration_seconds": 44.7,
+  "boards_total": 15,
   "boards_by_source": {
     "nlx": 1,
     "neogov": 11,
     "peopleadmin": 1,
-    "workday": 252,
-    "greenhouse": 1264,
-    "lever": 463,
-    "ashby": 982,
-    "recruitee": 10,
-    "smartrecruiters": 326,
-    "rippling": 211,
-    "workable": 274,
-    "oracle": 165,
-    "amazon": 1,
-    "breezy": 23,
-    "eightfold": 1
+    "workday": 2
   },
-  "quarantined": 226,
-  "fetched_ok": 3338,
-  "fetch_errors": 421,
+  "quarantined": 0,
+  "fetched_ok": 13,
+  "fetch_errors": 2,
   "errors_by_source": {
-    "lever": 11,
-    "ashby": 10,
-    "greenhouse": 13,
-    "workday": 200,
-    "workable": 186,
-    "rippling": 1
+    "workday": 2
   },
-  "fetch_success_rate": 0.888,
-  "snapshots_complete": 3184,
-  "snapshots_partial": 154,
-  "jobs_seen": 205959,
-  "roles_matched": 35,
+  "fetch_success_rate": 0.867,
+  "snapshots_complete": 13,
+  "snapshots_partial": 0,
+  "jobs_seen": 707,
+  "roles_matched": 7,
   "dropped_by_reason": {
-    "active-clearance-required": 28,
-    "not-it-role": 199206,
-    "outside-area": 5244,
+    "active-clearance-required": 4,
+    "not-it-role": 661,
     "requires-10-years-experience": 1,
-    "requires-2-years-experience": 10,
-    "requires-3-years-experience": 12,
-    "requires-4-years-experience": 3,
-    "requires-5-years-experience": 11,
-    "requires-7-years-experience": 1,
+    "requires-2-years-experience": 4,
+    "requires-3-years-experience": 1,
+    "requires-4-years-experience": 1,
+    "requires-5-years-experience": 3,
     "requires-8-years-experience": 1,
-    "senior-title": 1364,
-    "stale-posting": 38,
-    "unconfirmed-it-role": 5
+    "senior-title": 19,
+    "stale-posting": 5
   },
   "detail_fetches": 0,
   "closed_by_posting_check": 0,
@@ -72,7 +53,7 @@
       "key": "neogov:clermontfl",
       "name": "City of Clermont",
       "ats": "neogov",
-      "jobs": 10,
+      "jobs": 14,
       "kept": 0,
       "complete": true,
       "error": null,
@@ -127,7 +108,7 @@
       "key": "neogov:osceola",
       "name": "Osceola County",
       "ats": "neogov",
-      "jobs": 18,
+      "jobs": 11,
       "kept": 0,
       "complete": true,
       "error": null,
@@ -182,7 +163,7 @@
       "key": "nlx:kissimmee-fl",
       "name": "NLx / DEJobs (50 mi of Kissimmee)",
       "ats": "nlx",
-      "jobs": 633,
+      "jobs": 634,
       "kept": 7,
       "complete": true,
       "error": null,
@@ -204,10 +185,10 @@
       "key": "workday:cityoforlando:cityoforlandocareers",
       "name": "City of Orlando",
       "ats": "workday",
-      "jobs": 40,
+      "jobs": 0,
       "kept": 0,
-      "complete": true,
-      "error": null,
+      "complete": false,
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cityoforlando.wd5.myworkdayjobs.com/wday/cxs/cityoforlando/CityofOrlandoCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "partial_reason": null,
       "partial_detail": null
     },
@@ -215,15 +196,15 @@
       "key": "workday:ucf:careers",
       "name": "University of Central Florida",
       "ats": "workday",
-      "jobs": 74,
+      "jobs": 0,
       "kept": 0,
-      "complete": true,
-      "error": null,
+      "complete": false,
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ucf.wd1.myworkdayjobs.com/wday/cxs/ucf/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "partial_reason": null,
       "partial_detail": null
     }
   ],
-  "local_sources_ok": 15,
+  "local_sources_ok": 13,
   "local_sources_total": 15,
   "open_total": 48,
   "open_by_section": {
@@ -279,10 +260,7 @@
       "rippling": 1
     }
   },
-  "provider_outages": {
-    "workable": 0.679,
-    "workday": 0.8
-  },
+  "provider_outages": {},
   "workday_cursor": 1542,
   "provider_last_ok": {
     "greenhouse": "2026-12-20T13:05:44Z",
@@ -297,13 +275,6 @@
     "workday": "2026-11-26T12:46:42Z",
     "workable": "2026-11-26T12:46:42Z"
   },
-  "quarantined_by_source": {
-    "greenhouse": 79,
-    "recruitee": 2,
-    "rippling": 8,
-    "ashby": 93,
-    "lever": 43,
-    "oracle": 1
-  },
-  "rendered_at": "2026-12-20T13:05:44Z"
+  "quarantined_by_source": {},
+  "rendered_at": "2026-12-20T14:23:24Z"
 }

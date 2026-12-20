@@ -1,37 +1,54 @@
 {
-  "generated_at": "2026-12-20T18:47:16Z",
-  "fetched_at": "2026-12-20T18:47:16Z",
-  "scope": "local",
-  "duration_seconds": 50.0,
-  "boards_total": 15,
+  "generated_at": "2026-12-20T22:08:29Z",
+  "fetched_at": "2026-12-20T22:08:29Z",
+  "scope": "full",
+  "duration_seconds": 627.8,
+  "boards_total": 3986,
   "boards_by_source": {
     "nlx": 1,
     "neogov": 11,
     "peopleadmin": 1,
-    "workday": 2
+    "workday": 252,
+    "greenhouse": 1264,
+    "lever": 463,
+    "ashby": 983,
+    "recruitee": 10,
+    "smartrecruiters": 326,
+    "rippling": 211,
+    "workable": 274,
+    "oracle": 165,
+    "amazon": 1,
+    "breezy": 23,
+    "eightfold": 1
   },
-  "quarantined": 0,
-  "fetched_ok": 14,
-  "fetch_errors": 1,
+  "quarantined": 250,
+  "fetched_ok": 3325,
+  "fetch_errors": 411,
   "errors_by_source": {
-    "workday": 1
+    "workday": 215,
+    "greenhouse": 5,
+    "ashby": 5,
+    "workable": 186
   },
-  "fetch_success_rate": 0.933,
-  "snapshots_complete": 14,
-  "snapshots_partial": 0,
-  "jobs_seen": 749,
-  "roles_matched": 7,
+  "fetch_success_rate": 0.89,
+  "snapshots_complete": 3167,
+  "snapshots_partial": 158,
+  "jobs_seen": 206119,
+  "roles_matched": 35,
   "dropped_by_reason": {
-    "active-clearance-required": 4,
-    "not-it-role": 703,
+    "active-clearance-required": 28,
+    "not-it-role": 199392,
+    "outside-area": 5222,
     "requires-10-years-experience": 1,
-    "requires-2-years-experience": 4,
-    "requires-3-years-experience": 1,
-    "requires-4-years-experience": 1,
-    "requires-5-years-experience": 3,
+    "requires-2-years-experience": 10,
+    "requires-3-years-experience": 12,
+    "requires-4-years-experience": 3,
+    "requires-5-years-experience": 11,
+    "requires-7-years-experience": 1,
     "requires-8-years-experience": 1,
-    "senior-title": 19,
-    "stale-posting": 5
+    "senior-title": 1360,
+    "stale-posting": 38,
+    "unconfirmed-it-role": 5
   },
   "detail_fetches": 0,
   "closed_by_posting_check": 0,
@@ -53,7 +70,7 @@
       "key": "neogov:clermontfl",
       "name": "City of Clermont",
       "ats": "neogov",
-      "jobs": 10,
+      "jobs": 14,
       "kept": 0,
       "complete": true,
       "error": null,
@@ -185,10 +202,10 @@
       "key": "workday:cityoforlando:cityoforlandocareers",
       "name": "City of Orlando",
       "ats": "workday",
-      "jobs": 40,
+      "jobs": 0,
       "kept": 0,
-      "complete": true,
-      "error": null,
+      "complete": false,
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cityoforlando.wd5.myworkdayjobs.com/wday/cxs/cityoforlando/CityofOrlandoCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "partial_reason": null,
       "partial_detail": null
     },
@@ -204,7 +221,7 @@
       "partial_detail": null
     }
   ],
-  "local_sources_ok": 14,
+  "local_sources_ok": 13,
   "local_sources_total": 15,
   "open_total": 48,
   "open_by_section": {
@@ -243,38 +260,45 @@
   },
   "posted_date_coverage": 0.917,
   "last_full": {
-    "fetched_at": "2026-12-20T13:05:44Z",
-    "duration_seconds": 646.4,
-    "boards_total": 3985,
-    "fetched_ok": 3338,
-    "fetch_errors": 421,
-    "fetch_success_rate": 0.888,
-    "jobs_seen": 205959,
+    "fetched_at": "2026-12-20T22:08:29Z",
+    "duration_seconds": 627.8,
+    "boards_total": 3986,
+    "fetched_ok": 3325,
+    "fetch_errors": 411,
+    "fetch_success_rate": 0.89,
+    "jobs_seen": 206119,
     "roles_matched": 35,
     "errors_by_source": {
-      "lever": 11,
-      "ashby": 10,
-      "greenhouse": 13,
-      "workday": 200,
-      "workable": 186,
-      "rippling": 1
+      "workday": 215,
+      "greenhouse": 5,
+      "ashby": 5,
+      "workable": 186
     }
   },
-  "provider_outages": {},
-  "workday_cursor": 1542,
+  "provider_outages": {
+    "workable": 0.679,
+    "workday": 0.852
+  },
+  "workday_cursor": 1792,
   "provider_last_ok": {
-    "greenhouse": "2026-12-20T13:05:44Z",
-    "lever": "2026-12-20T13:05:44Z",
-    "ashby": "2026-12-20T13:05:44Z",
-    "smartrecruiters": "2026-12-20T13:05:44Z",
-    "rippling": "2026-12-20T13:05:44Z",
-    "oracle": "2026-12-20T13:05:44Z",
-    "breezy": "2026-12-20T13:05:44Z"
+    "greenhouse": "2026-12-20T22:08:29Z",
+    "lever": "2026-12-20T22:08:29Z",
+    "ashby": "2026-12-20T22:08:29Z",
+    "smartrecruiters": "2026-12-20T22:08:29Z",
+    "rippling": "2026-12-20T22:08:29Z",
+    "oracle": "2026-12-20T22:08:29Z",
+    "breezy": "2026-12-20T22:08:29Z"
   },
   "provider_failing_since": {
     "workday": "2026-11-26T12:46:42Z",
     "workable": "2026-11-26T12:46:42Z"
   },
-  "quarantined_by_source": {},
-  "rendered_at": "2026-12-20T18:47:16Z"
+  "quarantined_by_source": {
+    "greenhouse": 87,
+    "recruitee": 2,
+    "lever": 54,
+    "ashby": 98,
+    "rippling": 9
+  },
+  "rendered_at": "2026-12-20T22:08:29Z"
 }

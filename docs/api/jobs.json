@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20T01:49:42Z",
- "data_as_of": "2026-12-20T01:49:42Z",
- "rendered_at": "2026-12-20T01:49:42Z",
+ "generated_at": "2026-12-20T05:54:54Z",
+ "data_as_of": "2026-12-20T05:54:54Z",
+ "rendered_at": "2026-12-20T05:54:54Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 47,
+ "count": 48,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:AF358665084144B1948D80DC4E3ABD61",
@@ -319,6 +319,27 @@
    "first_seen_at": "2026-11-12T09:25:22Z",
    "salary": null,
    "source": "greenhouse"
+  },
+  {
+   "id": "workday:modmed:/job/Remote---USA/Product-Support-Specialist-1_R5456",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "Product Support Specialist 1",
+   "company": "Modernizing Medicine",
+   "location": "Remote - USA",
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "fit": "beginner",
+   "experience": "None required — 1 year preferred",
+   "evidence": "1–2 years of experience handling customer support in an omnichannel environment.",
+   "notes": [],
+   "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Remote---USA/Product-Support-Specialist-1_R5456",
+   "posted_at": "2026-12-18T00:00:00Z",
+   "posted_at_source": "date_only",
+   "first_seen_at": "2026-12-20T05:54:54Z",
+   "salary": null,
+   "source": "workday"
   },
   {
    "id": "smartrecruiters:JobsForHumanity:744000167965099",

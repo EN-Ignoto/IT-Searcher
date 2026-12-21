@@ -1,54 +1,35 @@
 {
-  "generated_at": "2026-12-21T16:30:02Z",
-  "fetched_at": "2026-12-21T16:30:02Z",
-  "scope": "full",
-  "duration_seconds": 620.6,
-  "boards_total": 3986,
+  "generated_at": "2026-12-21T17:50:51Z",
+  "fetched_at": "2026-12-21T17:50:51Z",
+  "scope": "local",
+  "duration_seconds": 55.4,
+  "boards_total": 15,
   "boards_by_source": {
     "nlx": 1,
     "neogov": 11,
     "peopleadmin": 1,
-    "workday": 252,
-    "greenhouse": 1264,
-    "lever": 463,
-    "ashby": 983,
-    "recruitee": 10,
-    "smartrecruiters": 326,
-    "rippling": 211,
-    "workable": 274,
-    "oracle": 165,
-    "amazon": 1,
-    "breezy": 23,
-    "eightfold": 1
+    "workday": 2
   },
-  "quarantined": 257,
-  "fetched_ok": 3314,
-  "fetch_errors": 415,
-  "errors_by_source": {
-    "workday": 224,
-    "greenhouse": 3,
-    "workable": 187,
-    "ashby": 1
-  },
-  "fetch_success_rate": 0.889,
-  "snapshots_complete": 3164,
-  "snapshots_partial": 150,
-  "jobs_seen": 204502,
-  "roles_matched": 33,
+  "quarantined": 0,
+  "fetched_ok": 15,
+  "fetch_errors": 0,
+  "errors_by_source": {},
+  "fetch_success_rate": 1.0,
+  "snapshots_complete": 15,
+  "snapshots_partial": 0,
+  "jobs_seen": 818,
+  "roles_matched": 7,
   "dropped_by_reason": {
-    "active-clearance-required": 28,
-    "not-it-role": 197806,
-    "outside-area": 5203,
+    "active-clearance-required": 4,
+    "not-it-role": 772,
     "requires-10-years-experience": 1,
-    "requires-2-years-experience": 10,
-    "requires-3-years-experience": 12,
-    "requires-4-years-experience": 3,
-    "requires-5-years-experience": 11,
-    "requires-7-years-experience": 1,
+    "requires-2-years-experience": 4,
+    "requires-3-years-experience": 1,
+    "requires-4-years-experience": 1,
+    "requires-5-years-experience": 3,
     "requires-8-years-experience": 1,
-    "senior-title": 1350,
-    "stale-posting": 38,
-    "unconfirmed-it-role": 5
+    "senior-title": 19,
+    "stale-posting": 5
   },
   "detail_fetches": 0,
   "closed_by_posting_check": 0,
@@ -125,7 +106,7 @@
       "key": "neogov:osceola",
       "name": "Osceola County",
       "ats": "neogov",
-      "jobs": 11,
+      "jobs": 18,
       "kept": 0,
       "complete": true,
       "error": null,
@@ -158,7 +139,7 @@
       "key": "neogov:stcloud",
       "name": "City of St. Cloud",
       "ats": "neogov",
-      "jobs": 5,
+      "jobs": 4,
       "kept": 0,
       "complete": true,
       "error": null,
@@ -213,15 +194,15 @@
       "key": "workday:ucf:careers",
       "name": "University of Central Florida",
       "ats": "workday",
-      "jobs": 0,
+      "jobs": 73,
       "kept": 0,
-      "complete": false,
-      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ucf.wd1.myworkdayjobs.com/wday/cxs/ucf/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "complete": true,
+      "error": null,
       "partial_reason": null,
       "partial_detail": null
     }
   ],
-  "local_sources_ok": 14,
+  "local_sources_ok": 15,
   "local_sources_total": 15,
   "open_total": 48,
   "open_by_section": {
@@ -275,10 +256,7 @@
       "ashby": 1
     }
   },
-  "provider_outages": {
-    "workable": 0.682,
-    "workday": 0.892
-  },
+  "provider_outages": {},
   "workday_cursor": 266,
   "provider_last_ok": {
     "greenhouse": "2026-12-21T16:30:02Z",
@@ -293,13 +271,6 @@
     "workday": "2026-11-26T12:46:42Z",
     "workable": "2026-11-26T12:46:42Z"
   },
-  "quarantined_by_source": {
-    "greenhouse": 89,
-    "recruitee": 2,
-    "lever": 54,
-    "ashby": 102,
-    "rippling": 9,
-    "oracle": 1
-  },
-  "rendered_at": "2026-12-21T16:30:02Z"
+  "quarantined_by_source": {},
+  "rendered_at": "2026-12-21T17:50:51Z"
 }

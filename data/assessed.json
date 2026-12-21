@@ -539,6 +539,28 @@
   "title": "Technical Support Engineer - Mobile",
   "v": 5
  },
+ "ashby:kin:f3ee1362-49aa-4edb-a99a-a9efb7bcdfbc": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-18T00:41:16.967+00:00",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-21T16:19:42Z",
+  "location": "Remote",
+  "seen": "2026-12-21",
+  "title": "Revenue Operations Analyst, AI Agents",
+  "v": 5
+ },
  "ashby:kustomer:f5936ba0-85eb-4409-81ae-979c3d978ba4": {
   "a": {
    "category": "IT Support / Technician",

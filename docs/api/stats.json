@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T00:35:54Z",
- "fetched_at": "2026-12-22T00:35:54Z",
+ "generated_at": "2026-12-22T01:13:00Z",
+ "fetched_at": "2026-12-22T01:13:00Z",
  "scope": "full",
- "duration_seconds": 709.1,
+ "duration_seconds": 614.1,
  "boards_total": 3988,
  "boards_by_source": {
   "nlx": 1,
@@ -21,29 +21,24 @@
   "breezy": 23,
   "eightfold": 1
  },
- "quarantined": 63,
- "fetched_ok": 3313,
- "fetch_errors": 612,
+ "quarantined": 261,
+ "fetched_ok": 3308,
+ "fetch_errors": 419,
  "errors_by_source": {
   "nlx": 1,
   "neogov": 11,
-  "workday": 215,
-  "greenhouse": 67,
-  "recruitee": 2,
-  "rippling": 8,
-  "ashby": 82,
-  "lever": 39,
+  "workday": 220,
   "workable": 187
  },
- "fetch_success_rate": 0.844,
- "snapshots_complete": 3162,
- "snapshots_partial": 151,
- "jobs_seen": 204228,
- "roles_matched": 28,
+ "fetch_success_rate": 0.888,
+ "snapshots_complete": 3156,
+ "snapshots_partial": 152,
+ "jobs_seen": 204376,
+ "roles_matched": 27,
  "dropped_by_reason": {
   "active-clearance-required": 25,
-  "not-it-role": 197561,
-  "outside-area": 5216,
+  "not-it-role": 197702,
+  "outside-area": 5224,
   "requires-2-years-experience": 6,
   "requires-3-years-experience": 12,
   "requires-4-years-experience": 2,
@@ -53,10 +48,10 @@
   "stale-posting": 32,
   "unconfirmed-it-role": 5
  },
- "detail_fetches": 2,
+ "detail_fetches": 0,
  "closed_by_posting_check": 0,
  "purged_this_run": 0,
- "new_this_run": 1,
+ "new_this_run": 0,
  "local_sources": [
   {
    "key": "neogov:casselberry",
@@ -186,7 +181,7 @@
    "jobs": 0,
    "kept": 0,
    "complete": false,
-   "error": "HTTPStatusError: Server error '504 Gateway Time-out' for url 'https://prod-search-api.jobsyn.org/api/v1/solr/search?location=Kissimmee%2C+FL&r=50&q=%22field+technician%22&page=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/504",
+   "error": "HTTPStatusError: Server error '504 Gateway Time-out' for url 'https://prod-search-api.jobsyn.org/api/v1/solr/search?location=Kissimmee%2C+FL&r=50&q=%22computer+technician%22&page=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/504",
    "partial_reason": null,
    "partial_detail": null
   },
@@ -205,10 +200,10 @@
    "key": "workday:cityoforlando:cityoforlandocareers",
    "name": "City of Orlando",
    "ats": "workday",
-   "jobs": 40,
+   "jobs": 0,
    "kept": 0,
-   "complete": true,
-   "error": null,
+   "complete": false,
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cityoforlando.wd5.myworkdayjobs.com/wday/cxs/cityoforlando/CityofOrlandoCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "partial_reason": null,
    "partial_detail": null
   },
@@ -224,7 +219,7 @@
    "partial_detail": null
   }
  ],
- "local_sources_ok": 2,
+ "local_sources_ok": 1,
  "local_sources_total": 15,
  "open_total": 49,
  "open_by_section": {
@@ -263,50 +258,46 @@
  },
  "posted_date_coverage": 0.918,
  "last_full": {
-  "fetched_at": "2026-12-22T00:35:54Z",
-  "duration_seconds": 709.1,
+  "fetched_at": "2026-12-22T01:13:00Z",
+  "duration_seconds": 614.1,
   "boards_total": 3988,
-  "fetched_ok": 3313,
-  "fetch_errors": 612,
-  "fetch_success_rate": 0.844,
-  "jobs_seen": 204228,
-  "roles_matched": 28,
+  "fetched_ok": 3308,
+  "fetch_errors": 419,
+  "fetch_success_rate": 0.888,
+  "jobs_seen": 204376,
+  "roles_matched": 27,
   "errors_by_source": {
    "nlx": 1,
    "neogov": 11,
-   "workday": 215,
-   "greenhouse": 67,
-   "recruitee": 2,
-   "rippling": 8,
-   "ashby": 82,
-   "lever": 39,
+   "workday": 220,
    "workable": 187
   }
  },
  "provider_outages": {
   "workable": 0.682,
-  "workday": 0.856
+  "workday": 0.872
  },
- "workday_cursor": 516,
+ "workday_cursor": 766,
  "provider_last_ok": {
-  "greenhouse": "2026-12-22T00:35:54Z",
-  "lever": "2026-12-22T00:35:54Z",
-  "ashby": "2026-12-22T00:35:54Z",
-  "smartrecruiters": "2026-12-22T00:35:54Z",
-  "rippling": "2026-12-22T00:35:54Z",
-  "oracle": "2026-12-22T00:35:54Z",
-  "breezy": "2026-12-22T00:35:54Z"
+  "greenhouse": "2026-12-22T01:13:00Z",
+  "lever": "2026-12-22T01:13:00Z",
+  "ashby": "2026-12-22T01:13:00Z",
+  "smartrecruiters": "2026-12-22T01:13:00Z",
+  "rippling": "2026-12-22T01:13:00Z",
+  "oracle": "2026-12-22T01:13:00Z",
+  "breezy": "2026-12-22T01:13:00Z"
  },
  "provider_failing_since": {
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
  "quarantined_by_source": {
-  "lever": 15,
-  "greenhouse": 25,
-  "ashby": 21,
-  "rippling": 1,
+  "greenhouse": 92,
+  "recruitee": 2,
+  "lever": 54,
+  "ashby": 103,
+  "rippling": 9,
   "oracle": 1
  },
- "rendered_at": "2026-12-22T00:35:54Z"
+ "rendered_at": "2026-12-22T01:13:00Z"
 }

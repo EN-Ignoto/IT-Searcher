@@ -2280,7 +2280,7 @@
   },
   "at": "2026-12-18T20:27:48Z",
   "location": "US-Remote",
-  "seen": "2026-12-18",
+  "seen": "2026-12-22",
   "title": "Technical Support Specialist",
   "v": 5
  },
@@ -2394,6 +2394,28 @@
   "title": "Service Desk Technician",
   "v": 5
  },
+ "greenhouse:industrialelectricmanufacturing:4565994009": {
+  "a": {
+   "category": "Systems / Infrastructure",
+   "employment": "Not stated",
+   "evidence": "<li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"55\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:360,&quot;469769226&quot;:",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-22T13:10:51-05:00",
+   "posted_at_source": null,
+   "reason": "requires-3-years-experience",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-22T23:36:08Z",
+  "location": "Jacksonville, Florida, United States; US - Remote",
+  "seen": "2026-12-22",
+  "title": "Systems Administrator",
+  "v": 5
+ },
  "greenhouse:localitymediallcdbafirstdue:4514684009": {
   "a": {
    "category": "IT Support / Technician",
@@ -2416,6 +2438,28 @@
   "location": "Remote - US Only",
   "seen": "2026-11-20",
   "title": "Associate Support Specialist",
+  "v": 5
+ },
+ "greenhouse:localitymediallcdbafirstdue:4559183009": {
+  "a": {
+   "category": "Network / NOC",
+   "employment": "Full-time",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-22T10:56:43-05:00",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": true,
+   "section": "Remote",
+   "verdict": "keep"
+  },
+  "at": "2026-12-22T23:36:08Z",
+  "location": "Remote - US Only",
+  "seen": "2026-12-22",
+  "title": "Service Provider Network Specialist - ITM",
   "v": 5
  },
  "greenhouse:lumosfiber:5493128008": {
@@ -3575,6 +3619,28 @@
   "location": "Remote - United States",
   "seen": "2026-12-22",
   "title": "Concur Systems Administrator",
+  "v": 5
+ },
+ "greenhouse:wikimedia:8501766": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Temporary / contract",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-22T15:03:49-05:00",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-22T23:36:08Z",
+  "location": "Remote",
+  "seen": "2026-12-22",
+  "title": "Committee Support Specialist, Affiliations Committee (Contract)",
   "v": 5
  },
  "greenhouse:wizinc:4721575006": {
@@ -9321,6 +9387,28 @@
   "title": "Field Service Technician 1",
   "v": 4
  },
+ "workday:merative:/job/Remote--United-States/Analyst--Technical-Support-Engineering_JR01840-1": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "One to three years of experience using, supporting, or administering healthcare information systems, such as RIS, PACS, HIS, or EHR/EMR solutions.",
+   "experience": "None required — 1 year preferred",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-22T00:00:00Z",
+   "posted_at_source": "date_only",
+   "reason": null,
+   "remote": true,
+   "section": "Remote",
+   "verdict": "keep"
+  },
+  "at": "2026-12-22T23:36:08Z",
+  "location": "Remote – United States",
+  "seen": "2026-12-22",
+  "title": "Analyst, Technical Support Engineering",
+  "v": 5
+ },
  "workday:merative:/job/Remote--United-States/Technical-Support-Engineer--Healthcare_JR01756": {
   "a": {
    "category": "IT Support / Technician",
@@ -9365,7 +9453,7 @@
   },
   "at": "2026-12-13T01:30:31Z",
   "location": "Remote – United States",
-  "seen": "2026-12-20",
+  "seen": "2026-12-22",
   "title": "Technical Support Engineer I",
   "v": 5
  },
@@ -9411,7 +9499,7 @@
   },
   "at": "2026-12-20T05:43:27Z",
   "location": "Remote - USA",
-  "seen": "2026-12-20",
+  "seen": "2026-12-22",
   "title": "Product Support Specialist 1",
   "v": 5
  },
@@ -9433,7 +9521,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote - USA",
-  "seen": "2026-12-20",
+  "seen": "2026-12-22",
   "title": "Support Specialist 1",
   "v": 5
  },

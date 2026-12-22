@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T14:56:07Z",
-  "fetched_at": "2026-12-22T14:56:07Z",
+  "generated_at": "2026-12-22T20:48:03Z",
+  "fetched_at": "2026-12-22T20:48:03Z",
   "scope": "local",
-  "duration_seconds": 64.4,
+  "duration_seconds": 56.9,
   "boards_total": 15,
   "boards_by_source": {
     "nlx": 1,
@@ -14,15 +14,23 @@
   "fetched_ok": 14,
   "fetch_errors": 1,
   "errors_by_source": {
-    "nlx": 1
+    "workday": 1
   },
   "fetch_success_rate": 0.933,
   "snapshots_complete": 14,
   "snapshots_partial": 0,
-  "jobs_seen": 179,
-  "roles_matched": 0,
+  "jobs_seen": 750,
+  "roles_matched": 7,
   "dropped_by_reason": {
-    "not-it-role": 179
+    "active-clearance-required": 3,
+    "not-it-role": 705,
+    "requires-10-years-experience": 1,
+    "requires-2-years-experience": 4,
+    "requires-3-years-experience": 1,
+    "requires-5-years-experience": 3,
+    "requires-8-years-experience": 1,
+    "senior-title": 20,
+    "stale-posting": 5
   },
   "detail_fetches": 0,
   "closed_by_posting_check": 0,
@@ -44,7 +52,7 @@
       "key": "neogov:clermontfl",
       "name": "City of Clermont",
       "ats": "neogov",
-      "jobs": 10,
+      "jobs": 14,
       "kept": 0,
       "complete": true,
       "error": null,
@@ -99,7 +107,7 @@
       "key": "neogov:osceola",
       "name": "Osceola County",
       "ats": "neogov",
-      "jobs": 11,
+      "jobs": 19,
       "kept": 0,
       "complete": true,
       "error": null,
@@ -154,10 +162,10 @@
       "key": "nlx:kissimmee-fl",
       "name": "NLx / DEJobs (50 mi of Kissimmee)",
       "ats": "nlx",
-      "jobs": 0,
-      "kept": 0,
-      "complete": false,
-      "error": "HTTPStatusError: Server error '504 Gateway Time-out' for url 'https://prod-search-api.jobsyn.org/api/v1/solr/search?location=Kissimmee%2C+FL&r=50&q=%22ticketing+system%22&page=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/504",
+      "jobs": 629,
+      "kept": 7,
+      "complete": true,
+      "error": null,
       "partial_reason": null,
       "partial_detail": null
     },
@@ -176,7 +184,7 @@
       "key": "workday:cityoforlando:cityoforlandocareers",
       "name": "City of Orlando",
       "ats": "workday",
-      "jobs": 40,
+      "jobs": 42,
       "kept": 0,
       "complete": true,
       "error": null,
@@ -187,10 +195,10 @@
       "key": "workday:ucf:careers",
       "name": "University of Central Florida",
       "ats": "workday",
-      "jobs": 72,
+      "jobs": 0,
       "kept": 0,
-      "complete": true,
-      "error": null,
+      "complete": false,
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ucf.wd1.myworkdayjobs.com/wday/cxs/ucf/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "partial_reason": null,
       "partial_detail": null
     }
@@ -267,5 +275,5 @@
     "workable": "2026-11-26T12:46:42Z"
   },
   "quarantined_by_source": {},
-  "rendered_at": "2026-12-22T14:56:07Z"
+  "rendered_at": "2026-12-22T20:48:03Z"
 }

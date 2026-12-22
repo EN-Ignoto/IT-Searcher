@@ -1260,9 +1260,9 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/zushealth?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "nlx:kissimmee-fl": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-22T14:50:24Z",
-    "last_error": "HTTPStatusError: Server error '504 Gateway Time-out' for url 'https://prod-search-api.jobsyn.org/api/v1/solr/search?location=Kissimmee%2C+FL&r=50&q=%22help+desk%22&page=1'\nFor more information check: "
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-22T14:56:07Z",
+    "last_error": "HTTPStatusError: Server error '504 Gateway Time-out' for url 'https://prod-search-api.jobsyn.org/api/v1/solr/search?location=Kissimmee%2C+FL&r=50&q=%22ticketing+system%22&page=1'\nFor more information "
   },
   "oracle:hdpn.fa.us6.oraclecloud.com:cx_1": {
     "consecutive_failures": 6,

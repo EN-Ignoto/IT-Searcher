@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 21, 2026 17:50 UTC · 48 open roles: 6 local, 8 nearby, 34 remote._
+_Data as of Dec 22, 2026 00:35 UTC · 49 open roles: 6 local, 9 nearby, 34 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -29,13 +29,14 @@ _Within 30 miles of Kissimmee._
 | [Field Service Technician](https://dejobs.org/orlando-fl/field-service-technician/94A67BBB3B7A4E96BC74DA0B7C469272/job/) | Xylem | Orlando, FL · 17 mi | Not stated | Beginner-friendly | No years of experience stated | Dec 2 |
 | [Jr. IT Support Specialist](https://halma.wd3.myworkdayjobs.com/halma/job/Orlando/Jr-IT-Support-Specialist_JR26_001243) | Ocean Optics | Orlando · 17 mi | Not stated | Beginner-friendly | 0+ years — open to no experience | Nov 11 |
 
-## Nearby (8)
+## Nearby (9)
 
 _30 to 50 miles from Kissimmee._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
-| 🆕 [IT Systems Administrator, Mission Systems - 3rd Shift](https://boards.greenhouse.io/spacex/jobs/8987349002?gh_jid=8987349002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 2 years required — education/certs may substitute · Shift work mentioned: 3rd shift | Dec 18 |
+| 🆕 [IT Systems Administrator, Mission Systems](https://boards.greenhouse.io/spacex/jobs/8995496002?gh_jid=8995496002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 2 years required — education/certs may substitute · Shift work mentioned: on-call rotation | Dec 21 |
+| [IT Systems Administrator, Mission Systems - 3rd Shift](https://boards.greenhouse.io/spacex/jobs/8987349002?gh_jid=8987349002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 2 years required — education/certs may substitute · Shift work mentioned: 3rd shift | Dec 18 |
 | [Field Technician](https://dejobs.org/melbourne-fl/field-technician/C163EC84B9F64C77A571878426382D79/job/) | TEKsystems | Melbourne, FL · 48 mi | Temporary / contract | Beginner-friendly | No years of experience stated | Dec 15 |
 | [IT Support Technician](https://boards.greenhouse.io/spacex/jobs/8981821002?gh_jid=8981821002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 1 year required · Mentions Security+/Network+; Shift work mentioned: 24x7 | Dec 10 |
 | [Data & Control Systems Technician (Starship Launch Hardware)](https://boards.greenhouse.io/spacex/jobs/8944758002?gh_jid=8944758002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 1 year required | Dec 7 |
@@ -51,8 +52,8 @@ _Remote, and open to Florida residents._
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
 | 🆕 [Product Support Specialist 1](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Remote---USA/Product-Support-Specialist-1_R5456) | Modernizing Medicine | Remote - USA | Not stated | Beginner-friendly | None required — 1 year preferred | Dec 18 |
-| 🆕 [Copy of Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167965099) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Mentions Security+/Network+ | Dec 18 |
-| 🆕 [Systems Administrator](https://jobs.smartrecruiters.com/JobsForHumanity/744000167903575) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some | Dec 18 |
+| [Copy of Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167965099) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Mentions Security+/Network+ | Dec 18 |
+| [Systems Administrator](https://jobs.smartrecruiters.com/JobsForHumanity/744000167903575) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some | Dec 18 |
 | [Technical Support Engineer- OH or TX](https://ats.rippling.com/netwrix-corporation/jobs/df171fe4-9535-4d8d-a380-119d6a702e64) | Netwrix | Remote (United States) | Not stated | Check requirements | Posting text unavailable — check requirements | found Dec 17 |
 | [Regional Leader, Data Center Operations](https://jobs.ashbyhq.com/TensorWave/b9238cb0-61b6-4a3c-a366-170e028c0c1e) | TensorWave | Remote | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24x7; Remote region not stated | Dec 17 |
 | [Support Specialist - Tier 1 - US Remote](https://job-boards.greenhouse.io/perfectserve/jobs/6293522004) | PerfectServe | Remote | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24/7; Remote region not stated | Dec 15 |

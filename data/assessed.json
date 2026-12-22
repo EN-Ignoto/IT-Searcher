@@ -246,7 +246,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "USA - Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Revenue Operations Analyst",
   "v": 5
  },
@@ -381,7 +381,7 @@
   },
   "at": "2026-12-03T19:56:03Z",
   "location": "Remote (USA)",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Support Specialist, Contract",
   "v": 5
  },
@@ -403,7 +403,7 @@
   },
   "at": "2026-12-14T14:57:09Z",
   "location": "US, Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Administrator, GTM & RevOps",
   "v": 5
  },
@@ -447,7 +447,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "US, Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Administrator, Business Applications",
   "v": 5
  },
@@ -491,7 +491,7 @@
   },
   "at": "2026-12-12T09:25:20Z",
   "location": "US, Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Administrator, Business Applications",
   "v": 5
  },
@@ -535,7 +535,7 @@
   },
   "at": "2026-12-04T08:12:08Z",
   "location": "REMOTE - US",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Technical Support Engineer - Mobile",
   "v": 5
  },
@@ -557,7 +557,7 @@
   },
   "at": "2026-12-21T16:19:42Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Revenue Operations Analyst, AI Agents",
   "v": 5
  },
@@ -667,7 +667,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Support Engineer",
   "v": 5
  },
@@ -689,7 +689,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Customer Support Specialist - English (Morning/Afternoon)",
   "v": 5
  },
@@ -711,7 +711,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Customer Support Specialist - English (Evening)",
   "v": 5
  },
@@ -735,7 +735,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote, US",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Technical Support Specialist , US East Coast",
   "v": 5
  },
@@ -779,8 +779,30 @@
   },
   "at": "2026-12-18T20:27:48Z",
   "location": "United States - Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Formulary & Systems Analyst II",
+  "v": 5
+ },
+ "ashby:plaid:9d0ec2aa-bed2-4575-9e5d-27d9f36f81af": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-21T21:32:12.606+00:00",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-22T00:24:05Z",
+  "location": "Remote United States",
+  "seen": "2026-12-22",
+  "title": "Support Specialist",
   "v": 5
  },
  "ashby:pocket:08382d72-a35f-4c4c-a5c2-de8fafb5147d": {
@@ -828,7 +850,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Security & IT Operations Engineer",
   "v": 5
  },
@@ -850,7 +872,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Customer Support Specialist",
   "v": 5
  },
@@ -897,7 +919,7 @@
   },
   "at": "2026-12-01T23:02:49Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Technical Support Engineer",
   "v": 5
  },
@@ -1009,7 +1031,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "US Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Network Specialist - Launch Team",
   "v": 5
  },
@@ -1056,7 +1078,7 @@
   },
   "at": "2026-12-17T22:34:36Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Regional Leader, Data Center Operations",
   "v": 5
  },
@@ -1102,7 +1124,7 @@
   },
   "at": "2026-12-04T08:12:08Z",
   "location": "US, Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Customer Support Specialist, B2B and Healthcare",
   "v": 5
  },
@@ -1146,7 +1168,7 @@
   },
   "at": "2026-11-24T18:50:08Z",
   "location": "Remote, United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Network Engineer",
   "v": 5
  },
@@ -1168,7 +1190,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote, United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Fixed Income Operations Analyst",
   "v": 5
  },
@@ -1188,9 +1210,9 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-20T21:58:01Z",
+  "at": "2026-12-22T00:24:05Z",
   "location": "Tampa, FL",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "EHRM Ops Support Analyst (Remote Opportunity)",
   "v": 5
  },
@@ -1234,7 +1256,7 @@
   },
   "at": "2026-12-12T09:25:20Z",
   "location": "Remote US",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Client Success Support Specialist II",
   "v": 5
  },
@@ -1326,7 +1348,7 @@
   },
   "at": "2026-12-12T09:25:20Z",
   "location": "Remote - United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Security Operations Analyst II",
   "v": 5
  },
@@ -1418,7 +1440,7 @@
   },
   "at": "2026-11-17T01:01:56Z",
   "location": "Lakeland, Florida",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Robot Service Technician Assistant – Part-Time Evenings – Contract",
   "v": 5
  },
@@ -1442,7 +1464,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Security Specialist",
   "v": 5
  },
@@ -1464,7 +1486,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Cloud Network Engineer",
   "v": 5
  },
@@ -1486,7 +1508,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote - US",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Customer Support Engineer",
   "v": 5
  },
@@ -1533,7 +1555,7 @@
   },
   "at": "2026-11-24T22:47:44Z",
   "location": "United States - Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Technical Support Engineer, AMER - East",
   "v": 5
  },
@@ -1645,7 +1667,7 @@
   },
   "at": "2026-11-25T22:25:28Z",
   "location": "United States, Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "CAD Technical Support Specialist",
   "v": 5
  },
@@ -1807,7 +1829,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "United States - Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Business Systems Analyst, Procure-to-Pay",
   "v": 5
  },
@@ -1829,7 +1851,7 @@
   },
   "at": "2026-12-07T21:44:39Z",
   "location": "Phoenix, AZ; New York, NY; San Francisco, CA; Los Angeles, CA; United States - Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Support Specialist",
   "v": 5
  },
@@ -1851,7 +1873,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Trade Desk Support Engineer (Night Shift)",
   "v": 5
  },
@@ -1873,7 +1895,7 @@
   },
   "at": "2026-11-18T20:56:07Z",
   "location": "Remote - US",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Support Technician - AV & Workplace Technology",
   "v": 5
  },
@@ -1917,7 +1939,7 @@
   },
   "at": "2026-12-05T18:55:28Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Systems Analyst",
   "v": 5
  },
@@ -1939,7 +1961,7 @@
   },
   "at": "2026-12-05T18:55:28Z",
   "location": "Remote, United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Product Operations Analyst - Digital Health",
   "v": 5
  },
@@ -2302,7 +2324,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "REMOTE",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Cybersecurity Specialist (DISA)",
   "v": 5
  },
@@ -2324,7 +2346,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "REMOTE",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "System Administrator  (DISA)",
   "v": 5
  },
@@ -2414,7 +2436,7 @@
   },
   "at": "2026-11-24T22:47:44Z",
   "location": "United States of America (USA), Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Security Analyst",
   "v": 5
  },
@@ -2509,8 +2531,30 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Cloud Systems Administrator",
+  "v": 5
+ },
+ "greenhouse:ooma:5294634007": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "<li>5+ years of professional experience, including at least 3 years in technical support, network operations (NOC) or customer-facing engineering roles supporting business or techn",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-21T11:55:45-05:00",
+   "posted_at_source": null,
+   "reason": "requires-3-years-experience",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-22T00:24:05Z",
+  "location": "Remote, US",
+  "seen": "2026-12-22",
+  "title": "Wholesale VoIP Operations and Support Engineer",
   "v": 5
  },
  "greenhouse:opensesame:8188645": {
@@ -2534,7 +2578,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Systems Administrator",
   "v": 5
  },
@@ -2600,7 +2644,7 @@
   },
   "at": "2026-12-03T19:56:03Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Credit Support Specialist II",
   "v": 5
  },
@@ -2625,7 +2669,7 @@
   },
   "at": "2026-12-16T07:59:13Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Support Specialist - Tier 1 - US Remote",
   "v": 5
  },
@@ -2647,7 +2691,7 @@
   },
   "at": "2026-12-18T22:29:32Z",
   "location": "San Francisco, CA, US; Remote, US",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Helpdesk Specialist II",
   "v": 5
  },
@@ -2669,7 +2713,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote, United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Health IT Specialist, Product Solutions",
   "v": 5
  },
@@ -2713,7 +2757,7 @@
   },
   "at": "2026-12-07T21:44:39Z",
   "location": "Boston - Massachusetts; Carmel - Indiana; Chicago - Illinois; Lambertville - New Jersey; Remote - USA",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Marketing Technology Specialist",
   "v": 5
  },
@@ -2738,7 +2782,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Cape Canaveral, Florida, United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Associate I",
   "v": 5
  },
@@ -2936,7 +2980,7 @@
   },
   "at": "2026-11-24T18:50:08Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Application Support Specialist - Weekend Days (Fri, Sat, Sun, Mon)",
   "v": 5
  },
@@ -2961,7 +3005,7 @@
   },
   "at": "2026-11-24T18:50:08Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Application Support Specialist - Weekend Nights (Fri, Sat, Sun, Mon)",
   "v": 5
  },
@@ -2985,7 +3029,7 @@
   },
   "at": "2026-12-09T04:43:02Z",
   "location": "-REMOTE, AU-",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Technical Support Specialist II (12 month FTC)",
   "v": 5
  },
@@ -3073,7 +3117,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Cape Canaveral, FL",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Network Engineer",
   "v": 5
  },
@@ -3095,7 +3139,7 @@
   },
   "at": "2026-12-07T21:44:39Z",
   "location": "Cape Canaveral, FL",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Data & Control Systems Technician (Starship Launch Hardware)",
   "v": 5
  },
@@ -3117,7 +3161,7 @@
   },
   "at": "2026-11-18T01:16:12Z",
   "location": "Cape Canaveral, FL",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Network Infrastructure Specialist",
   "v": 5
  },
@@ -3139,7 +3183,7 @@
   },
   "at": "2026-12-03T19:56:03Z",
   "location": "Cape Canaveral, FL",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Systems Administrator",
   "v": 5
  },
@@ -3161,7 +3205,7 @@
   },
   "at": "2026-12-04T08:12:08Z",
   "location": "Cape Canaveral, FL",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Telecommunications Technician (Night Shift)",
   "v": 5
  },
@@ -3186,7 +3230,7 @@
   },
   "at": "2026-12-10T23:37:03Z",
   "location": "Cape Canaveral, FL",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Support Technician",
   "v": 5
  },
@@ -3210,8 +3254,32 @@
   },
   "at": "2026-12-18T20:27:48Z",
   "location": "Cape Canaveral, FL",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Systems Administrator, Mission Systems - 3rd Shift",
+  "v": 5
+ },
+ "greenhouse:spacex:8995496002": {
+  "a": {
+   "category": "Systems / Infrastructure",
+   "employment": "Not stated",
+   "evidence": "<li>Bachelor's degree in IT, CS or engineering with 2+ years of IT experience, or 5+ years of IT experience in lieu of a degree.</li>",
+   "experience": "2 years required — education/certs may substitute",
+   "fit": "stretch",
+   "miles": 49.4,
+   "notes": [
+    "Shift work mentioned: on-call rotation"
+   ],
+   "posted_at": "2026-12-21T12:42:52-05:00",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Nearby",
+   "verdict": "keep"
+  },
+  "at": "2026-12-22T00:24:05Z",
+  "location": "Cape Canaveral, FL",
+  "seen": "2026-12-22",
+  "title": "IT Systems Administrator, Mission Systems",
   "v": 5
  },
  "greenhouse:spycloud:8221778003": {
@@ -3232,7 +3300,7 @@
   },
   "at": "2026-12-03T08:21:53Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Revenue Operations Analyst",
   "v": 5
  },
@@ -3254,7 +3322,7 @@
   },
   "at": "2026-11-23T11:12:18Z",
   "location": "US (Remote)",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Technical Support Engineer",
   "v": 5
  },
@@ -3276,7 +3344,7 @@
   },
   "at": "2026-12-10T23:37:03Z",
   "location": "Chicago, Atlanta, US-Remote, Toro",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Risk Operations Analyst",
   "v": 5
  },
@@ -3342,7 +3410,7 @@
   },
   "at": "2026-12-03T08:21:53Z",
   "location": "United States - Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Associate Risk Operations Analyst",
   "v": 5
  },
@@ -3483,7 +3551,7 @@
   },
   "at": "2026-12-16T18:52:09Z",
   "location": "USA - Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Customer Support Specialist",
   "v": 5
  },
@@ -3505,7 +3573,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote - United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Concur Systems Administrator",
   "v": 5
  },
@@ -3571,7 +3639,7 @@
   },
   "at": "2026-12-17T22:34:36Z",
   "location": "Remote, United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Practice Support Specialist",
   "v": 5
  },
@@ -3754,7 +3822,7 @@
   },
   "at": "2026-12-17T06:42:11Z",
   "location": "US - Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Support Engineer II",
   "v": 5
  },
@@ -3776,7 +3844,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Remote US",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Network Operations Analyst II",
   "v": 5
  },
@@ -3818,9 +3886,9 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-20T21:58:01Z",
+  "at": "2026-12-22T00:24:05Z",
   "location": "Remote",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Application Systems Analyst II",
   "v": 5
  },
@@ -3868,7 +3936,7 @@
   },
   "at": "2026-12-06T08:18:28Z",
   "location": "Remote (US), United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Docker Support Engineer",
   "v": 5
  },
@@ -3890,7 +3958,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Self-Driving Systems Specialist (SDS Specialist)",
   "v": 5
  },
@@ -7355,7 +7423,7 @@
   },
   "at": "2026-12-16T07:59:13Z",
   "location": "Nashville, TN, United States; Orlando, FL, United States; Kansas City, MO, United States; United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Support Engineer - Incident",
   "v": 5
  },
@@ -7377,7 +7445,7 @@
   },
   "at": "2026-12-16T07:59:13Z",
   "location": "Kansas City, MO, United States; Orlando, FL, United States; United States; Nashville, TN, United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Support Engineer - Configuration",
   "v": 5
  },
@@ -7399,7 +7467,7 @@
   },
   "at": "2026-11-13T20:06:23Z",
   "location": "Remote US, United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Fraud Support Analyst",
   "v": 5
  },
@@ -7535,7 +7603,7 @@
   },
   "at": "2026-12-15T14:29:05Z",
   "location": "Chandler, AZ, United States; Atlanta, GA, United States; Denver, CO, United States; Salt Lake City, UT, United States; Boise, ID, United States; Houston, TX, United States; Reno, NV, United States; Chattanooga, TN, United States; Seattle, WA, United States; Sacramento, CA, United States; Dallas, TX, United States; Albuquerque, NM, United States; Santa Fe, NM, United States; Tucson, AZ, United States; Lake Mary, FL, United States; Raleigh, NC, United States; Saint Louis, MO, United States; Wyomissing, PA, United States; Chicago, IL, United States; Portland, ME, United States; Portland, OR, United States; Jacksonville, FL, United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Technical Specialist-Mining",
   "v": 5
  },
@@ -7608,7 +7676,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "United States, Florida, United States (Remote)",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "NOC Engineer",
   "v": 5
  },
@@ -7628,9 +7696,9 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-20T21:58:01Z",
+  "at": "2026-12-22T00:24:05Z",
   "location": "Remote (United States)",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "IT Support Specialist",
   "v": 5
  },
@@ -7672,9 +7740,9 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-20T21:58:01Z",
+  "at": "2026-12-22T00:24:05Z",
   "location": "Remote (United States)",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Cyber Analyst",
   "v": 5
  },
@@ -7782,9 +7850,9 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-20T21:58:01Z",
+  "at": "2026-12-22T00:24:05Z",
   "location": "Remote (United States)",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Operations Analyst, Final Mile",
   "v": 5
  },
@@ -7872,7 +7940,7 @@
   },
   "at": "2026-12-21T06:28:49Z",
   "location": "Remote (United States)",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Technical Support Engineer- OH or TX",
   "v": 5
  },
@@ -7914,9 +7982,9 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-20T21:58:01Z",
+  "at": "2026-12-22T00:24:05Z",
   "location": "Remote (United States)",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Customer Support Specialist, Docs & Work Auth",
   "v": 5
  },
@@ -7936,9 +8004,9 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-20T21:58:01Z",
+  "at": "2026-12-22T00:24:05Z",
   "location": "Remote (United States)",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Customer Support Specialist, Contractor Hub",
   "v": 5
  },
@@ -7980,9 +8048,9 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-20T21:58:01Z",
+  "at": "2026-12-22T00:24:05Z",
   "location": "Remote (United States)",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Technical Support Specialist, Platform",
   "v": 5
  },
@@ -8170,7 +8238,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Orlando, FL, United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Information Security Specialist (Intermediate-Level)",
   "v": 5
  },
@@ -8192,7 +8260,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "Orlando, FL, United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Systems Administrator (Intermediate-Level)",
   "v": 5
  },
@@ -8236,7 +8304,7 @@
   },
   "at": "2026-11-18T01:16:12Z",
   "location": "Orlando, FL, United States",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Network Administrator (Intermediate-Level)",
   "v": 5
  },
@@ -8302,7 +8370,7 @@
   },
   "at": "2026-12-11T15:52:24Z",
   "location": "Remote, Nationwide, United States (Remote)",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Operations Support Specialist",
   "v": 5
  },
@@ -8368,7 +8436,7 @@
   },
   "at": "2026-11-14T07:06:08Z",
   "location": "United States (Remote)",
-  "seen": "2026-12-21",
+  "seen": "2026-12-22",
   "title": "Technical Support Intern",
   "v": 5
  },
@@ -8614,7 +8682,7 @@
   },
   "at": "2026-11-12T09:27:36Z",
   "location": "United States - Remote",
-  "seen": "2026-12-19",
+  "seen": "2026-12-22",
   "title": "Technical Support Representative - Remote",
   "v": 5
  },

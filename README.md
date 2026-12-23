@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 23, 2026 12:32 UTC · 53 open roles: 11 local, 9 nearby, 33 remote._
+_Data as of Dec 23, 2026 12:45 UTC · 53 open roles: 10 local, 9 nearby, 34 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -16,7 +16,7 @@ Someone starting in IT: Network+ and Security+, customer-service experience, stu
 - **Stretch**: about a year is required, a requirement may be met by education or certifications, or the title is a level II.
 - **Check requirements**: the posting text could not be read; open it before applying.
 
-## Local (11)
+## Local (10)
 
 _Within 30 miles of Kissimmee._
 
@@ -28,7 +28,6 @@ _Within 30 miles of Kissimmee._
 | 🆕 [APPLICATION TECHNICIAN I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&ccId=19000101_000003&jobId=30467041_1&lang=en_US&source=CC2) | ThreatLocker | Orlando, FL, US · 17 mi | Full-time | Beginner-friendly | Entry-level / no experience required · Mentions Security+/Network+; Shift work mentioned: 24/7 | Dec 7 |
 | [Field Service Support Engineer 2](https://jobs.smartrecruiters.com/Intuitive/744000165308269) | Intuitive Surgical | Orlando, FL, United States (Remote) · 17 mi | Not stated | Stretch | None required — 1 year preferred · Level II title; Shift work mentioned: second shift | Dec 4 |
 | [Technical Support Analyst I (Bilingual English / Spanish)](https://dejobs.org/maitland-fl/technical-support-analyst-i-bilingual-english-spanish/566ECFE8AA7640CE84A7D37C5AE541BC/job/) | ADP | Maitland, FL · 23 mi | Not stated | Beginner-friendly | No years of experience stated · Asks 1 year customer-service-type experience | Dec 3 |
-| [Field Service Technician](https://dejobs.org/orlando-fl/field-service-technician/94A67BBB3B7A4E96BC74DA0B7C469272/job/) | Xylem | Orlando, FL · 17 mi | Not stated | Beginner-friendly | No years of experience stated | Dec 2 |
 | 🆕 [System Administrator](https://dejobs.org/orlando-fl/system-administrator/90941659097D416596272E8E70775404/job/) | V2X | Orlando, FL · 17 mi | Not stated | Stretch | 2 years required — education/certs may substitute | Nov 21 |
 | [Jr. IT Support Specialist](https://halma.wd3.myworkdayjobs.com/halma/job/Orlando/Jr-IT-Support-Specialist_JR26_001243) | Ocean Optics | Orlando · 17 mi | Not stated | Beginner-friendly | 0+ years — open to no experience | Nov 11 |
 | 🆕 [SECURITY ANALYST LV.1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&ccId=19000101_000003&jobId=48090870_1&lang=en_US&source=CC2) | ThreatLocker | Orlando, FL, US · 17 mi | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Oct 2 |
@@ -50,7 +49,7 @@ _30 to 50 miles from Kissimmee._
 | [Systems Administrator](https://dejobs.org/melbourne-fl/systems-administrator/BA38F247D143423F9128A685CDE65234/job/) | V2X | Melbourne, FL · 48 mi | Not stated | Stretch | None required — 5 years preferred · Clearance must be obtainable; No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 3 |
 | [IT Associate I](https://boards.greenhouse.io/relativity/jobs/8910062002?gh_jid=8910062002) | Relativity Space | Cape Canaveral, Florida, United States · 49 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Mentions Security+/Network+ | Oct 23 |
 
-## Remote (33)
+## Remote (34)
 
 _Remote, and open to Florida residents._
 
@@ -58,6 +57,7 @@ _Remote, and open to Florida residents._
 |---|---|---|---|---|---|---|
 | 🆕 [Analyst, Technical Support Engineering](https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Analyst--Technical-Support-Engineering_JR01840-1) | Merative | Remote – United States | Not stated | Beginner-friendly | None required — 1 year preferred | Dec 22 |
 | 🆕 [Service Provider Network Specialist - ITM](https://job-boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4559183009) | First Due | Remote - US Only | Full-time | Beginner-friendly | No years of experience stated | Dec 22 |
+| 🆕 [Support Specialist](https://jobs.ashbyhq.com/plaid/9d0ec2aa-bed2-4575-9e5d-27d9f36f81af) | Plaid | Remote United States | Full-time | Beginner-friendly | No years of experience stated | Dec 21 |
 | [Product Support Specialist 1](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Remote---USA/Product-Support-Specialist-1_R5456) | Modernizing Medicine | Remote - USA | Not stated | Beginner-friendly | None required — 1 year preferred | Dec 18 |
 | [Copy of Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167965099) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Mentions Security+/Network+ | Dec 18 |
 | [Systems Administrator](https://jobs.smartrecruiters.com/JobsForHumanity/744000167903575) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some | Dec 18 |

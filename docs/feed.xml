@@ -5,8 +5,16 @@
   <subtitle>Local first, then remote roles open to Florida. Newest finds first.</subtitle>
   <link href="https://en-ignoto.github.io/IT-Searcher/feed.xml" rel="self"/>
   <link href="https://en-ignoto.github.io/IT-Searcher/"/>
-  <updated>2026-12-23T12:32:52Z</updated>
+  <updated>2026-12-23T12:45:39Z</updated>
   <author><name>IT Searcher</name><uri>https://github.com/EN-Ignoto/IT-Searcher</uri></author>
+  <entry>
+    <id>urn:it-searcher:ashby:plaid:9d0ec2aa-bed2-4575-9e5d-27d9f36f81af</id>
+    <title>[Remote] Support Specialist — Plaid</title>
+    <link href="https://jobs.ashbyhq.com/plaid/9d0ec2aa-bed2-4575-9e5d-27d9f36f81af"/>
+    <updated>2026-12-23T12:45:39Z</updated>
+    <category term="Remote"/>
+    <summary>Remote United States · Full-time · Beginner-friendly · No years of experience stated</summary>
+  </entry>
   <entry>
     <id>urn:it-searcher:adp:threatlocker:30467041_1</id>
     <title>[Local] APPLICATION TECHNICIAN I — ThreatLocker</title>
@@ -16,20 +24,20 @@
     <summary>Orlando, FL, US · 17 mi · Full-time · Beginner-friendly · Entry-level / no experience required · Mentions Security+/Network+ · Shift work mentioned: 24/7</summary>
   </entry>
   <entry>
-    <id>urn:it-searcher:adp:threatlocker:48090870_1</id>
-    <title>[Local] SECURITY ANALYST LV.1 — ThreatLocker</title>
-    <link href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&amp;ccId=19000101_000003&amp;jobId=48090870_1&amp;lang=en_US&amp;source=CC2"/>
-    <updated>2026-12-23T12:32:52Z</updated>
-    <category term="Local"/>
-    <summary>Orlando, FL, US · 17 mi · Not stated · Beginner-friendly · No years of experience stated · Mentions Security+/Network+</summary>
-  </entry>
-  <entry>
     <id>urn:it-searcher:adp:threatlocker:30467399_1</id>
     <title>[Local] JR. CYBER HERO INTERN — ThreatLocker</title>
     <link href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&amp;ccId=19000101_000003&amp;jobId=30467399_1&amp;lang=en_US&amp;source=CC2"/>
     <updated>2026-12-23T12:32:52Z</updated>
     <category term="Local"/>
     <summary>Orlando, FL, US · 17 mi · Internship · Beginner-friendly · Entry-level / no experience required · Mentions Security+/Network+ · Shift work mentioned: 24/7</summary>
+  </entry>
+  <entry>
+    <id>urn:it-searcher:adp:threatlocker:48090870_1</id>
+    <title>[Local] SECURITY ANALYST LV.1 — ThreatLocker</title>
+    <link href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&amp;ccId=19000101_000003&amp;jobId=48090870_1&amp;lang=en_US&amp;source=CC2"/>
+    <updated>2026-12-23T12:32:52Z</updated>
+    <category term="Local"/>
+    <summary>Orlando, FL, US · 17 mi · Not stated · Beginner-friendly · No years of experience stated · Mentions Security+/Network+</summary>
   </entry>
   <entry>
     <id>urn:it-searcher:nlx:kissimmee-fl:352163BCBB83435EA3C88DA777A37BCC</id>
@@ -270,14 +278,6 @@
     <updated>2026-12-03T08:31:32Z</updated>
     <category term="Local"/>
     <summary>Maitland, FL · 23 mi · Not stated · Beginner-friendly · No years of experience stated · Asks 1 year customer-service-type experience</summary>
-  </entry>
-  <entry>
-    <id>urn:it-searcher:nlx:kissimmee-fl:94A67BBB3B7A4E96BC74DA0B7C469272</id>
-    <title>[Local] Field Service Technician — Xylem</title>
-    <link href="https://dejobs.org/orlando-fl/field-service-technician/94A67BBB3B7A4E96BC74DA0B7C469272/job/"/>
-    <updated>2026-12-02T18:20:03Z</updated>
-    <category term="Local"/>
-    <summary>Orlando, FL · 17 mi · Not stated · Beginner-friendly · No years of experience stated</summary>
   </entry>
   <entry>
     <id>urn:it-searcher:ashby:roadrunner:1369ed3e-3b59-44c0-98cf-a61d093100a3</id>

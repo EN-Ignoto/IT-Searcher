@@ -14,8 +14,8 @@ data/companies.json ─────┘   (fetch)       filters_it + geo  (enrich
 
 | Run | Reads | When |
 |---|---|---|
-| `python run.py update` | `data/local_sources.json`: NLx within 50 miles of Kissimmee, 11 NEOGOV agencies, Valencia College, UCF, City of Orlando | every 30 minutes |
-| `python run.py update --full` | the above plus `data/companies.json` (about 5,400 employer boards) | every 6 hours |
+| `python run.py update` | `data/local_sources.json`: NLx within 50 miles of Kissimmee, 12 NEOGOV agencies, Valencia College, UCF, City of Orlando, ThreatLocker, Universal Orlando, SeaWorld | scheduled every 30 minutes; GitHub starts only a few of these a day |
+| `python run.py update --full` | the above plus `data/companies.json` (about 5,700 employer boards; Workday tenants take turns) | on any run once the last sweep is 6 hours old |
 
 Both are the one workflow in `.github/workflows/update.yml`. A run closes roles
 only on boards it actually read, so local runs never touch what the last sweep
@@ -30,6 +30,8 @@ found.
 | `connectors/neogov.py` | governmentjobs.com agency listings (HTML fragments). |
 | `connectors/paradox.py` | Paradox career sites (Osceola schools; currently refused by the site). |
 | `connectors/peopleadmin.py` | PeopleAdmin Atom feed (Valencia College). |
+| `connectors/adp.py` | ADP Workforce Now career centers (ThreatLocker). |
+| `connectors/pageup.py` | PageUp career sites (Universal Orlando). |
 | `connectors/workday.py` | Workday. `"whole": true` reads a small tenant end to end; otherwise keyword searches from `terms.py`. |
 | `net.py` | HTTP with retries, backoff and per-host concurrency caps. |
 | `filters_it.py` | The profile as code: title rules, experience reading, employment type, remote eligibility. |
@@ -48,6 +50,8 @@ found.
 
 | File | Contents |
 |---|---|
+| `data/manual_links.json` | Local employers the site cannot read reliably, linked under "Check these by hand" |
+| `data/config.json` | Radii, maximum age, and `workday_priority`: tenants with Central Florida offices, read on every sweep |
 | `data/jobs.json` | Every role ever listed, open or recently closed |
 | `data/assessed.json` | Verdict cache, so each posting's text is fetched once |
 | `data/rejected.jsonl` | Dropped IT-titled roles with reasons (audit trail) |

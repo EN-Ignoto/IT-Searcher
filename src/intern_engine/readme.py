@@ -108,11 +108,15 @@ def generate(store_data: dict, data_as_of: str | None = None) -> dict:
     lines += [
         "## How it works",
         "",
-        "- **Local sources, every 30 minutes**: the National Labor Exchange (NLx) within "
-        "50 miles of Kissimmee, eleven city and county governments on GovernmentJobs, the "
-        "UCF, Valencia College and the City of Orlando.",
-        "- **Nationwide sweep, every 6 hours**: about 5,400 employer job boards, which is "
-        "where the remote roles come from.",
+        "- **Local sources, on every run**: the National Labor Exchange (NLx) within "
+        "50 miles of Kissimmee, twelve city and county governments on GovernmentJobs, "
+        "ThreatLocker, Universal Orlando, SeaWorld, UCF, Valencia College and the City "
+        "of Orlando.",
+        "- **Nationwide sweep, when the last one is over 6 hours old**: thousands of "
+        "employer job boards, which is where the remote roles come from. Workday "
+        "employers take turns, a few hundred per sweep.",
+        "- Runs are scheduled every 30 minutes, but GitHub skips most scheduled runs, so "
+        "expect a handful of updates a day.",
         "- Roles that were considered and dropped are logged with the reason in "
         "[`data/rejected.jsonl`](data/rejected.jsonl).",
         "- A role is marked closed only after it is missing from two complete readings "
@@ -120,6 +124,13 @@ def generate(store_data: dict, data_as_of: str | None = None) -> dict:
         "",
         "See [METHODOLOGY.md](METHODOLOGY.md) for the rules and "
         "[ARCHITECTURE.md](ARCHITECTURE.md) for the code.",
+        "",
+        "## Credits",
+        "",
+        "Built on the internship engine by Shah Zain and contributors (MIT licensed, see "
+        "[LICENSE](LICENSE)), by way of [ihrtkaii/test-1](https://github.com/ihrtkaii/test-1). "
+        "This fork adds the entry-level IT rules, the Central Florida sources and the "
+        "distance sections. Much of the fork's code was written with Claude.",
         "",
     ]
     os.makedirs(os.path.dirname(paths.README_PATH), exist_ok=True)

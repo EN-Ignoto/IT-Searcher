@@ -46,7 +46,8 @@ restricts residence to a list of states that leaves Florida out, it is dropped.
 Also dropped from Remote: roles
 that name another country or a region Florida is not in ("Remote - UK",
 "Northwest Region"), field-service jobs done at customer sites, and titles
-that pin the job to a city in another state ("Support Engineer - Utica, NY").
+that pin the job to another state ("Support Engineer - Utica, NY",
+"Support Engineer - OH or TX").
 A role that is both local and remote is listed under Local with a
 "remote option" marker. Local always outranks Remote.
 
@@ -61,7 +62,7 @@ have") overrides the heading.
 |---|---|
 | Nothing, or experience is only preferred | **Beginner-friendly**; preferred years shown as a note |
 | Under 2 years | **Stretch** |
-| 2 years, with "or equivalent education / certifications" | **Stretch** |
+| 2 years, with "or equivalent education / certifications", or "a degree or 2 years" | **Stretch** |
 | 2 years, no substitute | not listed |
 | 3 years or more | not listed |
 | Years of customer-service, retail or call-center experience | listed; shown as a note |

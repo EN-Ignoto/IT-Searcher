@@ -17,5 +17,11 @@
   {"name": "University of Central Florida", "slug": "ucf", "ats": "workday", "wd": "wd1",
    "site": "careers", "whole": true, "fallback_place": "Orlando, FL"},
   {"name": "City of Orlando", "slug": "cityoforlando", "ats": "workday", "wd": "wd5",
-   "site": "CityofOrlandoCareers", "whole": true, "fallback_place": "Orlando, FL"}
+   "site": "CityofOrlandoCareers", "whole": true, "fallback_place": "Orlando, FL"},
+  {"name": "City of Lakeland", "slug": "lakelandfl", "ats": "neogov", "fallback_place": "Lakeland, FL"},
+  {"name": "ThreatLocker", "slug": "threatlocker", "ats": "adp",
+   "cid": "54b7f0b8-4b67-424c-8dea-c0dd2eff54ca", "cc_id": "19000101_000003"},
+  {"name": "Universal Orlando Resort", "slug": "851", "ats": "pageup", "fallback_place": "Orlando, FL"},
+  {"name": "SeaWorld Parks & Entertainment", "slug": "seaworldentertainment", "ats": "workday",
+   "wd": "wd1", "site": "SEA"}
 ]

@@ -1,6 +1,6 @@
 """Command-line entrypoint.
 
-    python run.py update            # local sources only (every 30 minutes)
+    python run.py update            # local sources only (every run)
     python run.py update --full     # local sources + the nationwide registry
     python run.py render            # rebuild published pages from the store
     python run.py harvest           # probe curated candidates -> data/companies.json

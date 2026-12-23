@@ -42,12 +42,13 @@ def test_local_registry_is_valid_and_complete():
         "intern_engine.paths", fromlist=["x"]).LOCAL_SOURCES_PATH)
     kinds = {b["ats"] for b in boards}
     assert {"nlx", "neogov", "peopleadmin", "workday"} <= kinds
-    assert sum(b["ats"] == "neogov" for b in boards) == 11
+    assert sum(b["ats"] == "neogov" for b in boards) == 12
     for b in boards:
         if b.get("fallback_place"):
             assert geo.coords(b["fallback_place"]), b["name"]
         if b["ats"] == "workday":
-            assert b.get("whole") is True
+            # Small boards are read whole; a national employer is searched.
+            assert b.get("whole") is True or b["slug"] == "seaworldentertainment"
 
 
 @pytest.fixture(autouse=True)

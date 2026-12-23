@@ -17,6 +17,7 @@ CANDIDATES_PATH = os.path.join(DATA_DIR, "candidates.json")  # raw slugs to prob
 COMPANIES_PATH = os.path.join(DATA_DIR, "companies.json")    # validated companies
 COMPANY_NAMES_PATH = os.path.join(DATA_DIR, "company_names.json")  # display-name overrides
 LOCAL_SOURCES_PATH = os.path.join(DATA_DIR, "local_sources.json")  # Central Florida boards, read every run
+MANUAL_LINKS_PATH = os.path.join(DATA_DIR, "manual_links.json")  # employers to check by hand
 ASSESSED_PATH = os.path.join(DATA_DIR, "assessed.json")      # per-posting verdict cache (one detail read per role)
 REJECTED_PATH = os.path.join(DATA_DIR, "rejected.jsonl")     # IT-titled roles we dropped, with the reason
 UNMATCHED_PATH = os.path.join(DATA_DIR, "unmatched_titles.json")  # local titles judged "not IT" last run

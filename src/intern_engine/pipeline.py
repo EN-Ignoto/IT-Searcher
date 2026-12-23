@@ -30,6 +30,7 @@ import httpx
 
 from . import config, enrich, filters_it, geo, health, models, paths, registry, store
 from .connectors import (
+    adp,
     amazon,
     ashby,
     breezy,
@@ -40,6 +41,7 @@ from .connectors import (
     neogov,
     nlx,
     oracle,
+    pageup,
     paradox,
     peopleadmin,
     recruitee,
@@ -69,6 +71,8 @@ CONNECTORS = {
     "neogov": neogov.fetch,
     "paradox": paradox.fetch,
     "peopleadmin": peopleadmin.fetch,
+    "adp": adp.fetch,
+    "pageup": pageup.fetch,
 }
 
 SCOPES = ("local", "full")
@@ -108,11 +112,12 @@ _OUTAGE_SHARE = 0.25
 _LOCAL_UNSEEN_CLOSE_DAYS = 3
 # Sources read for their place, not their employer: their "not an IT title"
 # pile is written out in full so missed roles can be found by reading it.
-_LOCAL_KINDS = {"nlx", "neogov", "paradox", "peopleadmin"}
+_LOCAL_KINDS = {"nlx", "neogov", "paradox", "peopleadmin", "adp", "pageup"}
 
 
 def workday_slice(boards: list[dict], local_keys: set[str], cursor: int,
-                  size: int = WORKDAY_SLICE) -> tuple[list[dict], int]:
+                  size: int = WORKDAY_SLICE,
+                  priority: frozenset[str] = frozenset()) -> tuple[list[dict], int]:
     """Keep every non-Workday board and local Workday board, plus `size`
     registry Workday tenants starting at `cursor` (wrapping). Returns the
     boards and the cursor for the next run.
@@ -120,16 +125,24 @@ def workday_slice(boards: list[dict], local_keys: set[str], cursor: int,
     Reading all ~1,960 tenants at once is what drew Workday's refusals. A
     slice per run covers them all over several runs; a tenant left out of a
     run is simply not read, which retires nothing and benches nothing.
+
+    `priority` names tenants (by slug) with Central Florida offices. At a slice
+    per sweep and a few sweeps a day, a tenant's turn comes round only every
+    few days; these are read on every sweep, and first, before any refusals.
     """
+    first = [b for b in boards if b.get("ats") == "workday" and b["slug"] in priority
+             and registry.board_key(b) not in local_keys]
+    always = local_keys | {registry.board_key(b) for b in first}
+    boards = first + [b for b in boards if b not in first]
     tenants = sorted((b for b in boards if b.get("ats") == "workday"
-                      and registry.board_key(b) not in local_keys),
+                      and registry.board_key(b) not in always),
                      key=registry.board_key)
     if not tenants:
         return boards, 0
     start = cursor % len(tenants)
     chosen = {registry.board_key(b) for b in (tenants + tenants)[start:start + size]}
     kept = [b for b in boards if b.get("ats") != "workday"
-            or registry.board_key(b) in local_keys or registry.board_key(b) in chosen]
+            or registry.board_key(b) in always or registry.board_key(b) in chosen]
     return kept, (start + size) % len(tenants)
 
 
@@ -497,7 +510,10 @@ def close_out_of_scope(existing: dict) -> int:
     """Close open records our CURRENT rules would not list.
 
     Our own verdict needs no evidence from the employer, so it applies to the
-    whole store — including roles on boards this run did not read.
+    whole store — including roles on boards this run did not read. Title and
+    remote eligibility are re-checked here from the stored fields. The reading
+    of the posting text cannot be, so a role read under a compatible older
+    version stays up until its board is next read.
     """
     ts = store.now_iso()
     n = 0
@@ -506,7 +522,10 @@ def close_out_of_scope(existing: dict) -> int:
             continue
         verdict, _ = filters_it.title_verdict(record.get("title") or "")
         if verdict != "reject" and record.get("section") in filters_it.SECTIONS \
-                and record.get("rules_v") == filters_it.VERSION:
+                and record.get("rules_v") in filters_it.COMPATIBLE_VERSIONS \
+                and (record["section"] != filters_it.REMOTE
+                     or filters_it.remote_open_to_florida(
+                         record.get("location") or "", record.get("title") or "")[0]):
             continue
         record.update(is_open=False, closed_at=ts, closed_reason="out-of-scope")
         record.pop("missing_streak", None)
@@ -573,7 +592,8 @@ def run_update(scope: str = "local") -> tuple[dict, dict, list[str]]:
     except StatsCorrupt:
         previous_stats = {}
     boards, next_cursor = workday_slice(
-        boards, local_keys, int(previous_stats.get("workday_cursor") or 0))
+        boards, local_keys, int(previous_stats.get("workday_cursor") or 0),
+        priority=frozenset(cfg.get("workday_priority") or ()))
     existing = store.load(paths.JOBS_PATH)
     close_out_of_scope(existing)
     cache = load_cache()

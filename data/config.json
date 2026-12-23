@@ -2,5 +2,25 @@
   "local_radius_miles": 30,
   "nearby_radius_miles": 50,
   "max_age_days": 120,
-  "new_hours": 72
+  "new_hours": 72,
+  "workday_priority": [
+    "disney",
+    "mymvw",
+    "lennar",
+    "leidos",
+    "verizon",
+    "roberthalf",
+    "att",
+    "chenmed",
+    "evercommerce",
+    "halma",
+    "acehardware",
+    "cae",
+    "dxctechnology",
+    "ncr",
+    "ncratleos",
+    "unisys",
+    "kyndryl",
+    "geico"
+  ]
 }

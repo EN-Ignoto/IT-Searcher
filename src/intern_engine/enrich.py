@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import re
 
-from .connectors import neogov, paradox, peopleadmin
+from .connectors import adp, neogov, pageup, paradox, peopleadmin
 from .models import Job
 from .net import Net
 
@@ -114,6 +114,8 @@ _FETCHERS = {
     "neogov": neogov.description,
     "paradox": paradox.description,
     "peopleadmin": peopleadmin.description,
+    "adp": adp.description,
+    "pageup": pageup.description,
 }
 
 

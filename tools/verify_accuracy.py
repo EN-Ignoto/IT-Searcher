@@ -58,7 +58,7 @@ def check(data: dict, stats: dict, cfg: dict, *, allow_stale: bool = False,
             flag(r, "no-fit")
         if not r.get("experience"):
             flag(r, "no-experience-label")
-        if r.get("rules_v") != filters_it.VERSION:
+        if r.get("rules_v") not in filters_it.COMPATIBLE_VERSIONS:
             flag(r, "stale-rules")
         if not str(r.get("url") or "").startswith(("https://", "http://")):
             flag(r, "bad-url")

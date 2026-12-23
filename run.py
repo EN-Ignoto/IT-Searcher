@@ -1,6 +1,6 @@
 """Command-line entrypoint.
 
-    python run.py update            # local sources only (every 30 minutes)
+    python run.py update            # local sources only (every run)
     python run.py update --full     # local sources + the nationwide registry
     python run.py render            # rebuild published pages from the store
     python run.py harvest           # probe curated candidates -> data/companies.json
@@ -41,6 +41,8 @@ def _render(store_data: dict, stats: dict):
 
 def cmd_render() -> None:
     store_data = store.load(paths.JOBS_PATH)
+    pipeline.close_out_of_scope(store_data)   # today's rules, as the next run applies them
+    store.save(paths.JOBS_PATH, store_data)
     stats = pipeline.restat(store_data, pipeline.load_stats())
     summary, feed_entries = _render(store_data, stats)
     print(f"Rendered from the existing store: {summary}, feed entries {feed_entries}")

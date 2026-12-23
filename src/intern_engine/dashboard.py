@@ -6,6 +6,7 @@ without JavaScript; the script only filters what is already there.
 
 from __future__ import annotations
 
+import json
 import os
 from html import escape
 
@@ -59,6 +60,13 @@ text-transform:uppercase;margin-left:8px;white-space:nowrap}
 .exp{margin:10px 0 0;font-size:.93rem}
 .quote{margin:6px 0 0;padding-left:10px;border-left:3px solid var(--line);
 color:var(--muted);font-size:.86rem;overflow-wrap:anywhere}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 0}
+.acts button{font:inherit;font-size:.84rem;padding:6px 12px;border:1px solid var(--line);
+border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.acts button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);
+color:var(--accent-ink)}
+.manual{margin:8px 0 0;padding-left:20px}
+.manual li{margin:4px 0}
 .empty{color:var(--muted);padding:14px 0}
 .stale{margin:10px 0 0;padding:10px 12px;border-radius:8px;background:var(--warn-bg);
 color:var(--warn);font-size:.92rem}
@@ -83,20 +91,41 @@ _JS = """
 (function(){
 var section='all',q=document.getElementById('q'),fit=document.getElementById('fit'),
 kind=document.getElementById('kind'),tabs=document.querySelectorAll('.tab'),
+mine=document.getElementById('mine'),
 jobs=document.querySelectorAll('.job'),count=document.getElementById('count');
+var KEY='it-searcher-marks',marks={};
+try{marks=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){marks={};}
+function paint(el){
+ el.querySelectorAll('.acts button').forEach(function(b){
+  b.setAttribute('aria-pressed',marks[el.dataset.id]===b.dataset.mark?'true':'false');});
+}
+jobs.forEach(function(el){
+ var box=document.createElement('div');box.className='acts';
+ [['saved','Save'],['applied','Applied'],['hidden','Not for me']].forEach(function(m){
+  var b=document.createElement('button');b.type='button';b.dataset.mark=m[0];b.textContent=m[1];
+  b.addEventListener('click',function(){
+   if(marks[el.dataset.id]===m[0]){delete marks[el.dataset.id];}else{marks[el.dataset.id]=m[0];}
+   try{localStorage.setItem(KEY,JSON.stringify(marks));}catch(e){}
+   paint(el);apply();});
+  box.appendChild(b);});
+ el.appendChild(box);paint(el);
+});
 function apply(){
  var text=(q.value||'').toLowerCase().trim(),shown=0,per={};
  jobs.forEach(function(el){
   var ok=(section==='all'||el.dataset.section===section)&&
    (!fit.value||el.dataset.fit===fit.value)&&
    (!kind.value||el.dataset.kind===kind.value)&&
+   (mine.value?marks[el.dataset.id]===mine.value:marks[el.dataset.id]!=='hidden')&&
    (!text||el.dataset.text.indexOf(text)>-1);
   el.hidden=!ok;if(ok){shown++;per[el.dataset.section]=(per[el.dataset.section]||0)+1;}
  });
  document.querySelectorAll('section[data-section]').forEach(function(s){
   var name=s.dataset.section;
   s.hidden=section!=='all'&&section!==name;
-  s.querySelector('.empty').hidden=!!per[name];
+  var none=s.querySelector('.empty');none.hidden=!!per[name];
+  none.textContent=s.querySelector('.job')?'No roles here match these filters.':
+   'No open roles here right now.';
  });
  count.textContent=shown+' of '+jobs.length+' roles shown';
 }
@@ -104,7 +133,7 @@ tabs.forEach(function(t){t.addEventListener('click',function(){
  section=t.dataset.section;
  tabs.forEach(function(o){o.setAttribute('aria-pressed',o===t?'true':'false');});
  apply();});});
-[q,fit,kind].forEach(function(el){el.addEventListener('input',apply);});
+[q,fit,kind,mine].forEach(function(el){el.addEventListener('input',apply);});
 apply();
 })();
 """
@@ -128,7 +157,7 @@ def _job(record: dict, as_of, new_hours: float) -> str:
                         ("title", "company", "location", "category")).lower()
     source = view.SOURCE_LABEL.get(record.get("source"), record.get("source") or "")
     return (
-        f'<article class="job" data-section="{escape(record.get("section") or "")}" '
+        f'<article class="job" data-id="{escape(record.get("id") or "")}" data-section="{escape(record.get("section") or "")}" '
         f'data-fit="{escape(fit)}" data-kind="{escape(employment)}" '
         f'data-text="{escape(haystack)}">'
         f'<h3><a href="{escape(record.get("url") or "#")}" rel="noopener noreferrer" '
@@ -140,6 +169,22 @@ def _job(record: dict, as_of, new_hours: float) -> str:
         + (f'<p class="exp">{escape(experience)}</p>' if experience else "")
         + quote + "</article>"
     )
+
+
+def _manual_links() -> str:
+    """Local employers whose sites refuse or lack a public list to read."""
+    try:
+        with open(paths.MANUAL_LINKS_PATH, encoding="utf-8") as f:
+            links = json.load(f)
+    except (OSError, ValueError):
+        return ""
+    items = "".join(
+        f'<li><a href="{escape(link["url"])}" rel="noopener noreferrer" target="_blank">'
+        f'{escape(link["name"])}</a> · {escape(link["place"])}</li>' for link in links)
+    return ('<section id="manual"><h2>Check these by hand</h2>'
+            '<p class="blurb">Local employers this site cannot read, or cannot read '
+            'reliably. Their openings may be missing above.</p>'
+            f'<ul class="manual">{items}</ul></section>')
 
 
 def _sources(stats: dict) -> str:
@@ -211,13 +256,17 @@ every link opens the employer's own posting</p>
 <option value="unverified">Check requirements</option></select>
 <select id="kind" aria-label="Job type"><option value="">Any type</option>
 {''.join(f'<option value="{escape(k)}">{escape(k)}</option>' for k in kinds)}</select>
+<select id="mine" aria-label="My marks"><option value="">All but hidden</option>
+<option value="saved">Saved</option><option value="applied">Applied</option>
+<option value="hidden">Not for me</option></select>
 </div><p class="count" id="count" aria-live="polite"></p>
-<main>{''.join(body)}</main>
+<main>{''.join(body)}{_manual_links()}</main>
 <footer>
 <p><strong>Beginner-friendly</strong> means nothing in the posting requires IT experience.
 <strong>Stretch</strong> means about a year is required, education or certifications may
 substitute, or the title is a level II. <strong>Check requirements</strong> means the posting
 text could not be read. Preferred experience never hides a role.</p>
+<p>Save, Applied and Not for me are kept in this browser only. Nothing is sent anywhere.</p>
 <p>This site only lists jobs. It never applies or contacts employers for you.</p>
 {_sources(stats)}
 <p><a href="jobs.csv">CSV</a> · <a href="api/jobs.json">JSON</a> ·

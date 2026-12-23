@@ -4,6 +4,8 @@
   - nearby_radius_miles : "Nearby" reaches this far (default 50)
   - max_age_days        : drop postings published longer ago than this
   - new_hours           : how long a role keeps its "new" marker
+  - workday_priority    : Workday tenants (slugs) with Central Florida offices,
+                          read on every nationwide sweep instead of in rotation
 """
 
 from __future__ import annotations
@@ -19,6 +21,7 @@ DEFAULTS = {
     "nearby_radius_miles": 50,
     "max_age_days": 120,
     "new_hours": 72,
+    "workday_priority": [],
 }
 
 _FALLBACK_REPO = "EN-Ignoto/IT-Searcher"
@@ -62,6 +65,9 @@ def validate_config(raw: object) -> dict:
             raise ConfigError(f"{field} must be a number")
         if not low <= value <= high:
             raise ConfigError(f"{field} must be between {low} and {high}")
+    slugs = cfg["workday_priority"]
+    if not isinstance(slugs, list) or not all(isinstance(s, str) and s for s in slugs):
+        raise ConfigError("workday_priority must be a list of tenant slugs")
     if cfg["nearby_radius_miles"] < cfg["local_radius_miles"]:
         raise ConfigError("nearby_radius_miles must be at least local_radius_miles")
     return cfg

@@ -14,8 +14,9 @@ class RegistryCorrupt(RuntimeError):
 
 
 _SUPPORTED_ATS = {
-    "amazon", "ashby", "breezy", "eightfold", "greenhouse", "icims", "lever",
-    "neogov", "nlx", "oracle", "paradox", "peopleadmin", "recruitee", "rippling", "smartrecruiters", "workable", "workday",
+    "adp", "amazon", "ashby", "breezy", "eightfold", "greenhouse", "icims", "lever",
+    "neogov", "nlx", "oracle", "pageup", "paradox", "peopleadmin",
+    "recruitee", "rippling", "smartrecruiters", "workable", "workday",
 }
 
 
@@ -88,6 +89,10 @@ def validate_company(company: object, index: int | None = None) -> dict:
         for field in ("host", "site"):
             if not isinstance(company.get(field), str) or not company[field].strip():
                 raise RegistryCorrupt(f"{label}: Oracle record requires {field}")
+    if company["ats"] == "adp":
+        for field in ("cid", "cc_id"):
+            if not isinstance(company.get(field), str) or not company[field].strip():
+                raise RegistryCorrupt(f"{label}: ADP record requires {field}")
     normalized = dict(company)
     normalized["name"] = normalized["name"].strip()
     normalized["slug"] = normalized["slug"].strip()

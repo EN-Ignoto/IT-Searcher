@@ -23,6 +23,7 @@ FIT_LABEL = {
 }
 SOURCE_LABEL = {
     "nlx": "NLx / DEJobs", "neogov": "GovernmentJobs", "paradox": "District careers site", "peopleadmin": "College careers site",
+    "adp": "employer careers page", "pageup": "employer careers page",
     "workday": "Workday", "greenhouse": "Greenhouse", "lever": "Lever", "ashby": "Ashby",
     "smartrecruiters": "SmartRecruiters", "oracle": "Oracle", "icims": "iCIMS",
     "workable": "Workable", "rippling": "Rippling", "breezy": "Breezy",

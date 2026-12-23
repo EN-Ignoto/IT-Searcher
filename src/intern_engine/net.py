@@ -30,6 +30,8 @@ def _provider(host: str) -> str:
         "lever.co": "lever",
         "governmentjobs.com": "neogov",
         "jobsyn.org": "nlx",
+        "adp.com": "adp",
+        "pageuppeople.com": "pageup",
     }
     return next((name for suffix, name in families.items() if lowered.endswith(suffix)), lowered)
 

@@ -57,6 +57,9 @@ QUERIES = (
     '"Active Directory"', '"CompTIA"', '"ticketing system"', '"end user support"',
     '"information technology"',
     '"support specialist"', '"field technician"', '"technical support"',
+    # One-word and brand spellings the phrases above do not match.
+    '"helpdesk"', '"deskside support"', '"Geek Squad"', '"cybersecurity intern"',
+    '"network support"', '"Office 365"', '"Microsoft 365"',
 )
 
 # The first live run sent ~300 requests in 15 seconds and the next run was

@@ -1,7 +1,7 @@
 """Who this list is for, written as code.
 
 The reader holds Network+ and Security+, has retail / customer-service
-experience, is studying Computer Science at UCF, and has NO professional IT
+experience, is studying computer science, and has NO professional IT
 experience. So a role belongs here when it is
 
   1. an entry path into IT (help desk, desktop support, IT technician, junior
@@ -31,7 +31,11 @@ import re
 from . import filters, geo
 
 # Bump when a rule change should re-read every stored posting.
-VERSION = 5
+VERSION = 6
+# Versions whose reading of the posting TEXT is still fit to show until the
+# board is read again. Bumping VERSION alone would otherwise delist every role
+# on a board that is not part of the next run.
+COMPATIBLE_VERSIONS = frozenset({5, 6})
 
 LOCAL = "Local"
 NEARBY = "Nearby"
@@ -79,6 +83,7 @@ _ROLE_PATTERNS: list[tuple[str, re.Pattern]] = [
     ("IT Operations", re.compile(
         r"\b(it\s+operations|it\s+ops|it\s+asset|technology\s+operations|"
         r"information\s+technology\s+operations|computer\s+operator|"
+        r"site\s+reliability\s+(?:engineering\s+)?intern|"
         r"(?:it|information\s+technology|information\s+systems|technology)\s+"
         r"(?:intern|internship|co-?op|apprentice|trainee))\b", _I)),
     ("IT Support / Technician", re.compile(
@@ -90,7 +95,9 @@ _ROLE_PATTERNS: list[tuple[str, re.Pattern]] = [
         r"technology\s+(?:support|technician|specialist|assistant|associate|aide|"
         r"installation\s+specialist|services?\s+(?:technician|specialist))|"
         r"it\s+(?:technician|tech|specialist|assistant|associate|analyst|coordinator|"
-        r"administrator|admin|generalist|professional|field\s+(?:technician|support)|"
+        r"administrator|admin|generalist|professional|deployment\s+(?:specialist|technician)|"
+        r"field\s+(?:service\s+)?(?:technician|support))|"
+        r"specialist,\s+it\s+security|it\s+security\s+specialist|it\s+(?:"
         r"services?\s+(?:technician|specialist|analyst|associate)|helpdesk|customer\s+support)|"
         r"field\s+support\s+technician|desktop\s+analyst|"
         r"(?:hardware|device|deployment|imaging|break[\s/-]?fix)\s+technician|"
@@ -104,7 +111,10 @@ _WEAK_ROLE_RE = re.compile(
     r"field\s+(?:service\s+)?technician|service\s+technician|"
     r"technical\s+(?:specialist|analyst|associate)|"
     r"application\s+support|systems?\s+(?:analyst|specialist)|"
-    r"operations\s+(?:technician|analyst)|technology\s+(?:analyst|coordinator))\b", _I)
+    r"operations\s+(?:technician|analyst)|technology\s+(?:analyst|coordinator)|"
+    r"application\s+technician|is\s+technician|internet\s+services\s+specialist|"
+    # "Security Analyst" is IT at one employer and guards or investments at the next.
+    r"security\s+analyst|threat\s+analyst)\b", _I)
 # Words that mark a "weak" title as some other trade's support job.
 _WEAK_OTHER_RE = re.compile(
     r"\b(building\s+automation|automation|controls?|turbine|wealth|banking|"
@@ -120,7 +130,7 @@ _INTERN_IT_RE = re.compile(
     r"enterprise\s+(?:technology|systems)|identity|iam|grc|soc|devops|sre)\b", _I)
 
 _SENIOR_RE = re.compile(
-    r"\b(senior|sr|lead|principal|manager|mgr|director|supervisor|chief|vp|"
+    r"\b(senior|sr|lead|principal|manager|mgr|director|supervisor|chief|vp|leader|"
     r"vice\s+president|architect|head\s+of|team\s+lead|expert|advanced|"
     r"staff\s+(?:\w+\s+){0,2}(?:engineer|analyst|administrator|technician|architect|"
     r"specialist)|"
@@ -232,6 +242,7 @@ def title_verdict(title: str) -> tuple[str, str | None]:
         r"security\s+(?:officer|guard)|(?:product|project|program)\s+manag\w+|"
         r"pharmac\w+|call[\s-]cent(?:er|re)|building\s+automation|"
         r"utilit\w+|water|wastewater|broadcast\w*|teaching\s+assistant|instructor|"
+        r"turbine|controls?\s+systems?|"
         r"tutor|salesforce|finops)\b",
         title, _I)
     if hard_other:
@@ -294,6 +305,11 @@ _YEARS_RE = re.compile(
     _NUM + r"\s*(?:\(\s*\d{1,2}\s*\)\s*)?(\+|plus|or\s+more)?\s*"
     r"(?:(?:-|–|—|to)\s*" + _NUM + r"\s*(?:\(\s*\d{1,2}\s*\)\s*)?\+?\s*)?"
     r"(years?|yrs?|months?)\b(?!\s+(?:old|of\s+age))", _I)
+# "High School Diploma and 10 years, or a Bachelor's and 2": without a degree,
+# the figure that applies is the one attached to the diploma.
+_NO_DEGREE_YEARS_RE = re.compile(
+    r"(?:\bhigh\s+school\b|\bged\b|\bin\s+lieu\s+of\s+a\s+degree\b)[^.;\n]{0,80}?"
+    + _NUM + r"\s*\+?\s*(?:(?:-|–|to)\s*\d+\s*)?years?\b", _I)
 _EXPERIENCE_WORD_RE = re.compile(r"\bexperienc\w*|\bbackground\s+in\b|\bworking\s+in\b", _I)
 
 _PREF_HDR_RE = re.compile(
@@ -318,7 +334,10 @@ _SUBSTITUTE_RE = re.compile(
     r"\bor\s+equivalent\b|\bequivalent\s+(?:combination|experience|education|training)|"
     r"\bin\s+lieu\s+of\b|\bsubstitut\w+|\bor\s+(?:an?\s+)?(?:relevant\s+|related\s+)?"
     r"(?:education|certifications?|degree|training|coursework|associate|bachelor|"
-    r"technical\s+school|vocational|military)|\bcombination\s+of\s+education", _I)
+    r"technical\s+school|vocational|military)|"
+    # "Bachelor's degree or minimum of 2 years ...": either one will do.
+    r"\b(?:degree|diploma|certifications?)\b[^.;\n]{0,40}\bor\s+(?:a\s+)?(?:minimum|at\s+least|\d)|"
+    r"\bcombination\s+of\s+education", _I)
 _NOT_IT_EXPERIENCE_RE = re.compile(
     r"customer[\s-]service|retail|hospitality|call[\s-]cent(?:er|re)|client[\s-]facing|"
     r"customer[\s-]facing|guest\s+service|general\s+work|work\s+experience\b", _I)
@@ -353,7 +372,8 @@ _DEGREE_RE = re.compile(r"\bbachelor'?s?\b|\bb\.?[sa]\.?\s+(?:degree|in)\b|\b4[\
 _DEGREE_SOFT_RE = re.compile(
     r"prefer|desired|pursuing|enrolled|working\s+toward|candidate\s+for|or\s+equivalent|"
     r"equivalent|in\s+lieu|or\s+(?:related\s+|relevant\s+)?experience|associate|"
-    r"high\s+school|\bged\b|a\s+plus|or\s+certif", _I)
+    r"high\s+school|\bged\b|a\s+plus|or\s+certif|"
+    r"\bor\s+(?:a\s+)?(?:minimum\s+of\s+|at\s+least\s+)?\d+\+?\s+years?", _I)
 
 _IT_SIGNAL_RE = re.compile(
     r"active\s+directory|windows\s+1[01]|windows|office\s*365|microsoft\s*365|\bo365\b|"
@@ -469,6 +489,9 @@ def experience_findings(text: str) -> dict:
         if inline_pref and inline_req:
             is_pref = False
         low = min(amounts)
+        no_degree = _NO_DEGREE_YEARS_RE.search(segment)
+        if no_degree and _num(no_degree.group(1)) >= 3:
+            low = max(low, _num(no_degree.group(1)))
         if is_pref:
             preferred.append((low, snippet))
         elif _NOT_IT_EXPERIENCE_RE.search(segment) and not re.search(
@@ -478,6 +501,16 @@ def experience_findings(text: str) -> dict:
         else:
             required.append((low, substitutable, snippet))
     return {"required": required, "preferred": preferred, "non_it": non_it}
+
+
+def _excerpt(text: str, start: int, end: int, around: int = 60) -> str:
+    """The words around a match, on one line, never cut mid-word."""
+    left, right = max(0, start - around), min(len(text), end + around)
+    while 0 < left < start and not text[left - 1].isspace():
+        left += 1
+    while end < right < len(text) and not text[right].isspace():
+        right -= 1
+    return " ".join(text[left:right].split())
 
 
 def _fmt_years(years: float) -> str:
@@ -597,7 +630,7 @@ def assess(title: str, description: str | None, *, level: int | None = None,
                        evidence=snippet)
         elif explicit:
             out.update(experience="Entry-level / no experience required",
-                       evidence=text[max(0, explicit.start() - 60):explicit.end() + 60].strip())
+                       evidence=_excerpt(text, explicit.start(), explicit.end()))
         elif intern:
             out.update(experience="Internship — no experience requirement stated")
         else:
@@ -658,6 +691,8 @@ _OTHER_REGION_RE = re.compile(
     r"west\s+coast|pacific|mountain|pst|mst)\b|-\s*west\b", _I)
 # Work done at customers' sites is not remote work, whatever the location says.
 _FIELD_WORK_RE = re.compile(r"\bfield\b|\bon[\s-]?site\b|\btravel(?:l?ing)?\b", _I)
+# "Support Engineer- OH or TX": the title itself lists the states.
+_TITLE_STATES_RE = re.compile(r"[-–—(,]\s*([A-Z]{2}(?:\s*(?:,|/|&|or|and)\s*[A-Z]{2})+)\s*\)?\s*$")
 _TITLE_PLACE_RE = re.compile(r"[-–—,(]\s*[A-Z][A-Za-z. ]+,\s*([A-Z]{2})\b")
 _US_WIDE_RE = re.compile(
     r"\b(united\s+states|u\.s\.a?\.?|usa|us|nationwide|anywhere|north\s+america|"
@@ -693,6 +728,11 @@ def remote_open_to_florida(location: str, title: str = "",
     named = _TITLE_PLACE_RE.search(title)
     if named and named.group(1) in filters._US_CODES:
         return False, None   # "Support Engineer - Utica, NY": the job is in Utica
+    states = _TITLE_STATES_RE.search(title)
+    if states:
+        codes = set(re.findall(r"\b[A-Z]{2}\b", states.group(1)))
+        if codes <= set(filters._US_CODES) and not codes & {"FL", "US"}:
+            return False, None
     note = None
     options = [o.strip() for o in re.split(r"[;|]", loc) if o.strip()] or [loc]
     ok = False
@@ -707,6 +747,8 @@ def remote_open_to_florida(location: str, title: str = "",
         if _US_WIDE_RE.search(residual):
             ok = True
             break
+        if re.search(r"\b(?!US\b)[A-Z]{2}\b", residual):
+            continue  # an unknown two-letter code ("-REMOTE, AU-") is a place
         if not re.search(r"[A-Za-z]{3,}", residual):
             ok = True  # a bare "Remote"
             note = "Remote region not stated"

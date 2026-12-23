@@ -857,6 +857,28 @@
   "title": "IT Support Specialist",
   "v": 5
  },
+ "ashby:openloophealth:49f604d0-e799-4b01-b12c-d95672a64de1": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-23T20:31:26.758+00:00",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-23T21:14:38Z",
+  "location": "United States - Remote",
+  "seen": "2026-12-23",
+  "title": "Formulary & Systems Analyst II",
+  "v": 6
+ },
  "ashby:openloophealth:4e95c647-7ca4-4c60-a6fa-118410dc0737": {
   "a": {
    "category": "IT Support / Technician",
@@ -1152,6 +1174,28 @@
   "seen": "2026-11-12",
   "title": "Staff Designated Support Engineer",
   "v": 4
+ },
+ "ashby:snowflake:6e9ec91b-2502-432a-a9e5-8949b5fbc374": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-23T14:56:22.937+00:00",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-23T21:14:38Z",
+  "location": "US-FL-Remote",
+  "seen": "2026-12-23",
+  "title": "AI Product Support Specialist, SW Region",
+  "v": 6
  },
  "ashby:tensorwave:b9238cb0-61b6-4a3c-a366-170e028c0c1e": {
   "a": {
@@ -2650,6 +2694,28 @@
   "title": "IT Helpdesk Specialist 2",
   "v": 5
  },
+ "greenhouse:natera:6304595004": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Temporary / contract",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-23T12:41:02-05:00",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-23T21:14:38Z",
+  "location": "US Remote",
+  "seen": "2026-12-23",
+  "title": "Regional Customer Support Specialist - Temp-to-Hire Opportunity",
+  "v": 6
+ },
  "greenhouse:obsidiansecurity:5449057008": {
   "a": {
    "category": "IT Support / Technician",
@@ -3825,6 +3891,28 @@
   "location": "Remote, United States",
   "seen": "2026-12-23",
   "title": "Practice Support Specialist",
+  "v": 6
+ },
+ "lever:aledade:6d675fc6-4447-4ee2-b46a-cb24e093425f": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-18T21:11:50Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-23T21:14:38Z",
+  "location": "Remote, United States",
+  "seen": "2026-12-23",
+  "title": "Care Gap Operations Analyst",
   "v": 6
  },
  "lever:daniels-sharpsmart:6bdcbb00-3471-4006-993d-9dd2f0e98fbb": {

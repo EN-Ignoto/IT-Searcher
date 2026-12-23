@@ -101,6 +101,8 @@ own rules stop accepting is closed immediately.
 "Nov 3" is the date the employer published. "~Nov 3" is derived from text such
 as "Posted 1 week ago". "found Nov 3" means the source gave no date and that is
 when the engine first saw it. Postings older than 120 days are dropped.
+The exception is a local employer's own small board (GovernmentJobs, ADP, PageUp,
+PeopleAdmin), where a role still listed is still open.
 
 ## What this project does not do
 

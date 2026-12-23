@@ -177,3 +177,16 @@ def test_quoted_evidence_is_never_cut_mid_word():
     text = "Extraordinary training provided by colleagues. This is an entry level role. " * 4
     quote = filters_it._excerpt(text, 100, 111)
     assert set(quote.split()) <= set(text.split())
+
+
+def test_a_standing_role_on_a_local_board_does_not_age_out():
+    text = "<p>Entry level. " + "Support Windows laptops, printers, tickets and the VPN. " * 5
+    job = {**_row(1, "IT Support Technician"), "postDate": "2020-01-01T00:00:00"}
+    fetched = run(adp.fetch(TL, PagedNet([
+        {"jobRequisitions": [job], "meta": {"totalNumber": 1}}])))
+    fetched.jobs[0].description = text
+    cfg = config.load_config()
+    for ats, kept in (("adp", 1), ("greenhouse", 0)):
+        out = asyncio.run(pipeline.classify(
+            [({**TL, "ats": ats}, fetched, None)], cfg, {}, None, None))
+        assert len(out["kept"]) == kept

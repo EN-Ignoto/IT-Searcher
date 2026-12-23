@@ -112,6 +112,10 @@ _OUTAGE_SHARE = 0.25
 _LOCAL_UNSEEN_CLOSE_DAYS = 3
 # Sources read for their place, not their employer: their "not an IT title"
 # pile is written out in full so missed roles can be found by reading it.
+# Small local employers' own boards. A posting there is open because the
+# employer still lists it, so its age is not held against it: ThreatLocker's
+# standing internship has been up for months and is still hiring.
+_NEVER_STALE_KINDS = {"neogov", "peopleadmin", "adp", "pageup"}
 _LOCAL_KINDS = {"nlx", "neogov", "paradox", "peopleadmin", "adp", "pageup"}
 
 
@@ -391,6 +395,9 @@ async def classify(results, cfg: dict, cache: dict, net: Net, workday_net: Net,
     }
     candidates = []   # (job, company, weak, category, latlon)
 
+    def max_age(company: dict) -> float:
+        return 0 if company.get("ats") in _NEVER_STALE_KINDS else cfg["max_age_days"]
+
     def drop(job, reason: str, evidence: str = "") -> None:
         out["reasons"][reason] += 1
         if reason in _COUNT_ONLY:
@@ -433,7 +440,7 @@ async def classify(results, cfg: dict, cache: dict, net: Net, workday_net: Net,
             if section is None:
                 drop(job, "outside-area")
                 continue
-            if _too_old(job.posted_at, cfg["max_age_days"], now):
+            if _too_old(job.posted_at, max_age(company), now):
                 drop(job, "stale-posting", f"posted {job.posted_at[:10]}")
                 continue
             candidates.append((job, company, verdict == "weak", detail, latlon))
@@ -448,7 +455,7 @@ async def classify(results, cfg: dict, cache: dict, net: Net, workday_net: Net,
             async with gate:
                 description, fetched = await enrich.describe(job, use)
             out["detail_fetches"] += int(fetched)
-            if _too_old(job.posted_at, cfg["max_age_days"], now):
+            if _too_old(job.posted_at, max_age(company), now):
                 return job, company, {"verdict": "reject", "reason": "stale-posting",
                                       "evidence": f"posted {job.posted_at[:10]}"}
             text = filters_it.to_text(description)

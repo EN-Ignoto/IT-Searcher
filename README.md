@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 23, 2026 07:48 UTC · 52 open roles: 7 local, 9 nearby, 36 remote._
+_Data as of Dec 23, 2026 12:02 UTC · 55 open roles: 11 local, 11 nearby, 33 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -16,21 +16,25 @@ Someone starting in IT: Network+ and Security+, customer-service experience, stu
 - **Stretch**: about a year is required, a requirement may be met by education or certifications, or the title is a level II.
 - **Check requirements**: the posting text could not be read; open it before applying.
 
-## Local (7)
+## Local (11)
 
 _Within 30 miles of Kissimmee._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
 | 🆕 [Information Technology Intern](https://dejobs.org/orlando-fl/information-technology-intern/4808BD0437B2460D9FED958F3B2873F2/job/) | Travel + Leisure Co. | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 23 |
-| [Technical Support Engineer-Turbine Blades & Vanes](https://dejobs.org/orlando-fl/technical-support-engineer-turbine-blades-vanes/AF358665084144B1948D80DC4E3ABD61/job/) | Omterra | Orlando, FL · 17 mi | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Bachelor's degree listed | Dec 12 |
+| 🆕 [Site Reliability Engineering Intern, Orlando, FL, Summer 2027](https://dejobs.org/lake-buena-vista-fl/site-reliability-engineering-intern-orlando-fl-summer-2027/AB6ADEE94FD542A58FDC539507589570/job/) | The Walt Disney Company | Lake Buena Vista, FL · 11 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 19 |
 | [Classified Cyber Security Intern- Orlando, FL](https://dejobs.org/orlando-fl/classified-cyber-security-intern-orlando-fl/CA122696C71342D0B0E805B8C2B2A5F3/job/) | Lockheed Martin | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 11 |
+| 🆕 [APPLICATION TECHNICIAN I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&ccId=19000101_000003&jobId=30467041_1&lang=en_US&source=CC2) | ThreatLocker | Orlando, FL, US · 17 mi | Full-time | Beginner-friendly | Entry-level / no experience required · Mentions Security+/Network+; Shift work mentioned: 24/7 | Dec 7 |
 | [Field Service Support Engineer 2](https://jobs.smartrecruiters.com/Intuitive/744000165308269) | Intuitive Surgical | Orlando, FL, United States (Remote) · 17 mi | Not stated | Stretch | None required — 1 year preferred · Level II title; Shift work mentioned: second shift | Dec 4 |
 | [Technical Support Analyst I (Bilingual English / Spanish)](https://dejobs.org/maitland-fl/technical-support-analyst-i-bilingual-english-spanish/566ECFE8AA7640CE84A7D37C5AE541BC/job/) | ADP | Maitland, FL · 23 mi | Not stated | Beginner-friendly | No years of experience stated · Asks 1 year customer-service-type experience | Dec 3 |
 | [Field Service Technician](https://dejobs.org/orlando-fl/field-service-technician/94A67BBB3B7A4E96BC74DA0B7C469272/job/) | Xylem | Orlando, FL · 17 mi | Not stated | Beginner-friendly | No years of experience stated | Dec 2 |
+| 🆕 [System Administrator](https://dejobs.org/orlando-fl/system-administrator/90941659097D416596272E8E70775404/job/) | V2X | Orlando, FL · 17 mi | Not stated | Stretch | 2 years required — education/certs may substitute | Nov 21 |
 | [Jr. IT Support Specialist](https://halma.wd3.myworkdayjobs.com/halma/job/Orlando/Jr-IT-Support-Specialist_JR26_001243) | Ocean Optics | Orlando · 17 mi | Not stated | Beginner-friendly | 0+ years — open to no experience | Nov 11 |
+| 🆕 [SECURITY ANALYST LV.1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&ccId=19000101_000003&jobId=48090870_1&lang=en_US&source=CC2) | ThreatLocker | Orlando, FL, US · 17 mi | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Oct 2 |
+| 🆕 [JR. CYBER HERO INTERN](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&ccId=19000101_000003&jobId=30467399_1&lang=en_US&source=CC2) | ThreatLocker | Orlando, FL, US · 17 mi | Internship | Beginner-friendly | Entry-level / no experience required · Mentions Security+/Network+; Shift work mentioned: 24/7 | Sep 1 |
 
-## Nearby (9)
+## Nearby (11)
 
 _30 to 50 miles from Kissimmee._
 
@@ -38,15 +42,17 @@ _30 to 50 miles from Kissimmee._
 |---|---|---|---|---|---|---|
 | 🆕 [IT Systems Administrator, Mission Systems](https://boards.greenhouse.io/spacex/jobs/8995496002?gh_jid=8995496002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 2 years required — education/certs may substitute · Shift work mentioned: on-call rotation | Dec 21 |
 | [IT Systems Administrator, Mission Systems - 3rd Shift](https://boards.greenhouse.io/spacex/jobs/8987349002?gh_jid=8987349002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 2 years required — education/certs may substitute · Shift work mentioned: 3rd shift | Dec 18 |
+| 🆕 [IT Deployment Specialist](https://dejobs.org/melbourne-fl/it-deployment-specialist/352163BCBB83435EA3C88DA777A37BCC/job/) | Insight Global | Melbourne, FL · 48 mi | Temporary / contract | Stretch | 1 year required | Dec 16 |
 | [Field Technician](https://dejobs.org/melbourne-fl/field-technician/C163EC84B9F64C77A571878426382D79/job/) | TEKsystems | Melbourne, FL · 48 mi | Temporary / contract | Beginner-friendly | No years of experience stated | Dec 15 |
 | [IT Support Technician](https://boards.greenhouse.io/spacex/jobs/8981821002?gh_jid=8981821002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 1 year required · Mentions Security+/Network+; Shift work mentioned: 24x7 | Dec 10 |
-| [Data & Control Systems Technician (Starship Launch Hardware)](https://boards.greenhouse.io/spacex/jobs/8944758002?gh_jid=8944758002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 1 year required | Dec 7 |
 | [RSC IT Coordinator, 1st shift](https://acehardware.wd1.myworkdayjobs.com/External/job/FL---Plant-City/RSC-IT-Coordinator--1st-shift_REQ-35089) | Ace Hardware | FL - Plant City · 47 mi | Not stated | Beginner-friendly | No years of experience stated | Nov 11 |
 | [Technology Support Contractor: 0-2 years (Entry) / Contract / Onsite](https://dejobs.org/lake-mary-fl/technology-support-contractor-0-2-years-entry-contract-onsite/5B713C96FFEA4AA999C7F143B7BA15D1/job/) | Kelly Services | Lake Mary, FL · 33 mi | Temporary / contract | Beginner-friendly | 0+ years — open to no experience | Nov 3 |
+| 🆕 [IS Technician](https://dejobs.org/mulberry-fl/is-technician/256713DD63174AC4A748AC844BF8A215/job/) | HPC Industrial | Mulberry, FL · 45 mi | Not stated | Beginner-friendly | No years of experience stated | Nov 3 |
 | [Systems Administrator](https://dejobs.org/melbourne-fl/systems-administrator/BA38F247D143423F9128A685CDE65234/job/) | V2X | Melbourne, FL · 48 mi | Not stated | Stretch | None required — 5 years preferred · Clearance must be obtainable; No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 3 |
 | [IT Associate I](https://boards.greenhouse.io/relativity/jobs/8910062002?gh_jid=8910062002) | Relativity Space | Cape Canaveral, Florida, United States · 49 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Mentions Security+/Network+ | Oct 23 |
+| 🆕 [Executive IT Support Technician](https://dejobs.org/melbourne-fl/executive-it-support-technician/20D7222323E44E6F82AA7B3EB2103C68/job/) | L3Harris | Melbourne, FL · 48 mi | Not stated | Stretch | 2 years required — education/certs may substitute · Clearance must be obtainable; Mentions Security+/Network+ | Sep 3 |
 
-## Remote (36)
+## Remote (33)
 
 _Remote, and open to Florida residents._
 
@@ -58,11 +64,8 @@ _Remote, and open to Florida residents._
 | [Copy of Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167965099) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Mentions Security+/Network+ | Dec 18 |
 | [Systems Administrator](https://jobs.smartrecruiters.com/JobsForHumanity/744000167903575) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some | Dec 18 |
 | [Technical Support Specialist](https://job-boards.greenhouse.io/higherlogic/jobs/8210964003) | Higher Logic | US-Remote | Not stated | Stretch | 2 years required — education/certs may substitute | Dec 18 |
-| [Technical Support Engineer- OH or TX](https://ats.rippling.com/netwrix-corporation/jobs/df171fe4-9535-4d8d-a380-119d6a702e64) | Netwrix | Remote (United States) | Not stated | Check requirements | Posting text unavailable — check requirements | found Dec 17 |
-| [Regional Leader, Data Center Operations](https://jobs.ashbyhq.com/TensorWave/b9238cb0-61b6-4a3c-a366-170e028c0c1e) | TensorWave | Remote | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24x7; Remote region not stated | Dec 17 |
 | [Support Specialist - Tier 1 - US Remote](https://job-boards.greenhouse.io/perfectserve/jobs/6293522004) | PerfectServe | Remote | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24/7; Remote region not stated | Dec 15 |
 | [Technical Support Engineer I](https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Technical-Support-Engineer-I_JR01777) | Merative | Remote – United States | Not stated | Stretch | None required — 1 year preferred · No experience stated, but this title usually expects some | Dec 9 |
-| [Technical Support Specialist II (12 month FTC)](https://job-boards.greenhouse.io/smartsheet/jobs/8465823) | Smartsheet | -REMOTE, AU- | Temporary / contract | Stretch | 1 year required — or equivalent · Remote region not stated | Dec 9 |
 | [Customer Support Specialist, B2B and Healthcare](https://jobs.ashbyhq.com/tonal/8770237d-f7e9-4dfe-b45f-3acc1d5f1043) | Tonal | US, Remote | Not stated | Beginner-friendly | Entry-level / no experience required | Dec 3 |
 | [Technical Support Engineer - Mobile](https://jobs.ashbyhq.com/iterable/a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca) | Iterable | REMOTE - US | Not stated | Stretch | 1 year required | Dec 3 |
 | [Support Specialist, Contract](https://jobs.ashbyhq.com/handshake/e9507060-81b9-44e2-b98e-c6dcf4c4c77b) | Handshake | Remote (USA) | Temporary / contract | Beginner-friendly | No years of experience stated | Dec 3 |
@@ -91,9 +94,14 @@ _Remote, and open to Florida residents._
 
 ## How it works
 
-- **Local sources, every 30 minutes**: the National Labor Exchange (NLx) within 50 miles of Kissimmee, eleven city and county governments on GovernmentJobs, the UCF, Valencia College and the City of Orlando.
-- **Nationwide sweep, every 6 hours**: about 5,400 employer job boards, which is where the remote roles come from.
+- **Local sources, on every run**: the National Labor Exchange (NLx) within 50 miles of Kissimmee, twelve city and county governments on GovernmentJobs, ThreatLocker, Universal Orlando, SeaWorld, UCF, Valencia College and the City of Orlando.
+- **Nationwide sweep, when the last one is over 6 hours old**: thousands of employer job boards, which is where the remote roles come from. Workday employers take turns, a few hundred per sweep.
+- Runs are scheduled every 30 minutes, but GitHub skips most scheduled runs, so expect a handful of updates a day.
 - Roles that were considered and dropped are logged with the reason in [`data/rejected.jsonl`](data/rejected.jsonl).
 - A role is marked closed only after it is missing from two complete readings of its board in a row.
 
 See [METHODOLOGY.md](METHODOLOGY.md) for the rules and [ARCHITECTURE.md](ARCHITECTURE.md) for the code.
+
+## Credits
+
+Built on the internship engine by Shah Zain and contributors (MIT licensed, see [LICENSE](LICENSE)), by way of [ihrtkaii/test-1](https://github.com/ihrtkaii/test-1). This fork adds the entry-level IT rules, the Central Florida sources and the distance sections. Much of the fork's code was written with Claude.

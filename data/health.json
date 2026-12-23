@@ -535,8 +535,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "greenhouse:adelphirealworld": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-23T06:49:11Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/adelphirealworld/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "greenhouse:alma": {
@@ -840,8 +840,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/omguk/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:omnicomhealth": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-23T06:49:11Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/omnicomhealth/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   "greenhouse:optirtc": {
@@ -960,8 +960,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/underdogfantasy/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   "greenhouse:unlimitedtechnology": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-22T23:46:29Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/unlimitedtechnology/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
   },
   "greenhouse:uplifter": {
@@ -1273,6 +1273,66 @@
     "consecutive_failures": 8,
     "last_attempt_at": "2026-12-22T23:46:29Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/zushealth?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  },
+  "neogov:casselberry": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:clermontfl": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:kissimmeefl": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:kua": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:lakelandfl": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:maitland": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:ocoee": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:osceola": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:oviedo": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:seminolecountyfl": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:stcloud": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
+    "last_error": "ConnectTimeout: "
+  },
+  "neogov:winterpark": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-23T12:15:54Z",
+    "last_error": "ConnectTimeout: "
   },
   "paradox:osceolaschools": {
     "consecutive_failures": 45,

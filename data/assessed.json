@@ -10083,6 +10083,28 @@
   "title": "Service Desk Analyst I",
   "v": 5
  },
+ "workday:seaworldentertainment:/job/SeaWorld-Orlando/Summer-Internship---IT-Technician_JR136863": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Internship",
+   "evidence": "",
+   "experience": "Internship — no experience requirement stated",
+   "fit": "beginner",
+   "miles": 17.1,
+   "notes": [],
+   "posted_at": "2026-11-30T00:00:00Z",
+   "posted_at_source": "date_only",
+   "reason": null,
+   "remote": false,
+   "section": "Local",
+   "verdict": "keep"
+  },
+  "at": "2026-12-23T15:42:08Z",
+  "location": "SeaWorld Orlando",
+  "seen": "2026-12-23",
+  "title": "Summer Internship - IT Technician",
+  "v": 6
+ },
  "workday:sharecare:/job/Remote/ROI-Support-Specialist---Remote_R-102114": {
   "a": {
    "category": "IT Support / Technician",

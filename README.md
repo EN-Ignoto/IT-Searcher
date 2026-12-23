@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 23, 2026 14:38 UTC · 53 open roles: 10 local, 9 nearby, 34 remote._
+_Data as of Dec 23, 2026 15:43 UTC · 54 open roles: 11 local, 9 nearby, 34 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -16,7 +16,7 @@ Someone starting in IT: Network+ and Security+, customer-service experience, stu
 - **Stretch**: about a year is required, a requirement may be met by education or certifications, or the title is a level II.
 - **Check requirements**: the posting text could not be read; open it before applying.
 
-## Local (10)
+## Local (11)
 
 _Within 30 miles of Kissimmee._
 
@@ -28,6 +28,7 @@ _Within 30 miles of Kissimmee._
 | 🆕 [APPLICATION TECHNICIAN I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&ccId=19000101_000003&jobId=30467041_1&lang=en_US&source=CC2) | ThreatLocker | Orlando, FL, US · 17 mi | Full-time | Beginner-friendly | Entry-level / no experience required · Mentions Security+/Network+; Shift work mentioned: 24/7 | Dec 7 |
 | [Field Service Support Engineer 2](https://jobs.smartrecruiters.com/Intuitive/744000165308269) | Intuitive Surgical | Orlando, FL, United States (Remote) · 17 mi | Not stated | Stretch | None required — 1 year preferred · Level II title; Shift work mentioned: second shift | Dec 4 |
 | [Technical Support Analyst I (Bilingual English / Spanish)](https://dejobs.org/maitland-fl/technical-support-analyst-i-bilingual-english-spanish/566ECFE8AA7640CE84A7D37C5AE541BC/job/) | ADP | Maitland, FL · 23 mi | Not stated | Beginner-friendly | No years of experience stated · Asks 1 year customer-service-type experience | Dec 3 |
+| 🆕 [Summer Internship - IT Technician](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-Orlando/Summer-Internship---IT-Technician_JR136863) | SeaWorld Parks & Entertainment | SeaWorld Orlando · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Nov 30 |
 | 🆕 [System Administrator](https://dejobs.org/orlando-fl/system-administrator/90941659097D416596272E8E70775404/job/) | V2X | Orlando, FL · 17 mi | Not stated | Stretch | 2 years required — education/certs may substitute | Nov 21 |
 | [Jr. IT Support Specialist](https://halma.wd3.myworkdayjobs.com/halma/job/Orlando/Jr-IT-Support-Specialist_JR26_001243) | Ocean Optics | Orlando · 17 mi | Not stated | Beginner-friendly | 0+ years — open to no experience | Nov 11 |
 | 🆕 [SECURITY ANALYST LV.1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&ccId=19000101_000003&jobId=48090870_1&lang=en_US&source=CC2) | ThreatLocker | Orlando, FL, US · 17 mi | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Oct 2 |

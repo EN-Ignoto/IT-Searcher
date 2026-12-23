@@ -128,7 +128,7 @@ def test_manual_links_are_complete():
 
 
 @pytest.mark.parametrize("title,verdict", [
-    ("IT Deployment Specialist", "keep"), ("IS Technician", "keep"),
+    ("IT Deployment Specialist", "keep"), ("IS Technician", "weak"),
     ("Specialist, IT Security", "keep"), ("IT Field Service Technician I", "keep"),
     ("Site Reliability Engineering Intern, Orlando, FL, Summer 2099", "keep"),
     ("SECURITY ANALYST LV.1", "weak"), ("Application Technician I", "weak"),
@@ -161,3 +161,19 @@ def test_a_degree_or_two_years_is_a_stretch_not_a_rejection():
     assert got["verdict"] == "keep" and got["fit"] == filters_it.FIT_STRETCH
     both = text.replace("field or minimum", "field and a minimum")
     assert filters_it.assess("System Administrator", both)["verdict"] == "reject"
+
+
+def test_the_no_degree_figure_applies_when_a_posting_lists_alternatives():
+    line = ("Requires a High School Diploma or equivalent and a minimum of 10 years of prior "
+            "relevant experience or 2 years post-Secondary/Associates Degree with a minimum of "
+            "6 years of prior related experience.")
+    duties = "\nYou will support Windows laptops, printers and the VPN for end users every day."
+    assert filters_it.assess("IT Support Technician", line + duties)["verdict"] == "reject"
+    easy = "High School Diploma and 1 year of help desk experience required." + duties * 2
+    assert filters_it.assess("IT Support Technician", easy)["fit"] == filters_it.FIT_STRETCH
+
+
+def test_quoted_evidence_is_never_cut_mid_word():
+    text = "Extraordinary training provided by colleagues. This is an entry level role. " * 4
+    quote = filters_it._excerpt(text, 100, 111)
+    assert set(quote.split()) <= set(text.split())

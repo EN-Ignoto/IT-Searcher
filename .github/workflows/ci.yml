@@ -42,7 +42,12 @@ jobs:
         run: actionlint
       - name: Tests (pytest)
         run: python -m pytest -q
-      - name: Verify committed artifacts match the store
+      # The stored roles were judged by the rules on main. Apply this branch's
+      # rules first, so a rule change is tested without committing data files
+      # that would conflict with the bot's next update.
+      - name: Render the store under this branch's rules
+        run: python run.py render
+      - name: Verify rendered artifacts match the store
         env:
           # CI validates artifact identity/arithmetic without making a code PR
           # expire merely because its last real fetch is more than 12h old.

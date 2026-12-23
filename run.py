@@ -41,6 +41,8 @@ def _render(store_data: dict, stats: dict):
 
 def cmd_render() -> None:
     store_data = store.load(paths.JOBS_PATH)
+    pipeline.close_out_of_scope(store_data)   # today's rules, as the next run applies them
+    store.save(paths.JOBS_PATH, store_data)
     stats = pipeline.restat(store_data, pipeline.load_stats())
     summary, feed_entries = _render(store_data, stats)
     print(f"Rendered from the existing store: {summary}, feed entries {feed_entries}")

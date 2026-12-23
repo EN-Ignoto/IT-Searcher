@@ -96,7 +96,7 @@ _ROLE_PATTERNS: list[tuple[str, re.Pattern]] = [
         r"installation\s+specialist|services?\s+(?:technician|specialist))|"
         r"it\s+(?:technician|tech|specialist|assistant|associate|analyst|coordinator|"
         r"administrator|admin|generalist|professional|deployment\s+(?:specialist|technician)|"
-        r"field\s+(?:service\s+)?(?:technician|support))|is\s+technician|"
+        r"field\s+(?:service\s+)?(?:technician|support))|"
         r"specialist,\s+it\s+security|it\s+security\s+specialist|it\s+(?:"
         r"services?\s+(?:technician|specialist|analyst|associate)|helpdesk|customer\s+support)|"
         r"field\s+support\s+technician|desktop\s+analyst|"
@@ -112,7 +112,7 @@ _WEAK_ROLE_RE = re.compile(
     r"technical\s+(?:specialist|analyst|associate)|"
     r"application\s+support|systems?\s+(?:analyst|specialist)|"
     r"operations\s+(?:technician|analyst)|technology\s+(?:analyst|coordinator)|"
-    r"application\s+technician|internet\s+services\s+specialist|"
+    r"application\s+technician|is\s+technician|internet\s+services\s+specialist|"
     # "Security Analyst" is IT at one employer and guards or investments at the next.
     r"security\s+analyst|threat\s+analyst)\b", _I)
 # Words that mark a "weak" title as some other trade's support job.
@@ -305,6 +305,11 @@ _YEARS_RE = re.compile(
     _NUM + r"\s*(?:\(\s*\d{1,2}\s*\)\s*)?(\+|plus|or\s+more)?\s*"
     r"(?:(?:-|–|—|to)\s*" + _NUM + r"\s*(?:\(\s*\d{1,2}\s*\)\s*)?\+?\s*)?"
     r"(years?|yrs?|months?)\b(?!\s+(?:old|of\s+age))", _I)
+# "High School Diploma and 10 years, or a Bachelor's and 2": without a degree,
+# the figure that applies is the one attached to the diploma.
+_NO_DEGREE_YEARS_RE = re.compile(
+    r"(?:\bhigh\s+school\b|\bged\b|\bin\s+lieu\s+of\s+a\s+degree\b)[^.;\n]{0,80}?"
+    + _NUM + r"\s*\+?\s*(?:(?:-|–|to)\s*\d+\s*)?years?\b", _I)
 _EXPERIENCE_WORD_RE = re.compile(r"\bexperienc\w*|\bbackground\s+in\b|\bworking\s+in\b", _I)
 
 _PREF_HDR_RE = re.compile(
@@ -484,6 +489,9 @@ def experience_findings(text: str) -> dict:
         if inline_pref and inline_req:
             is_pref = False
         low = min(amounts)
+        no_degree = _NO_DEGREE_YEARS_RE.search(segment)
+        if no_degree and _num(no_degree.group(1)) >= 3:
+            low = max(low, _num(no_degree.group(1)))
         if is_pref:
             preferred.append((low, snippet))
         elif _NOT_IT_EXPERIENCE_RE.search(segment) and not re.search(
@@ -493,6 +501,16 @@ def experience_findings(text: str) -> dict:
         else:
             required.append((low, substitutable, snippet))
     return {"required": required, "preferred": preferred, "non_it": non_it}
+
+
+def _excerpt(text: str, start: int, end: int, around: int = 60) -> str:
+    """The words around a match, on one line, never cut mid-word."""
+    left, right = max(0, start - around), min(len(text), end + around)
+    while 0 < left < start and not text[left - 1].isspace():
+        left += 1
+    while end < right < len(text) and not text[right].isspace():
+        right -= 1
+    return " ".join(text[left:right].split())
 
 
 def _fmt_years(years: float) -> str:
@@ -612,7 +630,7 @@ def assess(title: str, description: str | None, *, level: int | None = None,
                        evidence=snippet)
         elif explicit:
             out.update(experience="Entry-level / no experience required",
-                       evidence=text[max(0, explicit.start() - 60):explicit.end() + 60].strip())
+                       evidence=_excerpt(text, explicit.start(), explicit.end()))
         elif intern:
             out.update(experience="Internship — no experience requirement stated")
         else:

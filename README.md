@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 23, 2026 01:15 UTC · 51 open roles: 6 local, 9 nearby, 36 remote._
+_Data as of Dec 23, 2026 06:49 UTC · 52 open roles: 7 local, 9 nearby, 36 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -16,12 +16,13 @@ Someone starting in IT: Network+ and Security+, customer-service experience, stu
 - **Stretch**: about a year is required, a requirement may be met by education or certifications, or the title is a level II.
 - **Check requirements**: the posting text could not be read; open it before applying.
 
-## Local (6)
+## Local (7)
 
 _Within 30 miles of Kissimmee._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
+| 🆕 [Information Technology Intern](https://dejobs.org/orlando-fl/information-technology-intern/4808BD0437B2460D9FED958F3B2873F2/job/) | Travel + Leisure Co. | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 23 |
 | [Technical Support Engineer-Turbine Blades & Vanes](https://dejobs.org/orlando-fl/technical-support-engineer-turbine-blades-vanes/AF358665084144B1948D80DC4E3ABD61/job/) | Omterra | Orlando, FL · 17 mi | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Bachelor's degree listed | Dec 12 |
 | [Classified Cyber Security Intern- Orlando, FL](https://dejobs.org/orlando-fl/classified-cyber-security-intern-orlando-fl/CA122696C71342D0B0E805B8C2B2A5F3/job/) | Lockheed Martin | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 11 |
 | [Field Service Support Engineer 2](https://jobs.smartrecruiters.com/Intuitive/744000165308269) | Intuitive Surgical | Orlando, FL, United States (Remote) · 17 mi | Not stated | Stretch | None required — 1 year preferred · Level II title; Shift work mentioned: second shift | Dec 4 |
@@ -53,7 +54,7 @@ _Remote, and open to Florida residents._
 |---|---|---|---|---|---|---|
 | 🆕 [Analyst, Technical Support Engineering](https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Analyst--Technical-Support-Engineering_JR01840-1) | Merative | Remote – United States | Not stated | Beginner-friendly | None required — 1 year preferred | Dec 22 |
 | 🆕 [Service Provider Network Specialist - ITM](https://job-boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4559183009) | First Due | Remote - US Only | Full-time | Beginner-friendly | No years of experience stated | Dec 22 |
-| 🆕 [Product Support Specialist 1](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Remote---USA/Product-Support-Specialist-1_R5456) | Modernizing Medicine | Remote - USA | Not stated | Beginner-friendly | None required — 1 year preferred | Dec 18 |
+| [Product Support Specialist 1](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Remote---USA/Product-Support-Specialist-1_R5456) | Modernizing Medicine | Remote - USA | Not stated | Beginner-friendly | None required — 1 year preferred | Dec 18 |
 | [Copy of Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167965099) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Mentions Security+/Network+ | Dec 18 |
 | [Systems Administrator](https://jobs.smartrecruiters.com/JobsForHumanity/744000167903575) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some | Dec 18 |
 | [Technical Support Specialist](https://job-boards.greenhouse.io/higherlogic/jobs/8210964003) | Higher Logic | US-Remote | Not stated | Stretch | 2 years required — education/certs may substitute | Dec 18 |

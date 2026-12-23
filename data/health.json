@@ -30,8 +30,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/anything?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   "ashby:apiphany": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-22T23:46:29Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/apiphany?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   "ashby:atomicsemi": {
@@ -535,8 +535,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "greenhouse:adelphirealworld": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-22T23:46:29Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/adelphirealworld/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "greenhouse:alma": {
@@ -840,8 +840,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/omguk/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:omnicomhealth": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-22T23:46:29Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/omnicomhealth/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   "greenhouse:optirtc": {
@@ -1275,58 +1275,58 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/zushealth?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "neogov:casselberry": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-23T01:15:55Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:clermontfl": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-23T01:15:55Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:kissimmeefl": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-23T01:15:55Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:kua": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-23T01:15:55Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:maitland": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-23T01:15:55Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:ocoee": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-23T01:15:55Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:osceola": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-23T01:15:55Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:oviedo": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-23T01:15:55Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:seminolecountyfl": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-23T01:15:55Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:stcloud": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-23T01:15:55Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "ConnectTimeout: "
   },
   "neogov:winterpark": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-23T01:15:55Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-23T06:49:11Z",
     "last_error": "ConnectTimeout: "
   },
   "paradox:osceolaschools": {

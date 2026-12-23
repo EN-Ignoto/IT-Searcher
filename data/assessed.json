@@ -1,4 +1,100 @@
 {
+ "adp:threatlocker:30464906_1": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Full-time",
+   "evidence": "Minimum of 3 years of experience in Information Security.",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 17.1,
+   "notes": [],
+   "posted_at": "2026-09-01T00:00:00Z",
+   "posted_at_source": null,
+   "reason": "requires-3-years-experience",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-23T12:02:00Z",
+  "location": "Orlando, FL, US",
+  "seen": "2026-12-23",
+  "title": "THREAT ANALYST",
+  "v": 6
+ },
+ "adp:threatlocker:30467041_1": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Full-time",
+   "evidence": "ce will be provided. \n REQUIRED QUALIFICATIONS \n THIS IS AN ENTRY LEVEL ROLE . If you're computer savvy, interested in cybersecurit",
+   "experience": "Entry-level / no experience required",
+   "fit": "beginner",
+   "miles": 17.1,
+   "notes": [
+    "Mentions Security+/Network+",
+    "Shift work mentioned: 24/7"
+   ],
+   "posted_at": "2026-12-07T00:00:00Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Local",
+   "verdict": "keep"
+  },
+  "at": "2026-12-23T12:02:00Z",
+  "location": "Orlando, FL, US",
+  "seen": "2026-12-23",
+  "title": "APPLICATION TECHNICIAN I",
+  "v": 6
+ },
+ "adp:threatlocker:30467399_1": {
+  "a": {
+   "category": "IT Operations",
+   "employment": "Internship",
+   "evidence": "ce will be provided. \n REQUIRED QUALIFICATIONS \n THIS IS AN ENTRY LEVEL ROLE . If you're computer savvy, interested in cybersecurit",
+   "experience": "Entry-level / no experience required",
+   "fit": "beginner",
+   "miles": 17.1,
+   "notes": [
+    "Mentions Security+/Network+",
+    "Shift work mentioned: 24/7"
+   ],
+   "posted_at": "2026-09-01T00:00:00Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Local",
+   "verdict": "keep"
+  },
+  "at": "2026-12-23T12:02:00Z",
+  "location": "Orlando, FL, US",
+  "seen": "2026-12-23",
+  "title": "JR. CYBER HERO INTERN",
+  "v": 6
+ },
+ "adp:threatlocker:48090870_1": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "beginner",
+   "miles": 17.1,
+   "notes": [
+    "Mentions Security+/Network+"
+   ],
+   "posted_at": "2026-10-02T00:00:00Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Local",
+   "verdict": "keep"
+  },
+  "at": "2026-12-23T12:02:00Z",
+  "location": "Orlando, FL, US",
+  "seen": "2026-12-23",
+  "title": "SECURITY ANALYST LV.1",
+  "v": 6
+ },
  "ashby:agave:a263e45f-e86e-4c78-882e-a79da649e861": {
   "a": {
    "category": "IT Support / Technician",
@@ -4130,18 +4226,18 @@
    "fit": "beginner",
    "miles": 16.7,
    "notes": [],
-   "posted_at": "2026-10-14T05:24:13Z",
+   "posted_at": "2026-10-14T05:26:14Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Wholesale Payments Dedicated Support Specialist",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:016FE1A1EBEC4CBEAC540F951C29356B": {
   "a": {
@@ -4302,24 +4398,24 @@
  "nlx:kissimmee-fl:14689CE2CEDF420A858F690EA1551085": {
   "a": {
    "category": "IT Support / Technician",
-   "employment": "Not stated",
+   "employment": "Full-time",
    "evidence": "n both indoor and outdoor locations.\n+ Excellent written and oral communication skills.\n+ Active DoD Secret clearance. (U.S. Citizenship is required)\n+ Must be a resident of Orland",
    "experience": "",
    "fit": "beginner",
    "miles": 16.7,
    "notes": [],
-   "posted_at": "2026-12-09T06:55:20Z",
+   "posted_at": "2026-12-09T06:58:06Z",
    "posted_at_source": null,
    "reason": "active-clearance-required",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-09T12:04:12Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Field Service Technician",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:1BF8A4C751A5403B9CF04355D244A2C1": {
   "a": {
@@ -4352,18 +4448,18 @@
    "fit": "beginner",
    "miles": 38.8,
    "notes": [],
-   "posted_at": "2026-12-02T04:06:36Z",
+   "posted_at": "2026-12-02T04:06:46Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": true,
    "section": "Nearby",
    "verdict": "reject"
   },
-  "at": "2026-12-02T18:09:03Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Lakeland, FL",
   "seen": "2026-12-23",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:209929B0D251439F9B6FD89E1BE95D97": {
   "a": {
@@ -4391,25 +4487,26 @@
   "a": {
    "category": "IT Support / Technician",
    "employment": "Not stated",
-   "evidence": "In lieu of a degree, minimum of 8 years of prior related experience.",
-   "experience": "",
-   "fit": "beginner",
+   "evidence": "+ Requires a High School Diploma or equivalent and a minimum of 10 years of prior relevant experience or 2 years post-Secondary/Associates Degree with a minimum of 6 years of prior",
+   "experience": "2 years required — education/certs may substitute",
+   "fit": "stretch",
    "miles": 47.8,
    "notes": [
-    "Clearance must be obtainable"
+    "Clearance must be obtainable",
+    "Mentions Security+/Network+"
    ],
-   "posted_at": "2026-09-03T04:40:53Z",
+   "posted_at": "2026-09-03T04:41:42Z",
    "posted_at_source": null,
-   "reason": "requires-8-years-experience",
+   "reason": null,
    "remote": false,
    "section": "Nearby",
-   "verdict": "reject"
+   "verdict": "keep"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Melbourne, FL",
   "seen": "2026-12-23",
   "title": "Executive IT Support Technician",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:2281E44028434670A0FE728E2B3B4A71": {
   "a": {
@@ -4436,24 +4533,46 @@
  "nlx:kissimmee-fl:22A958B0450448A1B4364B3546C50936": {
   "a": {
    "category": "Network / NOC",
-   "employment": "Not stated",
+   "employment": "Full-time",
    "evidence": "ing, or related networking technologies.\n**CLEARANCE REQUIREMENTS:**\n+ U.S. Citizenship\n+ Current Public Trust\nIf you're looking for comfort, keep scrolling. At Leidos, we outthink",
    "experience": "",
    "fit": "beginner",
    "miles": 16.7,
    "notes": [],
-   "posted_at": "2026-11-20T06:24:32Z",
+   "posted_at": "2026-11-20T06:26:50Z",
    "posted_at_source": null,
    "reason": "active-clearance-required",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-11-20T07:00:28Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Network Engineer",
-  "v": 5
+  "v": 6
+ },
+ "nlx:kissimmee-fl:256713DD63174AC4A748AC844BF8A215": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "beginner",
+   "miles": 45.0,
+   "notes": [],
+   "posted_at": "2026-11-03T06:55:22Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Nearby",
+   "verdict": "keep"
+  },
+  "at": "2026-12-23T12:02:00Z",
+  "location": "Mulberry, FL",
+  "seen": "2026-12-23",
+  "title": "IS Technician",
+  "v": 6
  },
  "nlx:kissimmee-fl:25C70DA23C414382A084F8BA6497CD65": {
   "a": {
@@ -4508,18 +4627,18 @@
    "fit": "beginner",
    "miles": 16.7,
    "notes": [],
-   "posted_at": "2026-12-12T03:48:41Z",
+   "posted_at": "2026-12-12T03:50:24Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-12T09:25:20Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Wholesale Payments Dedicated Support Specialist",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:27CFDC85614A40F1926FB3B2B11118EF": {
   "a": {
@@ -4530,18 +4649,40 @@
    "fit": "beginner",
    "miles": 16.7,
    "notes": [],
-   "posted_at": "2026-09-25T04:07:49Z",
+   "posted_at": "2026-09-25T04:19:25Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "CEI Assistant Contract Support Specialist",
-  "v": 5
+  "v": 6
+ },
+ "nlx:kissimmee-fl:2B6B807A57764690BE0B0193B4C7E373": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 32.6,
+   "notes": [],
+   "posted_at": "2026-12-03T02:16:40Z",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": false,
+   "section": "Nearby",
+   "verdict": "reject"
+  },
+  "at": "2026-12-23T12:02:00Z",
+  "location": "Lake Mary, FL",
+  "seen": "2026-12-23",
+  "title": "Security Analyst",
+  "v": 6
  },
  "nlx:kissimmee-fl:300132B49AC046BAAAB825605CC6A30F": {
   "a": {
@@ -4608,6 +4749,28 @@
   "seen": "2026-12-01",
   "title": "Cybersecurity Analyst - ISSO - Orlando, Florida 1",
   "v": 5
+ },
+ "nlx:kissimmee-fl:352163BCBB83435EA3C88DA777A37BCC": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Temporary / contract",
+   "evidence": "1+ years of IT Support, Desktop Support, or PC Deployment experience.",
+   "experience": "1 year required",
+   "fit": "stretch",
+   "miles": 47.8,
+   "notes": [],
+   "posted_at": "2026-12-16T04:22:12Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Nearby",
+   "verdict": "keep"
+  },
+  "at": "2026-12-23T12:02:00Z",
+  "location": "Melbourne, FL",
+  "seen": "2026-12-23",
+  "title": "IT Deployment Specialist",
+  "v": 6
  },
  "nlx:kissimmee-fl:369D772C9F0F49BA9B2D49940F236C10": {
   "a": {
@@ -4728,18 +4891,18 @@
    "fit": "beginner",
    "miles": 16.7,
    "notes": [],
-   "posted_at": "2026-12-10T07:18:30Z",
+   "posted_at": "2026-12-10T07:18:46Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-10T08:13:20Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Full-Time Costuming Production Support Specialist, Walt Disney World",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:45560892642640C7AC2DD9E90F8A124C": {
   "a": {
@@ -4750,18 +4913,18 @@
    "fit": "beginner",
    "miles": 23.3,
    "notes": [],
-   "posted_at": "2026-11-18T06:12:43Z",
+   "posted_at": "2026-11-18T06:13:35Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-11-18T09:03:19Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Maitland, FL",
   "seen": "2026-12-23",
   "title": "Associate Client Service & Product Support Specialist - Agency Notices",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:45E9D281E4F44A78BF9C73C3A3D415B8": {
   "a": {
@@ -4823,11 +4986,11 @@
    "section": "Local",
    "verdict": "keep"
   },
-  "at": "2026-12-23T06:38:07Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Information Technology Intern",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:4C689862ABC84EC9B87E6D72678FAD8F": {
   "a": {
@@ -4904,18 +5067,18 @@
    "fit": "beginner",
    "miles": 16.7,
    "notes": [],
-   "posted_at": "2026-11-13T04:03:42Z",
+   "posted_at": "2026-11-13T04:04:15Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-11-13T06:27:11Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Wholesale Payments Dedicated Support Specialist",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:5391F111D4A44E6EAA523794EE6E1D41": {
   "a": {
@@ -4926,18 +5089,18 @@
    "fit": "beginner",
    "miles": 47.8,
    "notes": [],
-   "posted_at": "2026-12-10T07:26:06Z",
+   "posted_at": "2026-12-10T07:29:53Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": false,
    "section": "Nearby",
    "verdict": "reject"
   },
-  "at": "2026-12-10T08:13:20Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Melbourne, FL",
   "seen": "2026-12-23",
   "title": "Facilities Field Technician",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:553C486B55914816BD999B885D2CE197": {
   "a": {
@@ -4994,18 +5157,18 @@
    "notes": [
     "Asks 1 year customer-service-type experience"
    ],
-   "posted_at": "2026-12-03T04:36:07Z",
+   "posted_at": "2026-12-03T04:37:37Z",
    "posted_at_source": null,
    "reason": null,
    "remote": false,
    "section": "Local",
    "verdict": "keep"
   },
-  "at": "2026-12-03T08:21:53Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Maitland, FL",
   "seen": "2026-12-23",
   "title": "Technical Support Analyst I (Bilingual English / Spanish)",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:5B713C96FFEA4AA999C7F143B7BA15D1": {
   "a": {
@@ -5016,18 +5179,18 @@
    "fit": "beginner",
    "miles": 32.6,
    "notes": [],
-   "posted_at": "2026-11-03T06:22:46Z",
+   "posted_at": "2026-11-03T06:23:11Z",
    "posted_at_source": null,
    "reason": null,
    "remote": false,
    "section": "Nearby",
    "verdict": "keep"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Lake Mary, FL",
   "seen": "2026-12-23",
   "title": "Technology Support Contractor: 0-2 years (Entry) / Contract / Onsite",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:5C2EA8E233374930BFE70DC177C65B95": {
   "a": {
@@ -5060,18 +5223,18 @@
    "fit": "beginner",
    "miles": 10.6,
    "notes": [],
-   "posted_at": "2026-12-02T04:06:37Z",
+   "posted_at": "2026-12-02T04:06:46Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": true,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-02T18:09:03Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Lake Buena Vista, FL",
   "seen": "2026-12-23",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:60983CF860CB4643B01A08FACEBB0D46": {
   "a": {
@@ -5082,18 +5245,18 @@
    "fit": "beginner",
    "miles": 44.4,
    "notes": [],
-   "posted_at": "2026-12-02T04:06:38Z",
+   "posted_at": "2026-12-02T04:06:46Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": true,
    "section": "Nearby",
    "verdict": "reject"
   },
-  "at": "2026-12-02T18:09:03Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Merritt Island, FL",
   "seen": "2026-12-23",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:63769345ACA74E34A598FE4171C15D52": {
   "a": {
@@ -5150,18 +5313,18 @@
    "notes": [
     "Clearance must be obtainable"
    ],
-   "posted_at": "2026-10-27T02:01:22Z",
+   "posted_at": "2026-10-27T02:05:24Z",
    "posted_at_source": null,
    "reason": "requires-5-years-experience",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Network Engineer - E2",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:668454C68D824244A9EE9A7909AFD08D": {
   "a": {
@@ -5179,11 +5342,11 @@
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-18T05:57:52Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Network Analyst",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:66AF2C57CB52424AAD1CD455665A13C8": {
   "a": {
@@ -5201,11 +5364,11 @@
    "section": "Nearby",
    "verdict": "reject"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Titusville, FL",
   "seen": "2026-12-23",
   "title": "Field Technician",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:679AEE8141F64968ADC9E99814FB3450": {
   "a": {
@@ -5216,18 +5379,18 @@
    "fit": "beginner",
    "miles": 47.8,
    "notes": [],
-   "posted_at": "2026-10-10T04:05:31Z",
+   "posted_at": "2026-10-10T04:07:01Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": false,
    "section": "Nearby",
    "verdict": "reject"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Melbourne, FL",
   "seen": "2026-12-23",
   "title": "Access & Support Specialist II",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:6925AE191E7245C2AFF834232A57D1C2": {
   "a": {
@@ -5284,18 +5447,18 @@
    "fit": "beginner",
    "miles": 10.6,
    "notes": [],
-   "posted_at": "2026-12-10T07:18:30Z",
+   "posted_at": "2026-12-10T07:18:46Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-10T08:13:20Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Lake Buena Vista, FL",
   "seen": "2026-12-23",
   "title": "Full-Time Costuming Production Support Specialist, Walt Disney World",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:6B31FE97BA1046549B7F56D14A3BAFA7": {
   "a": {
@@ -5313,11 +5476,11 @@
    "section": "Nearby",
    "verdict": "reject"
   },
-  "at": "2026-12-11T15:52:24Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Sanford, FL",
   "seen": "2026-12-23",
   "title": "Customer Support Specialist",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:6C20E9F66111424E9F28E6738478B841": {
   "a": {
@@ -5335,11 +5498,11 @@
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-02T18:09:03Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Support Engineer 1",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:6D70E5C049FF4393B03B71151F32D8EA": {
   "a": {
@@ -5357,11 +5520,11 @@
    "section": "Nearby",
    "verdict": "reject"
   },
-  "at": "2026-12-15T14:29:05Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Lake Mary, FL",
   "seen": "2026-12-23",
   "title": "Technical Specialist-Mining",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:6EA04156FE2B4A549D5EFEA1D56ABC63": {
   "a": {
@@ -5401,11 +5564,11 @@
    "section": "Nearby",
    "verdict": "reject"
   },
-  "at": "2026-12-13T04:56:40Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Cocoa, FL",
   "seen": "2026-12-23",
   "title": "COMSEC Responsible Officer (CRO)/ Tier II Network Technician (Government)",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:735DB9ADB8904CC899989A1CF2A1D4CD": {
   "a": {
@@ -5495,6 +5658,28 @@
   "title": "Service Technician",
   "v": 5
  },
+ "nlx:kissimmee-fl:7613E6E1653C4CFBAEFBF7D830B31045": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "3-5 years of field experience in internet services support is required.",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 16.7,
+   "notes": [],
+   "posted_at": "2026-10-09T03:47:33Z",
+   "posted_at_source": null,
+   "reason": "requires-3-years-experience",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-23T12:02:00Z",
+  "location": "Orlando, FL",
+  "seen": "2026-12-23",
+  "title": "Internet Services Specialist - Hyatt Regency Orlando",
+  "v": 6
+ },
  "nlx:kissimmee-fl:76EB0C31315C42D6BF879B59424A1836": {
   "a": {
    "category": "IT Support / Technician",
@@ -5504,18 +5689,18 @@
    "fit": "beginner",
    "miles": 36.6,
    "notes": [],
-   "posted_at": "2026-12-02T04:06:38Z",
+   "posted_at": "2026-12-02T04:06:46Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": true,
    "section": "Nearby",
    "verdict": "reject"
   },
-  "at": "2026-12-02T18:09:03Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Howey In The Hills, FL",
   "seen": "2026-12-23",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:772DA1F2EA89416E9A6FEB0B8F440956": {
   "a": {
@@ -5548,18 +5733,18 @@
    "fit": "beginner",
    "miles": 16.7,
    "notes": [],
-   "posted_at": "2026-11-14T02:22:59Z",
+   "posted_at": "2026-11-14T02:24:30Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-11-14T07:06:08Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Wholesale Payments Client Support Specialist",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:77E8632CD52B481FBC33C13F2A2A0F54": {
   "a": {
@@ -5770,18 +5955,18 @@
    "fit": "beginner",
    "miles": 45.4,
    "notes": [],
-   "posted_at": "2026-12-02T04:06:40Z",
+   "posted_at": "2026-12-02T04:06:46Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": true,
    "section": "Nearby",
    "verdict": "reject"
   },
-  "at": "2026-12-02T18:09:03Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Leesburg, FL",
   "seen": "2026-12-23",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:8126A3F088A844168E94A0578DEFB625": {
   "a": {
@@ -5876,22 +6061,46 @@
    "category": "Systems / Infrastructure",
    "employment": "Not stated",
    "evidence": "+ Bachelors degree in the IT field or minimum of 2 years experience supporting enterprise information systems, site infrastructure, IT operations, or mission-support environments.",
-   "experience": "",
-   "fit": "beginner",
+   "experience": "2 years required — education/certs may substitute",
+   "fit": "stretch",
    "miles": 16.7,
    "notes": [],
-   "posted_at": "2026-11-21T03:52:40Z",
+   "posted_at": "2026-11-21T03:52:59Z",
    "posted_at_source": null,
-   "reason": "requires-2-years-experience",
+   "reason": null,
    "remote": false,
    "section": "Local",
-   "verdict": "reject"
+   "verdict": "keep"
   },
-  "at": "2026-11-22T07:22:52Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "System Administrator",
-  "v": 5
+  "v": 6
+ },
+ "nlx:kissimmee-fl:94125A94EB5246059C0D8828389198E8": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "In lieu of a degree, minimum of 8 years of prior related experience.",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 47.8,
+   "notes": [
+    "Clearance must be obtainable"
+   ],
+   "posted_at": "2026-12-05T04:01:15Z",
+   "posted_at_source": null,
+   "reason": "requires-8-years-experience",
+   "remote": false,
+   "section": "Nearby",
+   "verdict": "reject"
+  },
+  "at": "2026-12-23T12:02:00Z",
+  "location": "Melbourne, FL",
+  "seen": "2026-12-23",
+  "title": "Specialist, IT Security",
+  "v": 6
  },
  "nlx:kissimmee-fl:94A67BBB3B7A4E96BC74DA0B7C469272": {
   "a": {
@@ -6059,18 +6268,18 @@
    "fit": "beginner",
    "miles": 16.7,
    "notes": [],
-   "posted_at": "2026-12-12T03:49:02Z",
+   "posted_at": "2026-12-12T03:50:29Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-12T09:25:20Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Wholesale Payments Dedicated Support Specialist",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:A5F54BBB228E41C997986A706EBAB528": {
   "a": {
@@ -6103,18 +6312,18 @@
    "fit": "beginner",
    "miles": 16.7,
    "notes": [],
-   "posted_at": "2026-10-14T05:24:14Z",
+   "posted_at": "2026-10-14T05:26:18Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Wholesale Payments Dedicated Support Specialist",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:A7819913BC7F47C48A3BACCEB975BAEA": {
   "a": {
@@ -6169,18 +6378,40 @@
    "fit": "beginner",
    "miles": 26.3,
    "notes": [],
-   "posted_at": "2026-12-02T04:06:39Z",
+   "posted_at": "2026-12-02T04:06:46Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": true,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-02T18:09:03Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Winter Haven, FL",
   "seen": "2026-12-23",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
-  "v": 5
+  "v": 6
+ },
+ "nlx:kissimmee-fl:AB6ADEE94FD542A58FDC539507589570": {
+  "a": {
+   "category": "IT Operations",
+   "employment": "Internship",
+   "evidence": "",
+   "experience": "Internship — no experience requirement stated",
+   "fit": "beginner",
+   "miles": 10.6,
+   "notes": [],
+   "posted_at": "2026-12-19T03:28:47Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Local",
+   "verdict": "keep"
+  },
+  "at": "2026-12-23T12:02:00Z",
+  "location": "Lake Buena Vista, FL",
+  "seen": "2026-12-23",
+  "title": "Site Reliability Engineering Intern, Orlando, FL, Summer 2027",
+  "v": 6
  },
  "nlx:kissimmee-fl:AC631FAB33674EE09C541B3099744405": {
   "a": {
@@ -6289,11 +6520,11 @@
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-16T07:59:13Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Celebration, FL",
   "seen": "2026-12-23",
   "title": "Show Systems Specialist",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:B6E6017983B245F282E1535FE48543FC": {
   "a": {
@@ -6399,18 +6630,18 @@
     "No experience stated, but this title usually expects some",
     "Shift work mentioned: 24/7"
    ],
-   "posted_at": "2026-11-03T06:31:44Z",
+   "posted_at": "2026-11-03T06:32:21Z",
    "posted_at_source": null,
    "reason": null,
    "remote": false,
    "section": "Nearby",
    "verdict": "keep"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Melbourne, FL",
   "seen": "2026-12-23",
   "title": "Systems Administrator",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:BB957F3DBEA64D8291C7C2F87DE27610": {
   "a": {
@@ -6467,18 +6698,18 @@
    "fit": "beginner",
    "miles": 47.8,
    "notes": [],
-   "posted_at": "2026-12-15T02:37:59Z",
+   "posted_at": "2026-12-15T02:38:24Z",
    "posted_at_source": null,
    "reason": null,
    "remote": false,
    "section": "Nearby",
    "verdict": "keep"
   },
-  "at": "2026-12-15T14:29:05Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Melbourne, FL",
   "seen": "2026-12-23",
   "title": "Field Technician",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:C2482B5436F14932B153E19DEDC46BFE": {
   "a": {
@@ -6489,18 +6720,18 @@
    "fit": "beginner",
    "miles": 2.4,
    "notes": [],
-   "posted_at": "2026-11-18T06:33:36Z",
+   "posted_at": "2026-11-18T06:34:03Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": false,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-11-18T09:03:19Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Kissimmee, FL",
   "seen": "2026-12-23",
   "title": "Field Technician",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:C3013CB5A6E14F679E4FAFF543C9A9BA": {
   "a": {
@@ -6602,18 +6833,18 @@
    "fit": "beginner",
    "miles": 16.7,
    "notes": [],
-   "posted_at": "2026-12-11T02:54:23Z",
+   "posted_at": "2026-12-11T02:57:25Z",
    "posted_at_source": null,
    "reason": null,
    "remote": false,
    "section": "Local",
    "verdict": "keep"
   },
-  "at": "2026-12-11T15:52:24Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Classified Cyber Security Intern- Orlando, FL",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:CCBCA7C764794E808B2C0B278446B2D8": {
   "a": {
@@ -6876,18 +7107,18 @@
    "fit": "beginner",
    "miles": 40.5,
    "notes": [],
-   "posted_at": "2026-12-02T04:06:40Z",
+   "posted_at": "2026-12-02T04:06:47Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": true,
    "section": "Nearby",
    "verdict": "reject"
   },
-  "at": "2026-12-02T18:09:03Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Tavares, FL",
   "seen": "2026-12-23",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:E7870E6DA7F84A3F886D0148E71F9E53": {
   "a": {
@@ -6922,18 +7153,18 @@
    "fit": "beginner",
    "miles": 14.0,
    "notes": [],
-   "posted_at": "2026-11-25T06:13:12Z",
+   "posted_at": "2026-11-25T06:14:30Z",
    "posted_at_source": null,
    "reason": "not-it-role",
    "remote": true,
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-02T18:09:03Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Saint Cloud, FL",
   "seen": "2026-12-23",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:EA55476DA3414D75B953297E4E27EA3B": {
   "a": {
@@ -7019,11 +7250,11 @@
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "ACE Account Service Desk Specialist (Tier 2 - ASD)",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:ED0123B6C4E14F1795B7DA682F10FE12": {
   "a": {
@@ -7175,11 +7406,11 @@
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Network Operations Analyst",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:F44BF8996AF2428B9FE0799F65EAE78D": {
   "a": {
@@ -7263,11 +7494,11 @@
    "section": "Local",
    "verdict": "reject"
   },
-  "at": "2026-12-03T08:21:53Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Epic Client System Admin (ECSA) Consultant",
-  "v": 5
+  "v": 6
  },
  "nlx:kissimmee-fl:FE4182530ABD4FEAB6079422D3494CFF": {
   "a": {
@@ -7285,11 +7516,11 @@
    "section": "Nearby",
    "verdict": "reject"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T12:02:00Z",
   "location": "Sanford, FL",
   "seen": "2026-12-23",
   "title": "Field Technician",
-  "v": 5
+  "v": 6
  },
  "oracle:edix.fa.us2.oraclecloud.com:9000": {
   "a": {

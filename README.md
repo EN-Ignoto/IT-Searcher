@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 23, 2026 21:26 UTC · 54 open roles: 11 local, 9 nearby, 34 remote._
+_Data as of Dec 23, 2026 23:47 UTC · 55 open roles: 11 local, 10 nearby, 34 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -34,12 +34,13 @@ _Within 30 miles of Kissimmee._
 | 🆕 [SECURITY ANALYST LV.1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&ccId=19000101_000003&jobId=48090870_1&lang=en_US&source=CC2) | ThreatLocker | Orlando, FL, US · 17 mi | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Oct 2 |
 | 🆕 [JR. CYBER HERO INTERN](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&ccId=19000101_000003&jobId=30467399_1&lang=en_US&source=CC2) | ThreatLocker | Orlando, FL, US · 17 mi | Internship | Beginner-friendly | Entry-level / no experience required · Mentions Security+/Network+; Shift work mentioned: 24/7 | Sep 1 |
 
-## Nearby (9)
+## Nearby (10)
 
 _30 to 50 miles from Kissimmee._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
+| 🆕 [Associate, Production Services Application Support Analyst](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83614) | BNY | Lake Mary, FL, United States; Pittsburgh, PA, United States · 33 mi | Not stated | Beginner-friendly | No years of experience stated · Asks 4 years customer-service-type experience | Dec 23 |
 | 🆕 [IT Systems Administrator, Mission Systems](https://boards.greenhouse.io/spacex/jobs/8995496002?gh_jid=8995496002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 2 years required — education/certs may substitute · Shift work mentioned: on-call rotation | Dec 21 |
 | [IT Systems Administrator, Mission Systems - 3rd Shift](https://boards.greenhouse.io/spacex/jobs/8987349002?gh_jid=8987349002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 2 years required — education/certs may substitute · Shift work mentioned: 3rd shift | Dec 18 |
 | 🆕 [IT Deployment Specialist](https://dejobs.org/melbourne-fl/it-deployment-specialist/352163BCBB83435EA3C88DA777A37BCC/job/) | Insight Global | Melbourne, FL · 48 mi | Temporary / contract | Stretch | 1 year required | Dec 16 |
@@ -78,7 +79,7 @@ _Remote, and open to Florida residents._
 | [NOC Engineer](https://hardrockdigital.recruitee.com/o/noc-engineer-5) | Hard Rock Digital | United States, Florida, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Shift work mentioned: 2nd shifts | found Nov 12 |
 | [Service Desk Analyst I](https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Service-Desk-Analyst-I_R-188253-1) | Republic Services | Remote - USA | Not stated | Beginner-friendly | None required — 1 year preferred | Nov 10 |
 | [Associate Systems Administrator - Supply Chain Rapid Response Team](https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/Associate-Systems-Administrator---Supply-Chain-Rapid-Response-Team_R-141717-1) | Ferguson | Remote | Not stated | Stretch | 1 year required · Mentions Security+/Network+; Remote region not stated | Nov 10 |
-| [Technical Support Technician - Tech Apps](https://cpsi.wd1.myworkdayjobs.com/CPSI/job/Remote---US/Technical-Support-Technican---Tech-Apps_JR102541) | TruBridge | Remote - US | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Nov 10 |
+| [Technical Support Technician - Tech Apps](https://cpsi.wd1.myworkdayjobs.com/CPSI/job/Remote---US/Technical-Support-Technican---Tech-Apps_JR102541) | TruBridge | Remote - US | Not stated | Check requirements | Posting text unavailable — check requirements | Nov 10 |
 | [Technical Support Representative - Remote](https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Technical-Support-Representative--US-_3100) | BigCommerce | United States - Remote | Not stated | Beginner-friendly | No years of experience stated | Nov 9 |
 | [Diagnostics Technical Support Representative](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/US-Remote/Diagnostics-Technical-Support-Representative_JR00021901) | Zoetis | US Remote | Not stated | Beginner-friendly | None required — 3 years preferred | Nov 6 |
 | [Cloud Systems Administrator](https://job-boards.greenhouse.io/oneimaging/jobs/4484490009) | OneImaging | Remote | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Remote region not stated | Nov 7 |

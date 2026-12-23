@@ -7899,6 +7899,30 @@
   "title": "Fraud Support Analyst",
   "v": 6
  },
+ "oracle:eofe.fa.us2.oraclecloud.com:83614": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "beginner",
+   "miles": 32.7,
+   "notes": [
+    "Asks 4 years customer-service-type experience"
+   ],
+   "posted_at": "2026-12-23",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Nearby",
+   "verdict": "keep"
+  },
+  "at": "2026-12-23T23:33:22Z",
+  "location": "Lake Mary, FL, United States; Pittsburgh, PA, United States",
+  "seen": "2026-12-23",
+  "title": "Associate, Production Services Application Support Analyst",
+  "v": 6
+ },
  "oracle:fa-eqpz-saasfaprod1.fa.ocs.oraclecloud.com:2564": {
   "a": {
    "category": "Systems / Infrastructure",
@@ -9101,18 +9125,18 @@
    "fit": "beginner",
    "miles": null,
    "notes": [],
-   "posted_at": "2026-11-09T00:00:00Z",
+   "posted_at": "2026-12-11T00:00:00Z",
    "posted_at_source": "date_only",
    "reason": null,
    "remote": true,
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T23:33:22Z",
   "location": "United States - Remote",
-  "seen": "2026-12-22",
+  "seen": "2026-12-23",
   "title": "Technical Support Representative - Remote",
-  "v": 5
+  "v": 6
  },
  "workday:bluescopenac:/job/OH-Remote/Information-Security-Analyst--App-Security---AI-Security-_REQ-3166": {
   "a": {
@@ -9299,24 +9323,22 @@
    "category": "IT Support / Technician",
    "employment": "Not stated",
    "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "beginner",
+   "experience": "Posting text unavailable — check requirements",
+   "fit": "unverified",
    "miles": null,
-   "notes": [
-    "Mentions Security+/Network+"
-   ],
-   "posted_at": "2026-11-10T00:00:00Z",
-   "posted_at_source": "date_only",
+   "notes": [],
+   "posted_at": null,
+   "posted_at_source": null,
    "reason": null,
    "remote": true,
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-11-12T09:27:36Z",
+  "at": "2026-12-23T23:33:22Z",
   "location": "Remote - US",
-  "seen": "2026-12-14",
+  "seen": "2026-12-23",
   "title": "Technical Support Technician - Tech Apps",
-  "v": 5
+  "v": 6
  },
  "workday:evercommerce:/job/Orlando-Florida/EverPro---Systems-Administrator--Orlando--Florida-_R-106554-1": {
   "a": {

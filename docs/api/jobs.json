@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T21:26:00Z",
- "data_as_of": "2026-12-23T21:26:00Z",
- "rendered_at": "2026-12-23T21:26:00Z",
+ "generated_at": "2026-12-23T23:47:36Z",
+ "data_as_of": "2026-12-23T23:47:36Z",
+ "rendered_at": "2026-12-23T23:47:37Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 54,
+ "count": 55,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:4808BD0437B2460D9FED958F3B2873F2",
@@ -249,6 +249,29 @@
    "first_seen_at": "2026-12-23T12:32:52Z",
    "salary": null,
    "source": "adp"
+  },
+  {
+   "id": "oracle:eofe.fa.us2.oraclecloud.com:83614",
+   "section": "Nearby",
+   "miles": 32.7,
+   "remote": false,
+   "title": "Associate, Production Services Application Support Analyst",
+   "company": "BNY",
+   "location": "Lake Mary, FL, United States; Pittsburgh, PA, United States",
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "fit": "beginner",
+   "experience": "No years of experience stated",
+   "evidence": "",
+   "notes": [
+    "Asks 4 years customer-service-type experience"
+   ],
+   "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83614",
+   "posted_at": "2026-12-23",
+   "posted_at_source": "date_only",
+   "first_seen_at": "2026-12-23T23:47:36Z",
+   "salary": null,
+   "source": "oracle"
   },
   {
    "id": "greenhouse:spacex:8995496002",
@@ -953,12 +976,10 @@
    "location": "Remote - US",
    "category": "IT Support / Technician",
    "employment": "Not stated",
-   "fit": "beginner",
-   "experience": "No years of experience stated",
+   "fit": "unverified",
+   "experience": "Posting text unavailable — check requirements",
    "evidence": "",
-   "notes": [
-    "Mentions Security+/Network+"
-   ],
+   "notes": [],
    "url": "https://cpsi.wd1.myworkdayjobs.com/CPSI/job/Remote---US/Technical-Support-Technican---Tech-Apps_JR102541",
    "posted_at": "2026-11-10T00:00:00Z",
    "posted_at_source": "date_only",

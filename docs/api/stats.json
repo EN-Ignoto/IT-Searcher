@@ -1,42 +1,55 @@
 {
- "generated_at": "2026-12-23T07:48:03Z",
- "fetched_at": "2026-12-23T07:48:03Z",
+ "generated_at": "2026-12-23T12:32:52Z",
+ "fetched_at": "2026-12-23T12:32:52Z",
  "scope": "local",
- "duration_seconds": 58.6,
- "boards_total": 15,
+ "duration_seconds": 68.0,
+ "boards_total": 19,
  "boards_by_source": {
   "nlx": 1,
-  "neogov": 11,
+  "neogov": 12,
   "peopleadmin": 1,
-  "workday": 2
+  "workday": 3,
+  "adp": 1,
+  "pageup": 1
  },
  "quarantined": 0,
- "fetched_ok": 13,
+ "fetched_ok": 17,
  "fetch_errors": 2,
  "errors_by_source": {
   "workday": 2
  },
- "fetch_success_rate": 0.867,
- "snapshots_complete": 13,
+ "fetch_success_rate": 0.895,
+ "snapshots_complete": 17,
  "snapshots_partial": 0,
- "jobs_seen": 716,
- "roles_matched": 8,
+ "jobs_seen": 975,
+ "roles_matched": 12,
  "dropped_by_reason": {
   "active-clearance-required": 3,
-  "not-it-role": 669,
-  "requires-10-years-experience": 1,
-  "requires-2-years-experience": 4,
-  "requires-3-years-experience": 1,
+  "not-it-role": 923,
+  "requires-10-years-experience": 2,
+  "requires-2-years-experience": 2,
+  "requires-3-years-experience": 3,
   "requires-5-years-experience": 3,
   "requires-8-years-experience": 1,
   "senior-title": 21,
   "stale-posting": 5
  },
- "detail_fetches": 0,
+ "detail_fetches": 4,
  "closed_by_posting_check": 0,
  "purged_this_run": 0,
- "new_this_run": 0,
+ "new_this_run": 6,
  "local_sources": [
+  {
+   "key": "adp:threatlocker",
+   "name": "ThreatLocker",
+   "ats": "adp",
+   "jobs": 43,
+   "kept": 3,
+   "complete": true,
+   "error": null,
+   "partial_reason": null,
+   "partial_detail": null
+  },
   {
    "key": "neogov:casselberry",
    "name": "City of Casselberry",
@@ -75,6 +88,17 @@
    "name": "Kissimmee Utility Authority",
    "ats": "neogov",
    "jobs": 2,
+   "kept": 0,
+   "complete": true,
+   "error": null,
+   "partial_reason": null,
+   "partial_detail": null
+  },
+  {
+   "key": "neogov:lakelandfl",
+   "name": "City of Lakeland",
+   "ats": "neogov",
+   "jobs": 13,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -162,8 +186,19 @@
    "key": "nlx:kissimmee-fl",
    "name": "NLx / DEJobs (50 mi of Kissimmee)",
    "ats": "nlx",
-   "jobs": 636,
-   "kept": 8,
+   "jobs": 688,
+   "kept": 9,
+   "complete": true,
+   "error": null,
+   "partial_reason": null,
+   "partial_detail": null
+  },
+  {
+   "key": "pageup:851",
+   "name": "Universal Orlando Resort",
+   "ats": "pageup",
+   "jobs": 109,
+   "kept": 0,
    "complete": true,
    "error": null,
    "partial_reason": null,
@@ -184,10 +219,21 @@
    "key": "workday:cityoforlando:cityoforlandocareers",
    "name": "City of Orlando",
    "ats": "workday",
+   "jobs": 42,
+   "kept": 0,
+   "complete": true,
+   "error": null,
+   "partial_reason": null,
+   "partial_detail": null
+  },
+  {
+   "key": "workday:seaworldentertainment:sea",
+   "name": "SeaWorld Parks & Entertainment",
+   "ats": "workday",
    "jobs": 0,
    "kept": 0,
    "complete": false,
-   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cityoforlando.wd5.myworkdayjobs.com/wday/cxs/cityoforlando/CityofOrlandoCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://seaworldentertainment.wd1.myworkdayjobs.com/wday/cxs/seaworldentertainment/SEA/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "partial_reason": null,
    "partial_detail": null
   },
@@ -203,45 +249,46 @@
    "partial_detail": null
   }
  ],
- "local_sources_ok": 13,
- "local_sources_total": 15,
- "open_total": 52,
+ "local_sources_ok": 17,
+ "local_sources_total": 19,
+ "open_total": 53,
  "open_by_section": {
-  "Remote": 36,
+  "Remote": 33,
   "Nearby": 9,
-  "Local": 7
+  "Local": 11
  },
  "open_by_fit": {
-  "beginner": 28,
-  "stretch": 21,
-  "unverified": 3
+  "beginner": 31,
+  "stretch": 20,
+  "unverified": 2
  },
  "open_by_category": {
   "IT Support / Technician": 30,
-  "IT Operations": 3,
+  "IT Operations": 5,
   "Network / NOC": 4,
-  "Systems / Infrastructure": 9,
   "Security (entry)": 3,
+  "Systems / Infrastructure": 8,
   "Technical Support (customer-facing)": 2,
   "Help Desk / Service Desk": 1
  },
  "open_by_employment": {
   "Temporary / contract": 4,
-  "Not stated": 43,
-  "Full-time": 1,
-  "Internship": 4
+  "Not stated": 41,
+  "Full-time": 2,
+  "Internship": 6
  },
  "open_by_source": {
-  "ashby": 8,
-  "greenhouse": 15,
-  "nlx": 8,
+  "ashby": 7,
+  "greenhouse": 13,
+  "nlx": 10,
   "recruitee": 1,
-  "rippling": 3,
+  "rippling": 2,
   "smartrecruiters": 3,
   "workable": 1,
-  "workday": 13
+  "workday": 13,
+  "adp": 3
  },
- "posted_date_coverage": 0.942,
+ "posted_date_coverage": 0.962,
  "last_full": {
   "fetched_at": "2026-12-23T06:49:11Z",
   "duration_seconds": 664.5,
@@ -275,5 +322,5 @@
   "workable": "2026-11-26T12:46:42Z"
  },
  "quarantined_by_source": {},
- "rendered_at": "2026-12-23T07:48:03Z"
+ "rendered_at": "2026-12-23T12:32:52Z"
 }

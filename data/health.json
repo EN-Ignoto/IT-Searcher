@@ -210,8 +210,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/iacollaborative?includeCompensation=true'\nFor more information check: https://developer.mozilla.org"
   },
   "ashby:icon": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-24T21:37:28Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-24T23:28:06Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/icon?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
   "ashby:inspiration-commerce-group": {

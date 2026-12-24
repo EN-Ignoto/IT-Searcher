@@ -1,61 +1,41 @@
 {
- "generated_at": "2026-12-24T07:01:02Z",
- "fetched_at": "2026-12-24T07:01:02Z",
- "scope": "full",
- "duration_seconds": 692.7,
- "boards_total": 4037,
+ "generated_at": "2026-12-24T08:44:12Z",
+ "fetched_at": "2026-12-24T08:44:12Z",
+ "scope": "local",
+ "duration_seconds": 87.5,
+ "boards_total": 19,
  "boards_by_source": {
-  "workday": 283,
   "nlx": 1,
   "neogov": 12,
   "peopleadmin": 1,
+  "workday": 3,
   "adp": 1,
-  "pageup": 1,
-  "greenhouse": 1268,
-  "lever": 466,
-  "ashby": 989,
-  "recruitee": 10,
-  "smartrecruiters": 328,
-  "rippling": 212,
-  "workable": 275,
-  "oracle": 165,
-  "amazon": 1,
-  "breezy": 23,
-  "eightfold": 1
+  "pageup": 1
  },
- "quarantined": 258,
- "fetched_ok": 3333,
- "fetch_errors": 446,
+ "quarantined": 0,
+ "fetched_ok": 17,
+ "fetch_errors": 2,
  "errors_by_source": {
-  "workday": 249,
-  "ashby": 4,
-  "lever": 1,
-  "greenhouse": 3,
-  "workable": 187,
-  "oracle": 2
+  "workday": 2
  },
- "fetch_success_rate": 0.882,
- "snapshots_complete": 3181,
- "snapshots_partial": 152,
- "jobs_seen": 204916,
- "roles_matched": 40,
+ "fetch_success_rate": 0.895,
+ "snapshots_complete": 17,
+ "snapshots_partial": 0,
+ "jobs_seen": 998,
+ "roles_matched": 12,
  "dropped_by_reason": {
-  "active-clearance-required": 29,
-  "not-it-role": 198101,
-  "outside-area": 5297,
+  "active-clearance-required": 2,
+  "not-it-role": 947,
   "requires-10-years-experience": 2,
-  "requires-2-years-experience": 8,
-  "requires-3-years-experience": 14,
-  "requires-4-years-experience": 2,
-  "requires-5-years-experience": 11,
-  "requires-7-years-experience": 1,
+  "requires-2-years-experience": 2,
+  "requires-3-years-experience": 2,
+  "requires-5-years-experience": 3,
   "requires-8-years-experience": 2,
-  "senior-title": 1366,
-  "stale-posting": 38,
-  "unconfirmed-it-role": 5
+  "senior-title": 21,
+  "stale-posting": 5
  },
  "detail_fetches": 0,
- "closed_by_posting_check": 1,
+ "closed_by_posting_check": 0,
  "purged_this_run": 0,
  "new_this_run": 0,
  "local_sources": [
@@ -118,7 +98,7 @@
    "key": "neogov:lakelandfl",
    "name": "City of Lakeland",
    "ats": "neogov",
-   "jobs": 19,
+   "jobs": 13,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -239,10 +219,10 @@
    "key": "workday:cityoforlando:cityoforlandocareers",
    "name": "City of Orlando",
    "ats": "workday",
-   "jobs": 41,
+   "jobs": 0,
    "kept": 0,
-   "complete": true,
-   "error": null,
+   "complete": false,
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cityoforlando.wd5.myworkdayjobs.com/wday/cxs/cityoforlando/CityofOrlandoCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "partial_reason": null,
    "partial_detail": null
   },
@@ -250,11 +230,11 @@
    "key": "workday:seaworldentertainment:sea",
    "name": "SeaWorld Parks & Entertainment",
    "ats": "workday",
-   "jobs": 138,
-   "kept": 1,
+   "jobs": 0,
+   "kept": 0,
    "complete": false,
-   "error": null,
-   "partial_reason": "result-cap",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://seaworldentertainment.wd1.myworkdayjobs.com/wday/cxs/seaworldentertainment/SEA/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "partial_reason": null,
    "partial_detail": null
   },
   {
@@ -269,7 +249,7 @@
    "partial_detail": null
   }
  ],
- "local_sources_ok": 19,
+ "local_sources_ok": 17,
  "local_sources_total": 19,
  "open_total": 54,
  "open_by_section": {
@@ -328,10 +308,7 @@
    "oracle": 2
   }
  },
- "provider_outages": {
-  "workday": 0.889,
-  "workable": 0.68
- },
+ "provider_outages": {},
  "workday_cursor": 766,
  "provider_last_ok": {
   "greenhouse": "2026-12-24T07:01:02Z",
@@ -346,12 +323,6 @@
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
- "quarantined_by_source": {
-  "greenhouse": 93,
-  "recruitee": 2,
-  "lever": 54,
-  "ashby": 100,
-  "rippling": 9
- },
- "rendered_at": "2026-12-24T07:01:02Z"
+ "quarantined_by_source": {},
+ "rendered_at": "2026-12-24T08:44:12Z"
 }

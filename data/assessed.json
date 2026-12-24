@@ -9811,11 +9811,11 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-22T23:36:08Z",
+  "at": "2026-12-24T21:26:53Z",
   "location": "Remote – United States",
-  "seen": "2026-12-22",
+  "seen": "2026-12-24",
   "title": "Analyst, Technical Support Engineering",
-  "v": 5
+  "v": 6
  },
  "workday:merative:/job/Remote--United-States/Technical-Support-Engineer--Healthcare_JR01756": {
   "a": {
@@ -9859,11 +9859,11 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-13T01:30:31Z",
+  "at": "2026-12-24T21:26:53Z",
   "location": "Remote – United States",
-  "seen": "2026-12-22",
+  "seen": "2026-12-24",
   "title": "Technical Support Engineer I",
-  "v": 5
+  "v": 6
  },
  "workday:modmed:/job/Remote---USA/Product-Support-Specialist-1_R5073": {
   "a": {

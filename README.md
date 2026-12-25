@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 24, 2026 23:28 UTC · 54 open roles: 10 local, 10 nearby, 34 remote._
+_Data as of Dec 25, 2026 01:43 UTC · 54 open roles: 10 local, 10 nearby, 34 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -40,7 +40,7 @@ _30 to 50 miles from Kissimmee._
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
 | 🆕 [Associate, Production Services Application Support Analyst](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83614) | BNY | Lake Mary, FL, United States; Pittsburgh, PA, United States · 33 mi | Not stated | Beginner-friendly | No years of experience stated · Asks 4 years customer-service-type experience | Dec 23 |
-| 🆕 [IT Systems Administrator, Mission Systems](https://boards.greenhouse.io/spacex/jobs/8995496002?gh_jid=8995496002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 2 years required — education/certs may substitute · Shift work mentioned: on-call rotation | Dec 21 |
+| [IT Systems Administrator, Mission Systems](https://boards.greenhouse.io/spacex/jobs/8995496002?gh_jid=8995496002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 2 years required — education/certs may substitute · Shift work mentioned: on-call rotation | Dec 21 |
 | [IT Systems Administrator, Mission Systems - 3rd Shift](https://boards.greenhouse.io/spacex/jobs/8987349002?gh_jid=8987349002) | SpaceX | Cape Canaveral, FL · 49 mi | Not stated | Stretch | 2 years required — education/certs may substitute · Shift work mentioned: 3rd shift | Dec 18 |
 | 🆕 [IT Deployment Specialist](https://dejobs.org/melbourne-fl/it-deployment-specialist/352163BCBB83435EA3C88DA777A37BCC/job/) | Insight Global | Melbourne, FL · 48 mi | Temporary / contract | Stretch | 1 year required | Dec 16 |
 | [Field Technician](https://dejobs.org/melbourne-fl/field-technician/C163EC84B9F64C77A571878426382D79/job/) | TEKsystems | Melbourne, FL · 48 mi | Temporary / contract | Beginner-friendly | No years of experience stated | Dec 15 |

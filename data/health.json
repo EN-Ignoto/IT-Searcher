@@ -1299,66 +1299,6 @@
     "last_attempt_at": "2026-12-26T01:52:15Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/zushealth?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
-  "neogov:casselberry": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-26T06:59:46Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:clermontfl": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-26T06:59:46Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:kissimmeefl": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-26T06:59:46Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:kua": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-26T06:59:46Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:lakelandfl": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-26T06:59:46Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:maitland": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-26T06:59:46Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:ocoee": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-26T06:59:46Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:osceola": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-26T06:59:46Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:oviedo": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-26T06:59:46Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:seminolecountyfl": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-26T06:59:46Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:stcloud": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-26T06:59:46Z",
-    "last_error": "ConnectTimeout: "
-  },
-  "neogov:winterpark": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-26T06:59:46Z",
-    "last_error": "ConnectTimeout: "
-  },
   "oracle:ehtc.fa.ca2.oraclecloud.com:cx_1": {
     "consecutive_failures": 1,
     "last_attempt_at": "2026-12-26T06:59:46Z",
@@ -1464,6 +1404,11 @@
     "last_attempt_at": "2026-11-25T22:36:44Z",
     "last_error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://amplify.wd1.myworkdayjobs.com/wday/cxs/amplify/Amplify_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
+  "workday:cityoforlando:cityoforlandocareers": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-26T08:32:01Z",
+    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
   "workday:cmu:cmu": {
     "consecutive_failures": 36,
     "last_attempt_at": "2026-11-25T22:36:44Z",
@@ -1503,6 +1448,16 @@
     "consecutive_failures": 9,
     "last_attempt_at": "2026-11-25T22:36:44Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://ryan.wd1.myworkdayjobs.com/wday/cxs/ryan/Students-Graduates/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
+  },
+  "workday:seaworldentertainment:sea": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-26T08:32:01Z",
+    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "workday:ucf:careers": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-26T08:32:01Z",
+    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "workday:usicinc:usiccareers": {
     "consecutive_failures": 24,

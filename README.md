@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 26, 2026 01:52 UTC · 54 open roles: 10 local, 10 nearby, 34 remote._
+_Data as of Dec 26, 2026 06:59 UTC · 54 open roles: 10 local, 10 nearby, 34 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -22,7 +22,7 @@ _Within 30 miles of Kissimmee._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
-| 🆕 [Information Technology Intern](https://dejobs.org/orlando-fl/information-technology-intern/4808BD0437B2460D9FED958F3B2873F2/job/) | Travel + Leisure Co. | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 23 |
+| [Information Technology Intern](https://dejobs.org/orlando-fl/information-technology-intern/4808BD0437B2460D9FED958F3B2873F2/job/) | Travel + Leisure Co. | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 23 |
 | 🆕 [Site Reliability Engineering Intern, Orlando, FL, Summer 2027](https://dejobs.org/lake-buena-vista-fl/site-reliability-engineering-intern-orlando-fl-summer-2027/AB6ADEE94FD542A58FDC539507589570/job/) | The Walt Disney Company | Lake Buena Vista, FL · 11 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 19 |
 | [Classified Cyber Security Intern- Orlando, FL](https://dejobs.org/orlando-fl/classified-cyber-security-intern-orlando-fl/CA122696C71342D0B0E805B8C2B2A5F3/job/) | Lockheed Martin | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 11 |
 | 🆕 [APPLICATION TECHNICIAN I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&ccId=19000101_000003&jobId=30467041_1&lang=en_US&source=CC2) | ThreatLocker | Orlando, FL, US · 17 mi | Full-time | Beginner-friendly | Entry-level / no experience required · Mentions Security+/Network+; Shift work mentioned: 24/7 | Dec 7 |
@@ -78,7 +78,7 @@ _Remote, and open to Florida residents._
 | [NOC Engineer](https://hardrockdigital.recruitee.com/o/noc-engineer-5) | Hard Rock Digital | United States, Florida, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Shift work mentioned: 2nd shifts | found Nov 12 |
 | [Service Desk Analyst I](https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Service-Desk-Analyst-I_R-188253-1) | Republic Services | Remote - USA | Not stated | Beginner-friendly | None required — 1 year preferred | Nov 10 |
 | [Associate Systems Administrator - Supply Chain Rapid Response Team](https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/Associate-Systems-Administrator---Supply-Chain-Rapid-Response-Team_R-141717-1) | Ferguson | Remote | Not stated | Stretch | 1 year required · Mentions Security+/Network+; Remote region not stated | Nov 10 |
-| [Technical Support Technician - Tech Apps](https://cpsi.wd1.myworkdayjobs.com/CPSI/job/Remote---US/Technical-Support-Technican---Tech-Apps_JR102541) | TruBridge | Remote - US | Not stated | Check requirements | Posting text unavailable — check requirements | Nov 10 |
+| [Technical Support Technician - Tech Apps](https://cpsi.wd1.myworkdayjobs.com/CPSI/job/Remote---US/Technical-Support-Technican---Tech-Apps_JR102541) | TruBridge | Remote - US | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Nov 10 |
 | [Technical Support Representative - Remote](https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Technical-Support-Representative--US-_3100) | BigCommerce | United States - Remote | Not stated | Beginner-friendly | No years of experience stated | Nov 9 |
 | [Diagnostics Technical Support Representative](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/US-Remote/Diagnostics-Technical-Support-Representative_JR00021901) | Zoetis | US Remote | Not stated | Beginner-friendly | None required — 3 years preferred | Nov 6 |
 | [Cloud Systems Administrator](https://job-boards.greenhouse.io/oneimaging/jobs/4484490009) | OneImaging | Remote | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Remote region not stated | Nov 7 |

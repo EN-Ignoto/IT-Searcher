@@ -9347,20 +9347,22 @@
    "category": "IT Support / Technician",
    "employment": "Not stated",
    "evidence": "",
-   "experience": "Posting text unavailable — check requirements",
-   "fit": "unverified",
+   "experience": "No years of experience stated",
+   "fit": "beginner",
    "miles": null,
-   "notes": [],
-   "posted_at": null,
-   "posted_at_source": null,
+   "notes": [
+    "Mentions Security+/Network+"
+   ],
+   "posted_at": "2026-11-10T00:00:00Z",
+   "posted_at_source": "date_only",
    "reason": null,
    "remote": true,
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-23T23:33:22Z",
+  "at": "2026-12-26T06:47:38Z",
   "location": "Remote - US",
-  "seen": "2026-12-23",
+  "seen": "2026-12-26",
   "title": "Technical Support Technician - Tech Apps",
   "v": 6
  },
@@ -10235,7 +10237,7 @@
   },
   "at": "2026-12-23T15:42:08Z",
   "location": "SeaWorld Orlando",
-  "seen": "2026-12-24",
+  "seen": "2026-12-26",
   "title": "Summer Internship - IT Technician",
   "v": 6
  },

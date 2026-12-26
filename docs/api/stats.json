@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T15:13:35Z",
- "fetched_at": "2026-12-26T15:13:35Z",
+ "generated_at": "2026-12-26T19:39:52Z",
+ "fetched_at": "2026-12-26T19:39:52Z",
  "scope": "local",
- "duration_seconds": 52.6,
+ "duration_seconds": 53.2,
  "boards_total": 19,
  "boards_by_source": {
   "nlx": 1,
@@ -13,19 +13,19 @@
   "pageup": 1
  },
  "quarantined": 0,
- "fetched_ok": 16,
- "fetch_errors": 3,
+ "fetched_ok": 17,
+ "fetch_errors": 2,
  "errors_by_source": {
-  "workday": 3
+  "workday": 2
  },
- "fetch_success_rate": 0.842,
- "snapshots_complete": 16,
+ "fetch_success_rate": 0.895,
+ "snapshots_complete": 17,
  "snapshots_partial": 0,
- "jobs_seen": 941,
+ "jobs_seen": 977,
  "roles_matched": 12,
  "dropped_by_reason": {
   "active-clearance-required": 2,
-  "not-it-role": 890,
+  "not-it-role": 926,
   "requires-10-years-experience": 2,
   "requires-2-years-experience": 2,
   "requires-3-years-experience": 2,
@@ -131,7 +131,7 @@
    "key": "neogov:osceola",
    "name": "Osceola County",
    "ats": "neogov",
-   "jobs": 17,
+   "jobs": 10,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -186,7 +186,7 @@
    "key": "nlx:kissimmee-fl",
    "name": "NLx / DEJobs (50 mi of Kissimmee)",
    "ats": "nlx",
-   "jobs": 691,
+   "jobs": 693,
    "kept": 9,
    "complete": true,
    "error": null,
@@ -219,10 +219,10 @@
    "key": "workday:cityoforlando:cityoforlandocareers",
    "name": "City of Orlando",
    "ats": "workday",
-   "jobs": 0,
+   "jobs": 41,
    "kept": 0,
-   "complete": false,
-   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cityoforlando.wd5.myworkdayjobs.com/wday/cxs/cityoforlando/CityofOrlandoCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "complete": true,
+   "error": null,
    "partial_reason": null,
    "partial_detail": null
   },
@@ -249,7 +249,7 @@
    "partial_detail": null
   }
  ],
- "local_sources_ok": 16,
+ "local_sources_ok": 17,
  "local_sources_total": 19,
  "open_total": 54,
  "open_by_section": {
@@ -323,5 +323,5 @@
   "workable": "2026-11-26T12:46:42Z"
  },
  "quarantined_by_source": {},
- "rendered_at": "2026-12-26T15:13:35Z"
+ "rendered_at": "2026-12-26T19:39:52Z"
 }

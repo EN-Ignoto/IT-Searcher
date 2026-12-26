@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 26, 2026 19:39 UTC · 54 open roles: 10 local, 10 nearby, 34 remote._
+_Data as of Dec 26, 2026 22:41 UTC · 55 open roles: 10 local, 10 nearby, 35 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -50,7 +50,7 @@ _30 to 50 miles from Kissimmee._
 | [Systems Administrator](https://dejobs.org/melbourne-fl/systems-administrator/BA38F247D143423F9128A685CDE65234/job/) | V2X | Melbourne, FL · 48 mi | Not stated | Stretch | None required — 5 years preferred · Clearance must be obtainable; No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 3 |
 | [IT Associate I](https://boards.greenhouse.io/relativity/jobs/8910062002?gh_jid=8910062002) | Relativity Space | Cape Canaveral, Florida, United States · 49 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Mentions Security+/Network+ | Oct 23 |
 
-## Remote (34)
+## Remote (35)
 
 _Remote, and open to Florida residents._
 
@@ -63,6 +63,7 @@ _Remote, and open to Florida residents._
 | [Copy of Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167965099) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Mentions Security+/Network+ | Dec 18 |
 | [Systems Administrator](https://jobs.smartrecruiters.com/JobsForHumanity/744000167903575) | Jobs for Humanity | Miami, FL, United States (Remote) | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some | Dec 18 |
 | [Technical Support Specialist](https://job-boards.greenhouse.io/higherlogic/jobs/8210964003) | Higher Logic | US-Remote | Not stated | Stretch | 2 years required — education/certs may substitute | Dec 18 |
+| 🆕 [Edged Energy - 2027 Summer Infrastructure Engineering Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009) | Endeavour | United States (Remote) | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 16 |
 | [Support Specialist - Tier 1 - US Remote](https://job-boards.greenhouse.io/perfectserve/jobs/6293522004) | PerfectServe | Remote | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24/7; Remote region not stated | Dec 15 |
 | [Technical Support Engineer I](https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Technical-Support-Engineer-I_JR01777) | Merative | Remote – United States | Not stated | Stretch | None required — 1 year preferred · No experience stated, but this title usually expects some | Dec 9 |
 | [Customer Support Specialist, B2B and Healthcare](https://jobs.ashbyhq.com/tonal/8770237d-f7e9-4dfe-b45f-3acc1d5f1043) | Tonal | US, Remote | Not stated | Beginner-friendly | Entry-level / no experience required | Dec 3 |

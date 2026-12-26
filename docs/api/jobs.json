@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T19:39:52Z",
- "data_as_of": "2026-12-26T19:39:52Z",
- "rendered_at": "2026-12-26T19:39:52Z",
+ "generated_at": "2026-12-26T22:41:24Z",
+ "data_as_of": "2026-12-26T22:41:24Z",
+ "rendered_at": "2026-12-26T22:41:24Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 54,
+ "count": 55,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:4808BD0437B2460D9FED958F3B2873F2",
@@ -601,6 +601,27 @@
    "posted_at": "2026-12-18T10:23:58-05:00",
    "posted_at_source": "exact",
    "first_seen_at": "2026-12-18T20:38:49Z",
+   "salary": null,
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:summer_intern_program:4534389009",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "Edged Energy - 2027 Summer Infrastructure Engineering Intern",
+   "company": "Endeavour",
+   "location": "United States (Remote)",
+   "category": "IT Operations",
+   "employment": "Internship",
+   "fit": "beginner",
+   "experience": "Internship — no experience requirement stated",
+   "evidence": "",
+   "notes": [],
+   "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009",
+   "posted_at": "2026-12-16T16:21:57-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-26T22:41:24Z",
    "salary": null,
    "source": "greenhouse"
   },

@@ -545,8 +545,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "greenhouse:adelphirealworld": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-25T16:39:14Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-27T21:33:51Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/adelphirealworld/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "greenhouse:alma": {
@@ -860,8 +860,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/omguk/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:omnicomhealth": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-25T16:39:14Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-27T21:33:51Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/omnicomhealth/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   "greenhouse:optirtc": {
@@ -980,8 +980,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/underdogfantasy/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   "greenhouse:unlimitedtechnology": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-25T16:39:14Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-27T21:33:51Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/unlimitedtechnology/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
   },
   "greenhouse:uplifter": {
@@ -1303,6 +1303,16 @@
     "consecutive_failures": 5,
     "last_attempt_at": "2026-12-27T06:52:51Z",
     "last_error": "pagination-stalled"
+  },
+  "oracle:jpmc.fa.oraclecloud.com:cx_1": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T21:33:51Z",
+    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.seconda"
+  },
+  "oracle:jpmc.fa.oraclecloud.com:cx_1001": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T21:33:51Z",
+    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.seconda"
   },
   "paradox:osceolaschools": {
     "consecutive_failures": 45,

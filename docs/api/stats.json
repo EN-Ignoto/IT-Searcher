@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T23:35:54Z",
- "fetched_at": "2026-12-26T23:35:54Z",
+ "generated_at": "2026-12-27T02:49:55Z",
+ "fetched_at": "2026-12-27T02:49:55Z",
  "scope": "local",
- "duration_seconds": 83.9,
+ "duration_seconds": 21.9,
  "boards_total": 19,
  "boards_by_source": {
   "nlx": 1,
@@ -16,23 +16,17 @@
  "fetched_ok": 16,
  "fetch_errors": 3,
  "errors_by_source": {
-  "workday": 3
+  "nlx": 1,
+  "workday": 2
  },
  "fetch_success_rate": 0.842,
  "snapshots_complete": 16,
  "snapshots_partial": 0,
- "jobs_seen": 938,
- "roles_matched": 12,
+ "jobs_seen": 320,
+ "roles_matched": 3,
  "dropped_by_reason": {
-  "active-clearance-required": 2,
-  "not-it-role": 887,
-  "requires-10-years-experience": 2,
-  "requires-2-years-experience": 2,
-  "requires-3-years-experience": 2,
-  "requires-5-years-experience": 2,
-  "requires-8-years-experience": 2,
-  "senior-title": 22,
-  "stale-posting": 5
+  "not-it-role": 316,
+  "requires-3-years-experience": 1
  },
  "detail_fetches": 0,
  "closed_by_posting_check": 0,
@@ -65,7 +59,7 @@
    "key": "neogov:clermontfl",
    "name": "City of Clermont",
    "ats": "neogov",
-   "jobs": 10,
+   "jobs": 14,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -186,10 +180,10 @@
    "key": "nlx:kissimmee-fl",
    "name": "NLx / DEJobs (50 mi of Kissimmee)",
    "ats": "nlx",
-   "jobs": 692,
-   "kept": 9,
-   "complete": true,
-   "error": null,
+   "jobs": 0,
+   "kept": 0,
+   "complete": false,
+   "error": "HTTPStatusError: Server error '504 Gateway Time-out' for url 'https://prod-search-api.jobsyn.org/api/v1/solr/search?location=Kissimmee%2C+FL&r=50&q=%22help+desk%22&page=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/504",
    "partial_reason": null,
    "partial_detail": null
   },
@@ -241,10 +235,10 @@
    "key": "workday:ucf:careers",
    "name": "University of Central Florida",
    "ats": "workday",
-   "jobs": 0,
+   "jobs": 70,
    "kept": 0,
-   "complete": false,
-   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ucf.wd1.myworkdayjobs.com/wday/cxs/ucf/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "complete": true,
+   "error": null,
    "partial_reason": null,
    "partial_detail": null
   }
@@ -324,5 +318,5 @@
   "workable": "2026-11-26T12:46:42Z"
  },
  "quarantined_by_source": {},
- "rendered_at": "2026-12-26T23:35:54Z"
+ "rendered_at": "2026-12-27T02:49:55Z"
 }

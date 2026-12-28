@@ -475,8 +475,8 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-23T12:34:02Z",
-  "location": "US, Remote",
+  "at": "2026-12-28T19:57:34Z",
+  "location": "Remote, US",
   "seen": "2026-12-28",
   "title": "IT Administrator, GTM & RevOps",
   "v": 6
@@ -502,6 +502,30 @@
   "seen": "2026-12-09",
   "title": "Procurement Operations Analyst",
   "v": 5
+ },
+ "ashby:horizon3ai:35524a29-ff79-45ee-b0cc-459a20f1cdcc": {
+  "a": {
+   "category": "Security (entry)",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [
+    "Mentions Security+/Network+"
+   ],
+   "posted_at": "2026-12-28T15:57:55.150+00:00",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": true,
+   "section": "Remote",
+   "verdict": "keep"
+  },
+  "at": "2026-12-28T19:57:34Z",
+  "location": "Remote, US",
+  "seen": "2026-12-28",
+  "title": "SOC Analyst",
+  "v": 6
  },
  "ashby:horizon3ai:531e83c1-c9da-4003-99d1-ab45e88917d1": {
   "a": {
@@ -541,10 +565,34 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-23T12:34:02Z",
-  "location": "US, Remote",
+  "at": "2026-12-28T19:57:34Z",
+  "location": "Remote, US",
   "seen": "2026-12-28",
   "title": "IT Administrator, Business Applications",
+  "v": 6
+ },
+ "ashby:horizon3ai:e03315b4-1b46-4b70-9c95-a4c548464aa8": {
+  "a": {
+   "category": "Security (entry)",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [
+    "Mentions Security+/Network+"
+   ],
+   "posted_at": "2026-12-28T16:08:08.516+00:00",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": true,
+   "section": "Remote",
+   "verdict": "keep"
+  },
+  "at": "2026-12-28T19:57:34Z",
+  "location": "Remote, US",
+  "seen": "2026-12-28",
+  "title": "SOC Analyst",
   "v": 6
  },
  "ashby:iterable:a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca": {
@@ -7524,6 +7572,72 @@
   "location": "Orlando, FL, United States",
   "seen": "2026-12-28",
   "title": "Network Administrator (Intermediate-Level)",
+  "v": 6
+ },
+ "smartrecruiters:LinkSolutionsInc:744000169146580": {
+  "a": {
+   "category": "Security (entry)",
+   "employment": "Not stated",
+   "evidence": "on Security Specialist (Intermediate-Level) to join our team in Orlando, FL.\nU.S. Citizen\nActive DoD Secret Clearance required\nDoD 8570/8140 IAT Level II certification or higher is",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 17.1,
+   "notes": [],
+   "posted_at": "2026-12-28T17:08:03.542Z",
+   "posted_at_source": null,
+   "reason": "active-clearance-required",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-28T19:57:34Z",
+  "location": "Orlando, FL, United States",
+  "seen": "2026-12-28",
+  "title": "Information Security Specialist (Intermediate-Level)",
+  "v": 6
+ },
+ "smartrecruiters:LinkSolutionsInc:744000169150384": {
+  "a": {
+   "category": "Network / NOC",
+   "employment": "Not stated",
+   "evidence": "ork Administrator (Intermediate-Level) to join our team in Orlando, FL.\nU.S. Citizen only\nActive DoD Secret Clearance\nDoD 8570/8140 IAT Level II certification or higher is required",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 17.1,
+   "notes": [],
+   "posted_at": "2026-12-28T17:29:48.026Z",
+   "posted_at_source": null,
+   "reason": "active-clearance-required",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-28T19:57:34Z",
+  "location": "Orlando, FL, United States",
+  "seen": "2026-12-28",
+  "title": "Network Administrator (Intermediate-Level)",
+  "v": 6
+ },
+ "smartrecruiters:LinkSolutionsInc:744000169155199": {
+  "a": {
+   "category": "Systems / Infrastructure",
+   "employment": "Not stated",
+   "evidence": "Systems Administrator (Intermediate-Level) to join our team in Orlando, FL. \nU.S. Citizen\nActive DoD Secret Clearance \nDoD 8570/8140 IAT Level II certification or higher is require",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 17.1,
+   "notes": [],
+   "posted_at": "2026-12-28T18:05:19.695Z",
+   "posted_at_source": null,
+   "reason": "active-clearance-required",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2026-12-28T19:57:34Z",
+  "location": "Orlando, FL, United States",
+  "seen": "2026-12-28",
+  "title": "Systems Administrator (Intermediate-Level)",
   "v": 6
  },
  "smartrecruiters:SOSi1:3743990017395726": {

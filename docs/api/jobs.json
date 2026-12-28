@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-28T08:54:09Z",
- "data_as_of": "2026-12-28T08:54:09Z",
- "rendered_at": "2026-12-28T08:54:09Z",
+ "generated_at": "2026-12-28T20:09:06Z",
+ "data_as_of": "2026-12-28T20:09:06Z",
+ "rendered_at": "2026-12-28T20:09:06Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 55,
+ "count": 56,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:4808BD0437B2460D9FED958F3B2873F2",
@@ -24,27 +24,6 @@
    "posted_at": "2026-12-23T01:26:14Z",
    "posted_at_source": "exact",
    "first_seen_at": "2026-12-23T06:49:11Z",
-   "salary": null,
-   "source": "nlx"
-  },
-  {
-   "id": "nlx:kissimmee-fl:AB6ADEE94FD542A58FDC539507589570",
-   "section": "Local",
-   "miles": 10.6,
-   "remote": false,
-   "title": "Site Reliability Engineering Intern, Orlando, FL, Summer 2027",
-   "company": "The Walt Disney Company",
-   "location": "Lake Buena Vista, FL",
-   "category": "IT Operations",
-   "employment": "Internship",
-   "fit": "beginner",
-   "experience": "Internship — no experience requirement stated",
-   "evidence": "",
-   "notes": [],
-   "url": "https://dejobs.org/lake-buena-vista-fl/site-reliability-engineering-intern-orlando-fl-summer-2027/AB6ADEE94FD542A58FDC539507589570/job/",
-   "posted_at": "2026-12-19T03:28:47Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-23T12:32:52Z",
    "salary": null,
    "source": "nlx"
   },
@@ -451,6 +430,52 @@
    "first_seen_at": "2026-11-12T09:25:22Z",
    "salary": null,
    "source": "greenhouse"
+  },
+  {
+   "id": "ashby:horizon3ai:e03315b4-1b46-4b70-9c95-a4c548464aa8",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "SOC Analyst",
+   "company": "Horizon3.ai",
+   "location": "Remote, US",
+   "category": "Security (entry)",
+   "employment": "Not stated",
+   "fit": "beginner",
+   "experience": "No years of experience stated",
+   "evidence": "",
+   "notes": [
+    "Mentions Security+/Network+"
+   ],
+   "url": "https://jobs.ashbyhq.com/horizon3ai/e03315b4-1b46-4b70-9c95-a4c548464aa8",
+   "posted_at": "2026-12-28T16:08:08.516+00:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-28T20:09:06Z",
+   "salary": null,
+   "source": "ashby"
+  },
+  {
+   "id": "ashby:horizon3ai:35524a29-ff79-45ee-b0cc-459a20f1cdcc",
+   "section": "Remote",
+   "miles": null,
+   "remote": true,
+   "title": "SOC Analyst",
+   "company": "Horizon3.ai",
+   "location": "Remote, US",
+   "category": "Security (entry)",
+   "employment": "Not stated",
+   "fit": "beginner",
+   "experience": "No years of experience stated",
+   "evidence": "",
+   "notes": [
+    "Mentions Security+/Network+"
+   ],
+   "url": "https://jobs.ashbyhq.com/horizon3ai/35524a29-ff79-45ee-b0cc-459a20f1cdcc",
+   "posted_at": "2026-12-28T15:57:55.150+00:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-28T20:09:06Z",
+   "salary": null,
+   "source": "ashby"
   },
   {
    "id": "workday:merative:/job/Remote--United-States/Analyst--Technical-Support-Engineering_JR01840-1",

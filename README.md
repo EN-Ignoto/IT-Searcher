@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 28, 2026 08:54 UTC · 55 open roles: 10 local, 10 nearby, 35 remote._
+_Data as of Dec 28, 2026 20:09 UTC · 56 open roles: 9 local, 10 nearby, 37 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -16,14 +16,13 @@ Someone starting in IT: Network+ and Security+, customer-service experience, stu
 - **Stretch**: about a year is required, a requirement may be met by education or certifications, or the title is a level II.
 - **Check requirements**: the posting text could not be read; open it before applying.
 
-## Local (10)
+## Local (9)
 
 _Within 30 miles of Kissimmee._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
 | [Information Technology Intern](https://dejobs.org/orlando-fl/information-technology-intern/4808BD0437B2460D9FED958F3B2873F2/job/) | Travel + Leisure Co. | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 23 |
-| [Site Reliability Engineering Intern, Orlando, FL, Summer 2027](https://dejobs.org/lake-buena-vista-fl/site-reliability-engineering-intern-orlando-fl-summer-2027/AB6ADEE94FD542A58FDC539507589570/job/) | The Walt Disney Company | Lake Buena Vista, FL · 11 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 19 |
 | [Classified Cyber Security Intern- Orlando, FL](https://dejobs.org/orlando-fl/classified-cyber-security-intern-orlando-fl/CA122696C71342D0B0E805B8C2B2A5F3/job/) | Lockheed Martin | Orlando, FL · 17 mi | Internship | Beginner-friendly | Internship — no experience requirement stated | Dec 11 |
 | [APPLICATION TECHNICIAN I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54b7f0b8-4b67-424c-8dea-c0dd2eff54ca&ccId=19000101_000003&jobId=30467041_1&lang=en_US&source=CC2) | ThreatLocker | Orlando, FL, US · 17 mi | Full-time | Beginner-friendly | Entry-level / no experience required · Mentions Security+/Network+; Shift work mentioned: 24/7 | Dec 7 |
 | [Technical Support Analyst I (Bilingual English / Spanish)](https://dejobs.org/maitland-fl/technical-support-analyst-i-bilingual-english-spanish/566ECFE8AA7640CE84A7D37C5AE541BC/job/) | ADP | Maitland, FL · 23 mi | Not stated | Beginner-friendly | No years of experience stated · Asks 1 year customer-service-type experience | Dec 3 |
@@ -50,12 +49,14 @@ _30 to 50 miles from Kissimmee._
 | [Systems Administrator](https://dejobs.org/melbourne-fl/systems-administrator/BA38F247D143423F9128A685CDE65234/job/) | V2X | Melbourne, FL · 48 mi | Not stated | Stretch | None required — 5 years preferred · Clearance must be obtainable; No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 3 |
 | [IT Associate I](https://boards.greenhouse.io/relativity/jobs/8910062002?gh_jid=8910062002) | Relativity Space | Cape Canaveral, Florida, United States · 49 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Mentions Security+/Network+ | Oct 23 |
 
-## Remote (35)
+## Remote (37)
 
 _Remote, and open to Florida residents._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
+| 🆕 [SOC Analyst](https://jobs.ashbyhq.com/horizon3ai/e03315b4-1b46-4b70-9c95-a4c548464aa8) | Horizon3.ai | Remote, US | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Dec 28 |
+| 🆕 [SOC Analyst](https://jobs.ashbyhq.com/horizon3ai/35524a29-ff79-45ee-b0cc-459a20f1cdcc) | Horizon3.ai | Remote, US | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Dec 28 |
 | [Analyst, Technical Support Engineering](https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Analyst--Technical-Support-Engineering_JR01840-1) | Merative | Remote – United States | Not stated | Beginner-friendly | None required — 1 year preferred | Dec 22 |
 | [Service Provider Network Specialist - ITM](https://job-boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4559183009) | First Due | Remote - US Only | Full-time | Beginner-friendly | No years of experience stated | Dec 22 |
 | [Support Specialist](https://jobs.ashbyhq.com/plaid/9d0ec2aa-bed2-4575-9e5d-27d9f36f81af) | Plaid | Remote United States | Full-time | Beginner-friendly | No years of experience stated | Dec 21 |

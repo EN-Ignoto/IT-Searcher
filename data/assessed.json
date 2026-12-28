@@ -17,7 +17,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL, US",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "THREAT ANALYST",
   "v": 6
  },
@@ -42,7 +42,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL, US",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "APPLICATION TECHNICIAN I",
   "v": 6
  },
@@ -67,7 +67,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL, US",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "JR. CYBER HERO INTERN",
   "v": 6
  },
@@ -91,7 +91,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL, US",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "SECURITY ANALYST LV.1",
   "v": 6
  },
@@ -301,28 +301,6 @@
   "seen": "2026-12-01",
   "title": "Partner Support Specialist",
   "v": 5
- },
- "ashby:corvus-robotics:52fbad75-35a9-4f22-a1bc-13c8d5ac633a": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-08-11T00:55:55.332+00:00",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "US Remote",
-  "seen": "2026-11-12",
-  "title": "Field Technician",
-  "v": 4
  },
  "ashby:deepgram:56d0068b-a787-4682-983c-3ae900ec8692": {
   "a": {
@@ -547,28 +525,6 @@
   "title": "IT Administrator, Business Applications",
   "v": 5
  },
- "ashby:horizon3ai:abd14bfc-29c0-4668-af1a-aeed9254448e": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "2–4 years of experience in IT support, help desk, or IT operations",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-10-25T20:33:31.864+00:00",
-   "posted_at_source": null,
-   "reason": "requires-2-years-experience",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "US, Remote",
-  "seen": "2026-11-12",
-  "title": "IT Analyst (Remote)",
-  "v": 5
- },
  "ashby:horizon3ai:ce4fcfd9-e037-427b-b165-c7a5f3b1b334": {
   "a": {
    "category": "IT Support / Technician",
@@ -590,28 +546,6 @@
   "seen": "2026-12-27",
   "title": "IT Administrator, Business Applications",
   "v": 6
- },
- "ashby:horizon3ai:efb7a52e-2884-43f6-ad7e-a03b5998aa19": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "8+ years of hands-on technical experience",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-08-06T17:48:33.736+00:00",
-   "posted_at_source": null,
-   "reason": "requires-8-years-experience",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "US, Remote",
-  "seen": "2026-11-12",
-  "title": "Staff Technical Support Engineer (Web App)",
-  "v": 4
  },
  "ashby:iterable:a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca": {
   "a": {
@@ -1153,28 +1087,6 @@
   "title": "Network Specialist - Launch Team",
   "v": 6
  },
- "ashby:snowflake:631f5d58-a2e7-4717-9892-3e0fa8c3b464": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "7+ years of experience in Technical Support, Solutions Architecture, Data Engineering, or a similar customer-facing technical role",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-09-30T16:39:02.682+00:00",
-   "posted_at_source": null,
-   "reason": "requires-7-years-experience",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "US-TX-Remote",
-  "seen": "2026-11-12",
-  "title": "Staff Designated Support Engineer",
-  "v": 4
- },
  "ashby:snowflake:6e9ec91b-2502-432a-a9e5-8949b5fbc374": {
   "a": {
    "category": "IT Support / Technician",
@@ -1221,30 +1133,6 @@
   "seen": "2026-12-23",
   "title": "Regional Leader, Data Center Operations",
   "v": 5
- },
- "ashby:tensorwave:ffbb8ec2-16e8-4f5c-91ff-bf60786e4f47": {
-  "a": {
-   "category": "Network / NOC",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Remote region not stated"
-   ],
-   "posted_at": "2026-10-30T17:01:46.616+00:00",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote",
-  "seen": "2026-11-12",
-  "title": "Staff Network Engineer",
-  "v": 4
  },
  "ashby:tonal:8770237d-f7e9-4dfe-b45f-3acc1d5f1043": {
   "a": {
@@ -1811,78 +1699,6 @@
   "title": "CAD Technical Support Specialist",
   "v": 6
  },
- "greenhouse:correlationone:6234712004": {
-  "a": {
-   "category": "Systems / Infrastructure",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Mentions Security+/Network+",
-    "Remote region not stated"
-   ],
-   "posted_at": "2026-10-26T11:22:48-04:00",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote",
-  "seen": "2026-11-12",
-  "title": "Teaching Assistant: Data Center Technician",
-  "v": 4
- },
- "greenhouse:correlationone:6254914004": {
-  "a": {
-   "category": "Systems / Infrastructure",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Mentions Security+/Network+",
-    "Remote region not stated"
-   ],
-   "posted_at": "2026-11-10T16:47:30-05:00",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote",
-  "seen": "2026-11-12",
-  "title": "Teaching Assistant: Data Center Technician (Australia)",
-  "v": 4
- },
- "greenhouse:customerio:8246114": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-10-08T13:50:36-04:00",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Americas Remote",
-  "seen": "2026-11-12",
-  "title": "Technical Support Engineer, Canada",
-  "v": 4
- },
  "greenhouse:dlhcorporation:5293775007": {
   "a": {
    "category": "IT Support / Technician",
@@ -2105,31 +1921,6 @@
   "title": "Product Operations Analyst - Digital Health",
   "v": 6
  },
- "greenhouse:expel:8936554002": {
-  "a": {
-   "category": "Security (entry)",
-   "employment": "Not stated",
-   "evidence": "<li>1–2 years of IT or security experience is preferred, but if you’ve got passion, potential, and a compelling story, we want to hear it.</li>",
-   "experience": "None required — 1 year preferred",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Shift work mentioned: 24x7",
-    "Remote region not stated"
-   ],
-   "posted_at": "2026-11-10T12:24:37-05:00",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Remote",
-  "seen": "2026-11-12",
-  "title": "Associate SOC Analyst",
-  "v": 5
- },
  "greenhouse:farmersmutualhailinsurancecompany:4442700009": {
   "a": {
    "category": "IT Support / Technician",
@@ -2220,28 +2011,6 @@
   "title": "Geospatial Systems Administrator (Remote)",
   "v": 5
  },
- "greenhouse:gitlab:8654230002": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-07-31T14:26:58-04:00",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote, Canada; Remote, United States",
-  "seen": "2026-11-12",
-  "title": "Support Engineer (AMER)",
-  "v": 4
- },
  "greenhouse:gitlab:8859063002": {
   "a": {
    "category": "IT Support / Technician",
@@ -2263,28 +2032,6 @@
   "seen": "2026-12-10",
   "title": "Support Engineer, U.S. Government Support (SHIFT)",
   "v": 5
- },
- "greenhouse:gleanwork:4734007005": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-11-10T12:45:47-05:00",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote - US",
-  "seen": "2026-11-12",
-  "title": "Designated Technical Support Engineer - West",
-  "v": 4
  },
  "greenhouse:gleanwork:4735026005": {
   "a": {
@@ -2334,28 +2081,6 @@
   "title": "Cybersecurity Presales Intern - GPSU/Heartland (Tulsa)",
   "v": 5
  },
- "greenhouse:hearst:4466177009": {
-  "a": {
-   "category": "Systems / Infrastructure",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "beginner",
-   "miles": 21.7,
-   "notes": [],
-   "posted_at": "2026-10-26T11:48:21-04:00",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": false,
-   "section": "Local",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Winter Park, FL, United States",
-  "seen": "2026-11-12",
-  "title": "Broadcast Systems Technician",
-  "v": 4
- },
  "greenhouse:hearst:4509632009": {
   "a": {
    "category": "IT Support / Technician",
@@ -2376,30 +2101,6 @@
   "location": "Winter Park, FL, United States",
   "seen": "2026-12-17",
   "title": "Operations Technician",
-  "v": 5
- },
- "greenhouse:higherlogic:8033739003": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Asks 2 years customer-service-type experience"
-   ],
-   "posted_at": "2026-10-16T13:35:02-04:00",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "US-Remote",
-  "seen": "2026-11-12",
-  "title": "Technical Support Specialist",
   "v": 5
  },
  "greenhouse:higherlogic:8210964003": {
@@ -3014,54 +2715,6 @@
   "title": "IT Associate I",
   "v": 6
  },
- "greenhouse:salesloft:8119953": {
-  "a": {
-   "category": "Systems / Infrastructure",
-   "employment": "Not stated",
-   "evidence": "<li>2-3 years experience administering Salesforce Service Cloud, Salesforce Knowledge, Live Agent, and Customer Communities preferred</li>",
-   "experience": "None required — 2 years preferred",
-   "fit": "stretch",
-   "miles": null,
-   "notes": [
-    "Bachelor's degree listed"
-   ],
-   "posted_at": "2026-08-10T14:26:50-04:00",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "United States, Remote",
-  "seen": "2026-11-12",
-  "title": "Salesforce Business Systems Administrator",
-  "v": 4
- },
- "greenhouse:samsara:8355516": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "<li><strong>Experience</strong>: 3+ years of experience in a technical product support or specialist role, preferably within SaaS, IoT, or networking environments",
-   "experience": "None required — 3 years preferred",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Remote region not stated"
-   ],
-   "posted_at": "2026-11-11T05:47:33-05:00",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote - UK",
-  "seen": "2026-11-12",
-  "title": "Technical Support Specialist - German Fluency",
-  "v": 4
- },
  "greenhouse:scotch:5508475008": {
   "a": {
    "category": "IT Support / Technician",
@@ -3303,28 +2956,6 @@
   "location": "Cape Canaveral, FL",
   "seen": "2026-12-02",
   "title": "IT Operations Engineer",
-  "v": 5
- },
- "greenhouse:spacex:8918371002": {
-  "a": {
-   "category": "Systems / Infrastructure",
-   "employment": "Not stated",
-   "evidence": "<li>2+ years of experience installing, testing, troubleshooting, and repairing: fiber optics, copper cabling (RF, Ethernet), network and telephony installation, and audio/video sys",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 49.4,
-   "notes": [],
-   "posted_at": "2026-10-26T21:54:35-04:00",
-   "posted_at_source": null,
-   "reason": "requires-2-years-experience",
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Cape Canaveral, FL",
-  "seen": "2026-11-12",
-  "title": "IT Network Infrastructure Technician",
   "v": 5
  },
  "greenhouse:spacex:8922064002": {
@@ -3664,28 +3295,6 @@
   "title": "Associate Risk Operations Analyst",
   "v": 6
  },
- "greenhouse:tines:6202989004": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-09-22T04:25:27-04:00",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "United States (Remote)",
-  "seen": "2026-11-12",
-  "title": "GTM Systems Specialist",
-  "v": 5
- },
  "greenhouse:tines:6225649004": {
   "a": {
    "category": "IT Support / Technician",
@@ -3758,30 +3367,6 @@
   "seen": "2026-12-01",
   "title": "Technical Support Engineer (GPU Clusters) - US Weekends",
   "v": 5
- },
- "greenhouse:trace3:8329225": {
-  "a": {
-   "category": "IT Operations",
-   "employment": "Internship",
-   "evidence": "",
-   "experience": "Internship — no experience requirement stated",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Remote region not stated"
-   ],
-   "posted_at": "2026-10-27T17:17:27-04:00",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote",
-  "seen": "2026-11-12",
-  "title": "Cloud FinOps Consulting Intern",
-  "v": 4
  },
  "greenhouse:twistbioscience:8495045": {
   "a": {
@@ -4324,31 +3909,6 @@
   "title": "Board Support Specialist",
   "v": 5
  },
- "nlx:kissimmee-fl:0033A1F626214E03B8E519E605AECD4A": {
-  "a": {
-   "category": "Systems / Infrastructure",
-   "employment": "Not stated",
-   "evidence": "+ Master's Degree with 0 years of relevant experience",
-   "experience": "0+ years — open to no experience",
-   "fit": "stretch",
-   "miles": 47.8,
-   "notes": [
-    "Bachelor's degree listed",
-    "Mentions Security+/Network+"
-   ],
-   "posted_at": "2026-09-30T06:21:43Z",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T08:15:53Z",
-  "location": "Melbourne, FL",
-  "seen": "2026-11-12",
-  "title": "Linux Systems Administrator 2/3 - Top Secret",
-  "v": 2
- },
  "nlx:kissimmee-fl:003CC68B526842178C2A4FDC9E3EFDC4": {
   "a": {
    "category": "IT Support / Technician",
@@ -4367,7 +3927,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Wholesale Payments Dedicated Support Specialist",
   "v": 6
  },
@@ -4413,28 +3973,6 @@
   "location": "Lakeland, FL",
   "seen": "2026-12-15",
   "title": "Technical Analyst Intern PRN",
-  "v": 5
- },
- "nlx:kissimmee-fl:09D679410B004DACB96FE254FA680834": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 47.8,
-   "notes": [],
-   "posted_at": "2026-11-10T02:20:21Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Melbourne, FL",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician I",
   "v": 5
  },
  "nlx:kissimmee-fl:0B4B02309AB148FBA33C8A286AF55A74": {
@@ -4483,28 +4021,6 @@
   "title": "Associate IT Service Desk Analyst",
   "v": 5
  },
- "nlx:kissimmee-fl:120798FCE087496FA4B281D51958B409": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 10.6,
-   "notes": [],
-   "posted_at": "2026-08-06T04:46:43Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Lake Buena Vista, FL",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician II",
-  "v": 5
- },
  "nlx:kissimmee-fl:1430D4D91A9A47529A34F054006FA197": {
   "a": {
    "category": "IT Support / Technician",
@@ -4545,31 +4061,9 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Field Service Technician",
   "v": 6
- },
- "nlx:kissimmee-fl:1BF8A4C751A5403B9CF04355D244A2C1": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 37.5,
-   "notes": [],
-   "posted_at": "2026-10-24T04:20:08Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Bartow, FL",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician II",
-  "v": 5
  },
  "nlx:kissimmee-fl:1EDA47BDDFFE429F95081E1765018C4B": {
   "a": {
@@ -4589,7 +4083,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Lakeland, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -4635,7 +4129,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Executive IT Support Technician",
   "v": 6
  },
@@ -4701,7 +4195,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Mulberry, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "IS Technician",
   "v": 6
  },
@@ -4727,28 +4221,6 @@
   "title": "FAMS Support Engineer - (Orlando, FL)",
   "v": 5
  },
- "nlx:kissimmee-fl:2640B0B435274353B950D7263154039F": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 26.9,
-   "notes": [],
-   "posted_at": "2026-10-16T07:06:51Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Apopka, FL",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician",
-  "v": 5
- },
  "nlx:kissimmee-fl:273E6F5FF8FB41ECB70175EFCD86549A": {
   "a": {
    "category": "IT Support / Technician",
@@ -4767,7 +4239,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Wholesale Payments Dedicated Support Specialist",
   "v": 6
  },
@@ -4791,7 +4263,7 @@
   },
   "at": "2026-12-24T06:49:29Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Specialist, UDL Application Support Analyst",
   "v": 6
  },
@@ -4813,7 +4285,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "CEI Assistant Contract Support Specialist",
   "v": 6
  },
@@ -4835,31 +4307,9 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Lake Mary, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Security Analyst",
   "v": 6
- },
- "nlx:kissimmee-fl:300132B49AC046BAAAB825605CC6A30F": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-10-21T04:28:16Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "Centerline Planning and Support Engineer (Power Plants)",
-  "v": 5
  },
  "nlx:kissimmee-fl:313B1BE4B8DF4B49ACDE1102A037DBAD": {
   "a": {
@@ -4923,7 +4373,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "IT Deployment Specialist",
   "v": 6
  },
@@ -4971,28 +4421,6 @@
   "title": "Cybersecurity Analyst - SCAR (SERT Lab)",
   "v": 5
  },
- "nlx:kissimmee-fl:39318C62EE114D79B85FF697B6E2ED4C": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Full-time",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-11-07T06:50:36Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "Train Service Technician (Entry-Level) Orlando FL Mobility Customer Services",
-  "v": 5
- },
  "nlx:kissimmee-fl:3D3DB634648044879FCF48A3F5AF6D17": {
   "a": {
    "category": "IT Support / Technician",
@@ -5015,28 +4443,6 @@
   "title": "Operations Support Specialist",
   "v": 5
  },
- "nlx:kissimmee-fl:3D635F63A15342B69AC82D2CE05413AA": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-10-08T03:29:43Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "IT Systems Analyst Advisor",
-  "v": 5
- },
  "nlx:kissimmee-fl:41ADB2B506294C2AAF19CA4D27EE9603": {
   "a": {
    "category": "IT Support / Technician",
@@ -5055,7 +4461,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Full-Time Costuming Production Support Specialist, Walt Disney World",
   "v": 6
  },
@@ -5077,31 +4483,9 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Maitland, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Associate Client Service & Product Support Specialist - Agency Notices",
   "v": 6
- },
- "nlx:kissimmee-fl:45E9D281E4F44A78BF9C73C3A3D415B8": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Full-time",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-11-04T02:33:45Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T08:15:53Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "Traveling Building Automation Systems Specialist",
-  "v": 2
  },
  "nlx:kissimmee-fl:47A2A1E06DE84A7796720128F6E4EE4E": {
   "a": {
@@ -5143,31 +4527,9 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Information Technology Intern",
   "v": 6
- },
- "nlx:kissimmee-fl:4C689862ABC84EC9B87E6D72678FAD8F": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Full-time",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 47.8,
-   "notes": [],
-   "posted_at": "2026-10-30T02:20:19Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Melbourne, FL",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician I",
-  "v": 5
  },
  "nlx:kissimmee-fl:4DDD45D54575445DBC12B8329B1EEC84": {
   "a": {
@@ -5191,28 +4553,6 @@
   "title": "Technical Support Engineer-Turbine Blades & Vanes",
   "v": 5
  },
- "nlx:kissimmee-fl:4EA6586511BF4A598DE9CDE38E3397AF": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 34.4,
-   "notes": [],
-   "posted_at": "2026-11-07T03:27:49Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Sanford, FL",
-  "seen": "2026-11-12",
-  "title": "Service Technician",
-  "v": 5
- },
  "nlx:kissimmee-fl:5085B4F7451A480686F37E23099CC2FC": {
   "a": {
    "category": "IT Support / Technician",
@@ -5231,7 +4571,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Wholesale Payments Dedicated Support Specialist",
   "v": 6
  },
@@ -5253,7 +4593,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Facilities Field Technician",
   "v": 6
  },
@@ -5279,28 +4619,6 @@
   "title": "Data Center Services Technician",
   "v": 5
  },
- "nlx:kissimmee-fl:56333412006B4BFEAB8157AF336BE672": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-09-25T05:32:49Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "ServiceMax Application Support Engineer",
-  "v": 5
- },
  "nlx:kissimmee-fl:566ECFE8AA7640CE84A7D37C5AE541BC": {
   "a": {
    "category": "IT Support / Technician",
@@ -5321,7 +4639,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Maitland, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Technical Support Analyst I (Bilingual English / Spanish)",
   "v": 6
  },
@@ -5343,7 +4661,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Lake Mary, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Technology Support Contractor: 0-2 years (Entry) / Contract / Onsite",
   "v": 6
  },
@@ -5387,7 +4705,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Lake Buena Vista, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -5409,7 +4727,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Merritt Island, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -5435,28 +4753,6 @@
   "title": "Intermediate Help Desk Support Service Specialist",
   "v": 5
  },
- "nlx:kissimmee-fl:65A35275CF8D4F4AA424BB5A06DC27DD": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Full-time",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 25.8,
-   "notes": [],
-   "posted_at": "2026-11-10T20:53:25Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Altamonte Springs, FL",
-  "seen": "2026-11-12",
-  "title": "Assistant Operations Technician",
-  "v": 5
- },
  "nlx:kissimmee-fl:65DD2C59E77D4408BAF967ABDE085601": {
   "a": {
    "category": "Network / NOC",
@@ -5477,7 +4773,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Network Engineer - E2",
   "v": 6
  },
@@ -5499,7 +4795,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Network Analyst",
   "v": 6
  },
@@ -5521,7 +4817,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Titusville, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Field Technician",
   "v": 6
  },
@@ -5543,7 +4839,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Access & Support Specialist II",
   "v": 6
  },
@@ -5611,7 +4907,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Lake Buena Vista, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Full-Time Costuming Production Support Specialist, Walt Disney World",
   "v": 6
  },
@@ -5633,7 +4929,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Sanford, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Customer Support Specialist",
   "v": 6
  },
@@ -5655,7 +4951,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Support Engineer 1",
   "v": 6
  },
@@ -5677,7 +4973,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Lake Mary, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Technical Specialist-Mining",
   "v": 6
  },
@@ -5721,7 +5017,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Cocoa, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "COMSEC Responsible Officer (CRO)/ Tier II Network Technician (Government)",
   "v": 6
  },
@@ -5769,50 +5065,6 @@
   "title": "Direct Sale Support Specialist",
   "v": 5
  },
- "nlx:kissimmee-fl:74AE5D0134B54B1BAE30DCCF8AF281AF": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 14.0,
-   "notes": [],
-   "posted_at": "2026-09-10T07:47:30Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Saint Cloud, FL",
-  "seen": "2026-11-12",
-  "title": "Field Service Operations Technician",
-  "v": 5
- },
- "nlx:kissimmee-fl:75D0DF5AEFED42DABDE6377E5542065A": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-10-09T06:50:08Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "Service Technician",
-  "v": 5
- },
  "nlx:kissimmee-fl:7613E6E1653C4CFBAEFBF7D830B31045": {
   "a": {
    "category": "IT Support / Technician",
@@ -5853,7 +5105,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Howey In The Hills, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -5897,7 +5149,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Wholesale Payments Client Support Specialist",
   "v": 6
  },
@@ -5943,28 +5195,6 @@
   "location": "Merritt Island, FL",
   "seen": "2026-12-01",
   "title": "Computer Operations Analyst 2/3 - Windows",
-  "v": 5
- },
- "nlx:kissimmee-fl:7A03CBF19A084B9F8BDC0C88C8150CB8": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 47.8,
-   "notes": [],
-   "posted_at": "2026-11-07T03:27:49Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Melbourne, FL",
-  "seen": "2026-11-12",
-  "title": "Service Technician",
   "v": 5
  },
  "nlx:kissimmee-fl:7B3D370C0E984899AC0B9F145BCFB3A7": {
@@ -6079,28 +5309,6 @@
   "title": "Cybersecurity Analyst",
   "v": 5
  },
- "nlx:kissimmee-fl:7EB1F383F08B4C33B60F6FD04C4A2F94": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-10-06T02:17:46Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician",
-  "v": 5
- },
  "nlx:kissimmee-fl:804AB654DE1C4971BFD9FB5ACA2D386B": {
   "a": {
    "category": "IT Support / Technician",
@@ -6119,7 +5327,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Leesburg, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -6143,50 +5351,6 @@
   "location": "Orlando, FL",
   "seen": "2026-12-23",
   "title": "Technical Support Engineer - Turbine Blades & Vanes",
-  "v": 5
- },
- "nlx:kissimmee-fl:81401A2E56A242D6B8DCB17FBBAA076C": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-09-16T05:44:52Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "AUX Product Definition/Support Engineer (P)",
-  "v": 5
- },
- "nlx:kissimmee-fl:8D178883C4ED43B089DF45D66B5B0848": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 47.8,
-   "notes": [],
-   "posted_at": "2026-10-15T05:27:34Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Melbourne, FL",
-  "seen": "2026-11-12",
-  "title": "Service Technician",
   "v": 5
  },
  "nlx:kissimmee-fl:8E8CE60E981A46AF84A9029EB4D875D5": {
@@ -6229,7 +5393,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "System Administrator",
   "v": 6
  },
@@ -6253,7 +5417,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Specialist, IT Security",
   "v": 6
  },
@@ -6304,28 +5468,6 @@
   "title": "Network Engineering Intern- Orlando, FL",
   "v": 5
  },
- "nlx:kissimmee-fl:991071019ECE41CFA797E8631AC47983": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Full-time",
-   "evidence": "+ 1+ years of experience installing and servicing electronic control or HVAC equipment",
-   "experience": "1 year required",
-   "fit": "stretch",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-09-23T07:19:53Z",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": false,
-   "section": "Local",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T08:15:53Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "Building Automation Systems Specialist",
-  "v": 2
- },
  "nlx:kissimmee-fl:9984C0C3058840F28C3DD6EE11DC7EBD": {
   "a": {
    "category": "IT Support / Technician",
@@ -6370,28 +5512,6 @@
   "title": "Housing Support Specialist",
   "v": 5
  },
- "nlx:kissimmee-fl:9D3BEDF5DD0540A196C3679F6817FBA8": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-10-03T02:40:43Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "Commercial Service Technician 1 - Orlando, FL",
-  "v": 5
- },
  "nlx:kissimmee-fl:9E13F01C30404AD5AA71A04CE51DADD9": {
   "a": {
    "category": "IT Support / Technician",
@@ -6432,7 +5552,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Wholesale Payments Dedicated Support Specialist",
   "v": 6
  },
@@ -6476,7 +5596,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Wholesale Payments Dedicated Support Specialist",
   "v": 6
  },
@@ -6542,7 +5662,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Winter Haven, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -6564,7 +5684,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Lake Buena Vista, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Site Reliability Engineering Intern, Orlando, FL, Summer 2027",
   "v": 6
  },
@@ -6637,28 +5757,6 @@
   "title": "Microsoft Technology Associate, SLED (Florida, Georgia, North Carolina)",
   "v": 5
  },
- "nlx:kissimmee-fl:B05E968851864B6DBD9E45D4E91C8BE5": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Full-time",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 38.8,
-   "notes": [],
-   "posted_at": "2026-10-20T03:12:37Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Lakeland, FL",
-  "seen": "2026-11-12",
-  "title": "SERVICE TECHNICIAN (FULL TIME)",
-  "v": 5
- },
  "nlx:kissimmee-fl:B4D59526EC054961B101484A332E588D": {
   "a": {
    "category": "IT Support / Technician",
@@ -6677,7 +5775,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Celebration, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Show Systems Specialist",
   "v": 6
  },
@@ -6794,7 +5892,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Systems Administrator",
   "v": 6
  },
@@ -6820,30 +5918,6 @@
   "title": "Cybersecurity Analyst - ISSO - Orlando, Florida",
   "v": 5
  },
- "nlx:kissimmee-fl:C0E0DEDB75D5407EA60607F791DA7A15": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Part-time",
-   "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [
-    "Asks 3 years customer-service-type experience"
-   ],
-   "posted_at": "2026-08-13T05:14:25Z",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Local",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T08:15:53Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "Bi-lingual Pharmacy Tech Support/Call Center Rep (Remote Work from Home)",
-  "v": 2
- },
  "nlx:kissimmee-fl:C163EC84B9F64C77A571878426382D79": {
   "a": {
    "category": "IT Support / Technician",
@@ -6862,7 +5936,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Field Technician",
   "v": 6
  },
@@ -6884,7 +5958,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Kissimmee, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Field Technician",
   "v": 6
  },
@@ -6908,50 +5982,6 @@
   "location": "Altamonte Springs, FL",
   "seen": "2026-12-11",
   "title": "Claim Support Specialist",
-  "v": 5
- },
- "nlx:kissimmee-fl:C3595CBD4ADD45BAA6DE4409C481BDF4": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Full-time",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-11-07T03:54:50Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "SERVICE TECHNICIAN (FULL TIME)",
-  "v": 5
- },
- "nlx:kissimmee-fl:C4F1E59F37F74E49AFD8A56655EDB15F": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 26.3,
-   "notes": [],
-   "posted_at": "2026-09-18T03:43:28Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Winter Haven, FL",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician",
   "v": 5
  },
  "nlx:kissimmee-fl:C8E0E27BEA6445E8827427AEA8C3BD9E": {
@@ -6997,7 +6027,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Classified Cyber Security Intern- Orlando, FL",
   "v": 6
  },
@@ -7089,50 +6119,6 @@
   "location": "Melbourne, FL",
   "seen": "2026-11-27",
   "title": "IT Onsite Technical Support",
-  "v": 5
- },
- "nlx:kissimmee-fl:D803C7A8D5DB4341A61EAC5A5C34F6BE": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 34.4,
-   "notes": [],
-   "posted_at": "2026-10-06T02:18:44Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Sanford, FL",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician",
-  "v": 5
- },
- "nlx:kissimmee-fl:D8B8F479DCD64487B37336AFF51E6265": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 26.9,
-   "notes": [],
-   "posted_at": "2026-08-01T03:44:54Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Apopka, FL",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician",
   "v": 5
  },
  "nlx:kissimmee-fl:DB139D4579824AD9A7B279EAF9513BD7": {
@@ -7271,7 +6257,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Tavares, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -7317,53 +6303,9 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Saint Cloud, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
- },
- "nlx:kissimmee-fl:EA55476DA3414D75B953297E4E27EA3B": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 2.4,
-   "notes": [],
-   "posted_at": "2026-10-16T07:06:45Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Kissimmee, FL",
-  "seen": "2026-11-12",
-  "title": "Shop Service Technician",
-  "v": 5
- },
- "nlx:kissimmee-fl:EA5B574EC3734624890E9C10E798F0C2": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-11-03T02:55:57Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "Commercial Service Technician 2 - Orlando, FL",
-  "v": 5
  },
  "nlx:kissimmee-fl:EA6BCAB859274FF485EBFAC98A75C9FD": {
   "a": {
@@ -7407,7 +6349,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "ACE Account Service Desk Specialist (Tier 2 - ASD)",
   "v": 6
  },
@@ -7431,50 +6373,6 @@
   "location": "Orlando, FL",
   "seen": "2026-11-30",
   "title": "Desktop Services Technician",
-  "v": 5
- },
- "nlx:kissimmee-fl:ED2A02C4B31243D487D608380B7CC41E": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 34.4,
-   "notes": [],
-   "posted_at": "2026-10-24T04:20:08Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Sanford, FL",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician (Laborer)",
-  "v": 5
- },
- "nlx:kissimmee-fl:ED8E4F1292334F30B96EB4F94A1FFC47": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Full-time",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-10-06T02:58:28Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "SERVICE TECHNICIAN (FULL TIME)",
   "v": 5
  },
  "nlx:kissimmee-fl:EE4507F53CC64F07AF4B5D2E51A97CE6": {
@@ -7519,28 +6417,6 @@
   "location": "Orlando, FL",
   "seen": "2026-12-21",
   "title": "Regional Support Specialist - Orlando, FL",
-  "v": 5
- },
- "nlx:kissimmee-fl:F286EB351EF04803836A13B41C3FF6A0": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "2+ years of troubleshooting in a multi-user high availability environment experience",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 38.8,
-   "notes": [],
-   "posted_at": "2026-11-04T04:07:57Z",
-   "posted_at_source": null,
-   "reason": "requires-2-years-experience",
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Lakeland, FL",
-  "seen": "2026-11-12",
-  "title": "IT Support Engineer I, Operations Infrastructure  Services (OIS)",
   "v": 5
  },
  "nlx:kissimmee-fl:F370A19AEEA54097BB152F6B5BB8BD88": {
@@ -7589,28 +6465,6 @@
   "title": "Support Engineer 1",
   "v": 5
  },
- "nlx:kissimmee-fl:F5C67CEF81574B5CBA6CD5CCB4BA5CB3": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-08-10T02:30:29Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-12",
-  "title": "Event Technical Specialist, (AUDIO) - KPMG Lakehouse, Lake Nona, FL",
-  "v": 5
- },
  "nlx:kissimmee-fl:F867155B682C45FDAE7BB9BCE7661888": {
   "a": {
    "category": "IT Support / Technician",
@@ -7651,7 +6505,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Epic Client System Admin (ECSA) Consultant",
   "v": 6
  },
@@ -7673,7 +6527,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Sanford, FL",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "title": "Field Technician",
   "v": 6
  },
@@ -7969,30 +6823,6 @@
   "title": "Associate, Production Services Application Support Analyst",
   "v": 6
  },
- "oracle:fa-eqpz-saasfaprod1.fa.ocs.oraclecloud.com:2564": {
-  "a": {
-   "category": "Systems / Infrastructure",
-   "employment": "Not stated",
-   "evidence": "1 year experience (2,080 hrs.) and Florida Departmental of Environmental (FDEP)",
-   "experience": "1 year required",
-   "fit": "stretch",
-   "miles": 38.1,
-   "notes": [
-    "Shift work mentioned: on call rotation"
-   ],
-   "posted_at": "2026-07-16",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Bartow, FL, United States",
-  "seen": "2026-11-12",
-  "title": "Utilities Systems Operator I, II, III, IV, V",
-  "v": 4
- },
  "oracle:fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com:3022642": {
   "a": {
    "category": "Technical Support (customer-facing)",
@@ -8015,50 +6845,6 @@
   "location": "United States; ND, United States; OH, United States; OK, United States; SC, United States; TN, United States; UT, United States; VA, United States; AL, United States; AZ, United States; AR, United States; DE, United States; FL, United States; GA, United States; ID, United States; IA, United States; KS, United States; KY, United States; LA, United States; IN, United States; MS, United States; MO, United States; NE, United States; NH, United States; NC, United States",
   "seen": "2026-11-16",
   "title": "Remote Customer Technical Support",
-  "v": 5
- },
- "oracle:fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com:3004056": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-09-21",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Atlanta, GA, United States; Remote Location, United States",
-  "seen": "2026-11-12",
-  "title": "Staff Business Systems Analyst",
-  "v": 4
- },
- "oracle:fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com:170113": {
-  "a": {
-   "category": "Systems / Infrastructure",
-   "employment": "Not stated",
-   "evidence": "3-5 years of experience in an IT service desk, technical support, or a related role required",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-11-11",
-   "posted_at_source": null,
-   "reason": "requires-3-years-experience",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "United States",
-  "seen": "2026-11-12",
-  "title": "Implementation System Support Representative - Remote",
   "v": 5
  },
  "oracle:hckd.fa.us2.oraclecloud.com:2040172": {
@@ -8266,50 +7052,6 @@
   "title": "SOC Analyst (WarU E-ITSS)",
   "v": 5
  },
- "rippling:dlb-associates:2ede91cd-77c3-47c8-881c-c93cf9834623": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": null,
-   "posted_at_source": null,
-   "reason": "unconfirmed-it-role",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote (United States)",
-  "seen": "2026-11-12",
-  "title": "SkillBridge - Data Center Commissioning Field Technician",
-  "v": 4
- },
- "rippling:dlb-associates:ab35eb8e-0915-4932-9833-5a430af19bf9": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": null,
-   "posted_at_source": null,
-   "reason": "unconfirmed-it-role",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote (United States)",
-  "seen": "2026-11-12",
-  "title": "Skillbridge Commissioning Field Technician",
-  "v": 4
- },
  "rippling:electrosonic-careers:5050a130-e43f-4f61-b36c-56e0b3be3289": {
   "a": {
    "category": "IT Support / Technician",
@@ -8440,28 +7182,6 @@
   "location": "Remote (United States)",
   "seen": "2026-12-23",
   "title": "Technical Support Engineer- OH or TX",
-  "v": 5
- },
- "rippling:patientnow:19feb150-fa2b-4a72-85a0-f678a7f7c070": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "Posting text unavailable — check requirements",
-   "fit": "unverified",
-   "miles": null,
-   "notes": [],
-   "posted_at": null,
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Remote (United States)",
-  "seen": "2026-11-12",
-  "title": "Technical Support Specialist",
   "v": 5
  },
  "rippling:rippling:4edd1242-98ee-4f94-b100-01ff9c9a8a9a": {
@@ -8806,50 +7526,6 @@
   "title": "Network Administrator (Intermediate-Level)",
   "v": 6
  },
- "smartrecruiters:MissionCriticalGroup:3743990015518246": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-09-21T14:23:27.634Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote, , United States (Remote)",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician",
-  "v": 4
- },
- "smartrecruiters:MissionCriticalGroup:3743990015903256": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-10-05T20:21:23.777Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote, , United States (Remote)",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician",
-  "v": 4
- },
  "smartrecruiters:SOSi1:3743990017395726": {
   "a": {
    "category": "IT Support / Technician",
@@ -9026,30 +7702,6 @@
   "title": "Customer Support Specialist",
   "v": 5
  },
- "workday:accenture:/job/Madrid/Cloud-Infrastructure-Specialist---Azure-Virtual-Desktop---Citrix_14795618": {
-  "a": {
-   "category": "Systems / Infrastructure",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Remote region not stated"
-   ],
-   "posted_at": "2026-11-04T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "—",
-  "seen": "2026-11-12",
-  "title": "Cloud Infrastructure Specialist / Azure Virtual Desktop / Citrix",
-  "v": 4
- },
  "workday:acehardware:/job/FL---Plant-City/RSC-IT-Coordinator--1st-shift_REQ-35089": {
   "a": {
    "category": "IT Support / Technician",
@@ -9094,74 +7746,6 @@
   "title": "COMSEC Responsible Officer (CRO)/ Tier II Network Technician (NE2) (Government)",
   "v": 5
  },
- "workday:barrywehmiller:/job/Remote---USA/Field-Service-Technician_R023008": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-11-11T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": "not-it-role",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote - USA",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician - Northeast Region",
-  "v": 4
- },
- "workday:bcbsla:/job/Remote-LA/CW-IT-Service-Management-Intern--Spring-2027-_R12137": {
-  "a": {
-   "category": "IT Operations",
-   "employment": "Internship",
-   "evidence": "s : Junior or senior level undergraduate, Master’s level or recent graduate in desired area of Computer Science, ISDS, Business Adminis",
-   "experience": "Entry-level / no experience required",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Remote region not stated"
-   ],
-   "posted_at": "2026-09-16T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote-LA",
-  "seen": "2026-11-12",
-  "title": "CW IT Service Management Intern (Spring 2027)",
-  "v": 4
- },
- "workday:bcbsla:/job/Remote-LA/CW-Value-Based-Operations-Analyst-Intern--Spring-2027-_R12138": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Internship",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-09-16T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": "not-it-role",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote-LA",
-  "seen": "2026-11-12",
-  "title": "CW Value Based Operations Analyst Intern (Spring 2027)",
-  "v": 4
- },
  "workday:bigcommerce:/job/United-States---Remote/Technical-Support-Representative--US-_3100": {
   "a": {
    "category": "Technical Support (customer-facing)",
@@ -9183,32 +7767,6 @@
   "seen": "2026-12-26",
   "title": "Technical Support Representative - Remote",
   "v": 6
- },
- "workday:bluescopenac:/job/OH-Remote/Information-Security-Analyst--App-Security---AI-Security-_REQ-3166": {
-  "a": {
-   "category": "Security (entry)",
-   "employment": "Not stated",
-   "evidence": "1-3 years of experience in cybersecurity, information security, application support, software development, systems administration, or a related technology field.",
-   "experience": "1 year required",
-   "fit": "stretch",
-   "miles": null,
-   "notes": [
-    "Bachelor's degree listed",
-    "Mentions Security+/Network+",
-    "Remote region not stated"
-   ],
-   "posted_at": "2026-11-09T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "OH-Remote",
-  "seen": "2026-11-12",
-  "title": "Information Security Analyst (App Security)",
-  "v": 4
  },
  "workday:brunswick:/job/Lake-Buena-Vista-FL/Field-Service-Technician-II_JR-051095": {
   "a": {
@@ -9435,28 +7993,6 @@
   "title": "Associate Systems Administrator - Supply Chain Rapid Response Team",
   "v": 5
  },
- "workday:freudenberg:/job/United-States-of-America---Remote/EB-USA-Field-Service-Technician_R_00108545": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-10-27T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": "not-it-role",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "United States of America - Remote",
-  "seen": "2026-11-12",
-  "title": "EB USA Field Service Technician",
-  "v": 4
- },
  "workday:fullsteam:/job/Remote---US/Technical-Support-Specialist_JR102324": {
   "a": {
    "category": "IT Support / Technician",
@@ -9677,56 +8213,6 @@
   "title": "Customer Support Specialist",
   "v": 5
  },
- "workday:kla:/job/VirtualRemote-USA/Customer-Support-Engineer---Utica--NY_2638091-1": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Asks 3 years customer-service-type experience",
-    "Shift work mentioned: 24/7"
-   ],
-   "posted_at": "2026-08-19T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Virtual/Remote USA",
-  "seen": "2026-11-12",
-  "title": "Customer Support Engineer - Utica, NY",
-  "v": 4
- },
- "workday:kla:/job/VirtualRemote-USA/Customer-Support-Engineer---Utica--NY_2639052": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Asks 3 years customer-service-type experience",
-    "Shift work mentioned: 24/7"
-   ],
-   "posted_at": "2026-08-19T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Virtual/Remote USA",
-  "seen": "2026-11-12",
-  "title": "Customer Support Engineer - Utica, NY",
-  "v": 4
- },
  "workday:leidos:/job/6314-RemoteTeleworker-US/Network-Engineer_R-00196983": {
   "a": {
    "category": "Network / NOC",
@@ -9774,50 +8260,6 @@
   "seen": "2026-11-15",
   "title": "Network Site Design Intern",
   "v": 5
- },
- "workday:lnw:/job/REMOTE-USA-NY-Buffalo/Field-Service-Technician-1_R322591": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-10-07T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": "not-it-role",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "REMOTE-USA-NY-Buffalo",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician 1",
-  "v": 4
- },
- "workday:lnw:/job/Remote--USA--NY--Fingerlakes/Field-Service-Technician-1_R322985": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [],
-   "posted_at": "2026-11-03T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": "not-it-role",
-   "remote": true,
-   "section": "Remote",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "Remote – USA – NY- Fingerlakes",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician 1",
-  "v": 4
  },
  "workday:merative:/job/Remote--United-States/Analyst--Technical-Support-Engineering_JR01840-1": {
   "a": {
@@ -9981,199 +8423,6 @@
   "seen": "2026-11-15",
   "title": "POS Tech Support Specialist",
   "v": 5
- },
- "workday:ncr:/job/FLORIDA-VIRTUAL-USA/Field-Service-Technician---Ft-Lauderdale--FL_R0158306": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "One or more years of related experience",
-   "experience": "None required — 1 year preferred",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Shift work mentioned: weekend shifts"
-   ],
-   "posted_at": "2026-10-13T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "FLORIDA VIRTUAL, USA",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician - Ft Lauderdale, FL",
-  "v": 4
- },
- "workday:ncr:/job/FLORIDA-VIRTUAL-USA/Field-Service-Technician---Gainesville--FL_R0158303": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "One or more years of related experience",
-   "experience": "None required — 1 year preferred",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Shift work mentioned: weekend shifts"
-   ],
-   "posted_at": "2026-10-08T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "FLORIDA VIRTUAL, USA",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician - Gainesville, FL",
-  "v": 4
- },
- "workday:ncr:/job/VIRTUAL-NORTHEAST-REGION-USA/Field-Service-Technician---Northeast-Region_R0158425-1": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "One or more years of related experience",
-   "experience": "None required — 1 year preferred",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Shift work mentioned: weekend shifts"
-   ],
-   "posted_at": "2026-08-26T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "VIRTUAL, NORTHEAST REGION USA",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician - Northeast Region",
-  "v": 4
- },
- "workday:ncr:/job/VIRTUAL-NORTHWEST-REGION-USA/Field-Service-Technician---Northwest-Region_R0158434-1": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "One or more years of related experience",
-   "experience": "None required — 1 year preferred",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Shift work mentioned: weekend shifts"
-   ],
-   "posted_at": "2026-08-28T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "VIRTUAL, NORTHWEST REGION USA",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician - Northwest Region",
-  "v": 4
- },
- "workday:ncr:/job/VIRTUAL-SOUTHEAST-REGION-USA/Field-Service-Technician---Southeast-Region_R0158431-4": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "One or more years of related experience",
-   "experience": "None required — 1 year preferred",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Shift work mentioned: weekend shifts"
-   ],
-   "posted_at": "2026-08-31T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "VIRTUAL, SOUTHEAST REGION USA",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician - Southeast Region",
-  "v": 4
- },
- "workday:ncr:/job/VIRTUAL-SOUTHWEST-REGION-USA/Field-Service-Technician---Southwest-Region_R0158435": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "One or more years of related experience",
-   "experience": "None required — 1 year preferred",
-   "fit": "beginner",
-   "miles": null,
-   "notes": [
-    "Shift work mentioned: weekend shifts"
-   ],
-   "posted_at": "2026-08-26T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "VIRTUAL, SOUTHWEST REGION USA",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician - Southwest Region",
-  "v": 4
- },
- "workday:ncratleos:/job/FLORIDA-VIRTUAL-USA/Field-Service-Technician-II---Miami--FL---Part-Time-_R1155314": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Part-time",
-   "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "stretch",
-   "miles": null,
-   "notes": [
-    "Level II title"
-   ],
-   "posted_at": "2026-11-06T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "FLORIDA VIRTUAL, USA",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician II - Miami, FL  (Part Time)",
-  "v": 4
- },
- "workday:ncratleos:/job/FLORIDA-VIRTUAL-USA/Field-Service-Technician-II---Tallahassee--FL_R1155151": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "One (1) or more years of related experience",
-   "experience": "1 year required",
-   "fit": "stretch",
-   "miles": null,
-   "notes": [
-    "Mentions Security+/Network+",
-    "Shift work mentioned: weekend shifts"
-   ],
-   "posted_at": "2026-10-21T00:00:00Z",
-   "posted_at_source": "date_only",
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:02:41Z",
-  "location": "FLORIDA VIRTUAL, USA",
-  "seen": "2026-11-12",
-  "title": "Field Service Technician II - Tallahassee, FL",
-  "v": 4
  },
  "workday:pae:/job/US-Remote/Cybersecurity-Analyst_R0174750": {
   "a": {

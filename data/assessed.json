@@ -5153,6 +5153,30 @@
   "title": "Computer Operations Analyst 2/3 - Windows",
   "v": 5
  },
+ "nlx:kissimmee-fl:7A7C6C129E1C4854A9360E0B4DEE1217": {
+  "a": {
+   "category": "Technical Support (customer-facing)",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "No years of experience stated",
+   "fit": "beginner",
+   "miles": 23.3,
+   "notes": [
+    "Asks 2 years customer-service-type experience"
+   ],
+   "posted_at": "2026-12-29T08:55:21Z",
+   "posted_at_source": null,
+   "reason": null,
+   "remote": false,
+   "section": "Local",
+   "verdict": "keep"
+  },
+  "at": "2026-12-29T10:45:15Z",
+  "location": "Maitland, FL",
+  "seen": "2026-12-29",
+  "title": "Client Service & Product Support Specialist / Technical Support",
+  "v": 6
+ },
  "nlx:kissimmee-fl:7B3D370C0E984899AC0B9F145BCFB3A7": {
   "a": {
    "category": "IT Support / Technician",

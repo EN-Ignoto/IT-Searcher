@@ -1,62 +1,43 @@
 {
- "generated_at": "2026-12-29T07:55:38Z",
- "fetched_at": "2026-12-29T07:55:38Z",
- "scope": "full",
- "duration_seconds": 655.6,
- "boards_total": 4070,
+ "generated_at": "2026-12-29T10:48:03Z",
+ "fetched_at": "2026-12-29T10:48:03Z",
+ "scope": "local",
+ "duration_seconds": 168.1,
+ "boards_total": 19,
  "boards_by_source": {
-  "workday": 283,
   "nlx": 1,
   "neogov": 12,
   "peopleadmin": 1,
+  "workday": 3,
   "adp": 1,
-  "pageup": 1,
-  "greenhouse": 1276,
-  "lever": 466,
-  "ashby": 992,
-  "recruitee": 11,
-  "smartrecruiters": 329,
-  "rippling": 223,
-  "workable": 276,
-  "oracle": 171,
-  "amazon": 1,
-  "breezy": 25,
-  "eightfold": 1
+  "pageup": 1
  },
- "quarantined": 262,
- "fetched_ok": 3361,
- "fetch_errors": 447,
+ "quarantined": 0,
+ "fetched_ok": 16,
+ "fetch_errors": 3,
  "errors_by_source": {
-  "workday": 251,
-  "greenhouse": 3,
-  "lever": 3,
-  "workable": 188,
-  "ashby": 2
+  "workday": 3
  },
- "fetch_success_rate": 0.883,
- "snapshots_complete": 3207,
- "snapshots_partial": 154,
- "jobs_seen": 206136,
- "roles_matched": 42,
+ "fetch_success_rate": 0.842,
+ "snapshots_complete": 16,
+ "snapshots_partial": 0,
+ "jobs_seen": 926,
+ "roles_matched": 12,
  "dropped_by_reason": {
-  "active-clearance-required": 28,
-  "not-it-role": 199317,
-  "outside-area": 5291,
+  "active-clearance-required": 2,
+  "not-it-role": 876,
   "requires-10-years-experience": 2,
-  "requires-2-years-experience": 8,
-  "requires-3-years-experience": 13,
-  "requires-4-years-experience": 2,
-  "requires-5-years-experience": 9,
-  "requires-7-years-experience": 1,
+  "requires-2-years-experience": 2,
+  "requires-3-years-experience": 2,
+  "requires-5-years-experience": 2,
   "requires-8-years-experience": 2,
-  "senior-title": 1379,
-  "stale-posting": 38,
-  "unconfirmed-it-role": 4
+  "senior-title": 21,
+  "stale-posting": 5
  },
  "detail_fetches": 0,
  "closed_by_posting_check": 0,
  "purged_this_run": 0,
- "new_this_run": 0,
+ "new_this_run": 1,
  "local_sources": [
   {
    "key": "adp:threatlocker",
@@ -84,7 +65,7 @@
    "key": "neogov:clermontfl",
    "name": "City of Clermont",
    "ats": "neogov",
-   "jobs": 16,
+   "jobs": 10,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -205,8 +186,8 @@
    "key": "nlx:kissimmee-fl",
    "name": "NLx / DEJobs (50 mi of Kissimmee)",
    "ats": "nlx",
-   "jobs": 678,
-   "kept": 8,
+   "jobs": 681,
+   "kept": 9,
    "complete": true,
    "error": null,
    "partial_reason": null,
@@ -270,14 +251,14 @@
  ],
  "local_sources_ok": 16,
  "local_sources_total": 19,
- "open_total": 56,
+ "open_total": 57,
  "open_by_section": {
-  "Local": 9,
+  "Local": 10,
   "Remote": 37,
   "Nearby": 10
  },
  "open_by_fit": {
-  "beginner": 35,
+  "beginner": 36,
   "stretch": 19,
   "unverified": 2
  },
@@ -287,20 +268,20 @@
   "Security (entry)": 5,
   "Network / NOC": 4,
   "Systems / Infrastructure": 8,
-  "Technical Support (customer-facing)": 2,
+  "Technical Support (customer-facing)": 3,
   "Help Desk / Service Desk": 1
  },
  "open_by_employment": {
   "Full-time": 3,
   "Internship": 7,
-  "Not stated": 42,
+  "Not stated": 43,
   "Temporary / contract": 4
  },
  "open_by_source": {
   "adp": 3,
   "ashby": 10,
   "greenhouse": 14,
-  "nlx": 8,
+  "nlx": 9,
   "oracle": 1,
   "recruitee": 1,
   "rippling": 2,
@@ -308,7 +289,7 @@
   "workable": 1,
   "workday": 14
  },
- "posted_date_coverage": 0.964,
+ "posted_date_coverage": 0.965,
  "last_full": {
   "fetched_at": "2026-12-29T07:55:38Z",
   "duration_seconds": 655.6,
@@ -326,10 +307,7 @@
    "ashby": 2
   }
  },
- "provider_outages": {
-  "workday": 0.886,
-  "workable": 0.681
- },
+ "provider_outages": {},
  "workday_cursor": 1200,
  "provider_last_ok": {
   "greenhouse": "2026-12-29T07:55:38Z",
@@ -344,12 +322,6 @@
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
- "quarantined_by_source": {
-  "greenhouse": 94,
-  "recruitee": 2,
-  "lever": 53,
-  "ashby": 104,
-  "rippling": 9
- },
- "rendered_at": "2026-12-29T07:55:38Z"
+ "quarantined_by_source": {},
+ "rendered_at": "2026-12-29T10:48:03Z"
 }

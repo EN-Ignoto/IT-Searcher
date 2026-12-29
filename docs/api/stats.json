@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T18:55:23Z",
- "fetched_at": "2026-12-29T18:55:23Z",
+ "generated_at": "2026-12-29T20:42:14Z",
+ "fetched_at": "2026-12-29T20:42:14Z",
  "scope": "full",
- "duration_seconds": 654.3,
+ "duration_seconds": 732.8,
  "boards_total": 4080,
  "boards_by_source": {
   "workday": 283,
@@ -23,24 +23,23 @@
   "breezy": 26,
   "eightfold": 1
  },
- "quarantined": 268,
- "fetched_ok": 3374,
- "fetch_errors": 438,
+ "quarantined": 269,
+ "fetched_ok": 3381,
+ "fetch_errors": 430,
  "errors_by_source": {
-  "workday": 246,
+  "workday": 240,
   "lever": 1,
-  "workable": 190,
-  "ashby": 1
+  "workable": 189
  },
- "fetch_success_rate": 0.885,
- "snapshots_complete": 3216,
- "snapshots_partial": 158,
- "jobs_seen": 207451,
+ "fetch_success_rate": 0.887,
+ "snapshots_complete": 3227,
+ "snapshots_partial": 154,
+ "jobs_seen": 207447,
  "roles_matched": 41,
  "dropped_by_reason": {
   "active-clearance-required": 28,
-  "not-it-role": 200579,
-  "outside-area": 5331,
+  "not-it-role": 200592,
+  "outside-area": 5318,
   "requires-10-years-experience": 2,
   "requires-2-years-experience": 8,
   "requires-3-years-experience": 13,
@@ -48,7 +47,7 @@
   "requires-5-years-experience": 9,
   "requires-7-years-experience": 1,
   "requires-8-years-experience": 2,
-  "senior-title": 1393,
+  "senior-title": 1389,
   "stale-posting": 38,
   "unconfirmed-it-role": 4
  },
@@ -83,7 +82,7 @@
    "key": "neogov:clermontfl",
    "name": "City of Clermont",
    "ats": "neogov",
-   "jobs": 10,
+   "jobs": 14,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -116,7 +115,7 @@
    "key": "neogov:lakelandfl",
    "name": "City of Lakeland",
    "ats": "neogov",
-   "jobs": 19,
+   "jobs": 20,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -269,19 +268,19 @@
  ],
  "local_sources_ok": 16,
  "local_sources_total": 19,
- "open_total": 57,
+ "open_total": 56,
  "open_by_section": {
   "Local": 10,
-  "Remote": 37,
+  "Remote": 36,
   "Nearby": 10
  },
  "open_by_fit": {
   "beginner": 36,
-  "stretch": 19,
+  "stretch": 18,
   "unverified": 2
  },
  "open_by_category": {
-  "IT Support / Technician": 31,
+  "IT Support / Technician": 30,
   "IT Operations": 5,
   "Security (entry)": 5,
   "Network / NOC": 4,
@@ -292,13 +291,13 @@
  "open_by_employment": {
   "Full-time": 3,
   "Internship": 7,
-  "Not stated": 43,
+  "Not stated": 42,
   "Temporary / contract": 4
  },
  "open_by_source": {
   "adp": 3,
   "ashby": 10,
-  "greenhouse": 14,
+  "greenhouse": 13,
   "nlx": 9,
   "oracle": 1,
   "recruitee": 1,
@@ -307,36 +306,35 @@
   "workable": 1,
   "workday": 14
  },
- "posted_date_coverage": 0.965,
+ "posted_date_coverage": 0.964,
  "last_full": {
-  "fetched_at": "2026-12-29T18:55:23Z",
-  "duration_seconds": 654.3,
+  "fetched_at": "2026-12-29T20:42:14Z",
+  "duration_seconds": 732.8,
   "boards_total": 4080,
-  "fetched_ok": 3374,
-  "fetch_errors": 438,
-  "fetch_success_rate": 0.885,
-  "jobs_seen": 207451,
+  "fetched_ok": 3381,
+  "fetch_errors": 430,
+  "fetch_success_rate": 0.887,
+  "jobs_seen": 207447,
   "roles_matched": 41,
   "errors_by_source": {
-   "workday": 246,
+   "workday": 240,
    "lever": 1,
-   "workable": 190,
-   "ashby": 1
+   "workable": 189
   }
  },
  "provider_outages": {
-  "workday": 0.868,
-  "workable": 0.686
+  "workday": 0.846,
+  "workable": 0.682
  },
- "workday_cursor": 1450,
+ "workday_cursor": 1700,
  "provider_last_ok": {
-  "greenhouse": "2026-12-29T18:55:23Z",
-  "lever": "2026-12-29T18:55:23Z",
-  "ashby": "2026-12-29T18:55:23Z",
-  "smartrecruiters": "2026-12-29T18:55:23Z",
-  "rippling": "2026-12-29T18:55:23Z",
-  "oracle": "2026-12-29T18:55:23Z",
-  "breezy": "2026-12-29T18:55:23Z"
+  "greenhouse": "2026-12-29T20:42:14Z",
+  "lever": "2026-12-29T20:42:14Z",
+  "ashby": "2026-12-29T20:42:14Z",
+  "smartrecruiters": "2026-12-29T20:42:14Z",
+  "rippling": "2026-12-29T20:42:14Z",
+  "oracle": "2026-12-29T20:42:14Z",
+  "breezy": "2026-12-29T20:42:14Z"
  },
  "provider_failing_since": {
   "workday": "2026-11-26T12:46:42Z",
@@ -346,8 +344,8 @@
   "greenhouse": 97,
   "recruitee": 2,
   "lever": 55,
-  "ashby": 105,
+  "ashby": 106,
   "rippling": 9
  },
- "rendered_at": "2026-12-29T18:55:23Z"
+ "rendered_at": "2026-12-29T20:42:14Z"
 }

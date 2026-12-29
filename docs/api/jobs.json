@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T18:55:23Z",
- "data_as_of": "2026-12-29T18:55:23Z",
- "rendered_at": "2026-12-29T18:55:23Z",
+ "generated_at": "2026-12-29T20:42:14Z",
+ "data_as_of": "2026-12-29T20:42:14Z",
+ "rendered_at": "2026-12-29T20:42:14Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 57,
+ "count": 56,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:7A7C6C129E1C4854A9360E0B4DEE1217",
@@ -630,27 +630,6 @@
    "first_seen_at": "2026-12-18T20:38:49Z",
    "salary": null,
    "source": "smartrecruiters"
-  },
-  {
-   "id": "greenhouse:higherlogic:8210964003",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "Technical Support Specialist",
-   "company": "Higher Logic",
-   "location": "US-Remote",
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "fit": "stretch",
-   "experience": "2 years required — education/certs may substitute",
-   "evidence": "<p>* Typically requires a minimum of two years of technical customer-service experience, preferably in a SaaS environment.<br>* Technical aptitude developed through professional ex",
-   "notes": [],
-   "url": "https://job-boards.greenhouse.io/higherlogic/jobs/8210964003",
-   "posted_at": "2026-12-18T10:23:58-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-18T20:38:49Z",
-   "salary": null,
-   "source": "greenhouse"
   },
   {
    "id": "greenhouse:summer_intern_program:4534389009",

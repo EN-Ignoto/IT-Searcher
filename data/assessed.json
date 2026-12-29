@@ -3727,6 +3727,30 @@
   "title": "Application Systems Analyst II",
   "v": 6
  },
+ "lever:servicerocket:6d3dc5d7-ffdd-4e99-83f2-eed66c754a0f": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "3+ years of enterprise technical support experience at a high-growth SaaS technology company",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [
+    "Clearance must be obtainable"
+   ],
+   "posted_at": "2026-12-29T14:14:22Z",
+   "posted_at_source": null,
+   "reason": "requires-3-years-experience",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-29T18:44:28Z",
+  "location": "Remote (US), United States",
+  "seen": "2026-12-29",
+  "title": "Docker Support Engineer",
+  "v": 6
+ },
  "lever:servicerocket:781998d2-e40f-4ae2-a87c-c77386a04714": {
   "a": {
    "category": "IT Support / Technician",

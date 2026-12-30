@@ -1045,6 +1045,28 @@
   "title": "Technical Support Engineer (L1)",
   "v": 5
  },
+ "ashby:sewer-ai:bc3f88ed-3b22-44fc-a826-2387ebe7e0bf": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "2–4 years of experience in technical support, SaaS support, IT helpdesk, or a related role.",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-30T19:50:22.964+00:00",
+   "posted_at_source": null,
+   "reason": "requires-2-years-experience",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2026-12-30T19:56:11Z",
+  "location": "Remote",
+  "seen": "2026-12-30",
+  "title": "Customer Support Technician",
+  "v": 6
+ },
  "ashby:sewer-ai:f3039dc8-0ea7-4399-8e3d-b2d8bbba65fa": {
   "a": {
    "category": "IT Support / Technician",

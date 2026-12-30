@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T07:21:23Z",
- "data_as_of": "2026-12-30T07:21:23Z",
- "rendered_at": "2026-12-30T07:21:23Z",
+ "generated_at": "2026-12-30T07:37:23Z",
+ "data_as_of": "2026-12-30T07:37:23Z",
+ "rendered_at": "2026-12-30T07:37:23Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 56,
+ "count": 55,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:7A7C6C129E1C4854A9360E0B4DEE1217",
@@ -1172,29 +1172,6 @@
    "first_seen_at": "2026-11-12T09:25:22Z",
    "salary": "$75K – $95K • Offers Equity",
    "source": "ashby"
-  },
-  {
-   "id": "greenhouse:axios:8262622",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "IT Security Specialist",
-   "company": "Axios",
-   "location": "Remote",
-   "category": "Security (entry)",
-   "employment": "Not stated",
-   "fit": "beginner",
-   "experience": "No years of experience stated",
-   "evidence": "",
-   "notes": [
-    "Remote region not stated"
-   ],
-   "url": "https://job-boards.greenhouse.io/axios/jobs/8262622",
-   "posted_at": "2026-10-07T14:34:22-04:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-12T09:25:22Z",
-   "salary": null,
-   "source": "greenhouse"
   },
   {
    "id": "workday:zillow:/job/Remote-USA/IT-Support-Specialist_P751346-2",

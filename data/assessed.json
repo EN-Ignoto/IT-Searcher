@@ -17,7 +17,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL, US",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "THREAT ANALYST",
   "v": 6
  },
@@ -42,7 +42,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL, US",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "APPLICATION TECHNICIAN I",
   "v": 6
  },
@@ -67,7 +67,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL, US",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "JR. CYBER HERO INTERN",
   "v": 6
  },
@@ -91,7 +91,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL, US",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "SECURITY ANALYST LV.1",
   "v": 6
  },
@@ -3907,7 +3907,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Wholesale Payments Dedicated Support Specialist",
   "v": 6
  },
@@ -4041,7 +4041,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Field Service Technician",
   "v": 6
  },
@@ -4063,7 +4063,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Lakeland, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -4109,7 +4109,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Executive IT Support Technician",
   "v": 6
  },
@@ -4175,7 +4175,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Mulberry, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "IS Technician",
   "v": 6
  },
@@ -4219,7 +4219,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Wholesale Payments Dedicated Support Specialist",
   "v": 6
  },
@@ -4243,7 +4243,7 @@
   },
   "at": "2026-12-24T06:49:29Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Specialist, UDL Application Support Analyst",
   "v": 6
  },
@@ -4265,7 +4265,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "CEI Assistant Contract Support Specialist",
   "v": 6
  },
@@ -4287,31 +4287,9 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Lake Mary, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Security Analyst",
   "v": 6
- },
- "nlx:kissimmee-fl:313B1BE4B8DF4B49ACDE1102A037DBAD": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Temporary / contract",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-10-15T05:07:59Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-14",
-  "title": "Set Up and Support Technician",
-  "v": 5
  },
  "nlx:kissimmee-fl:32F829D5C8E1428A909A4B7F61305068": {
   "a": {
@@ -4353,7 +4331,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "IT Deployment Specialist",
   "v": 6
  },
@@ -4441,7 +4419,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Full-Time Costuming Production Support Specialist, Walt Disney World",
   "v": 6
  },
@@ -4463,7 +4441,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Maitland, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Associate Client Service & Product Support Specialist - Agency Notices",
   "v": 6
  },
@@ -4507,7 +4485,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Information Technology Intern",
   "v": 6
  },
@@ -4551,7 +4529,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Wholesale Payments Dedicated Support Specialist",
   "v": 6
  },
@@ -4619,7 +4597,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Maitland, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Technical Support Analyst I (Bilingual English / Spanish)",
   "v": 6
  },
@@ -4641,7 +4619,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Lake Mary, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Technology Support Contractor: 0-2 years (Entry) / Contract / Onsite",
   "v": 6
  },
@@ -4685,7 +4663,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Lake Buena Vista, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -4707,7 +4685,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Merritt Island, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -4753,7 +4731,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Network Engineer - E2",
   "v": 6
  },
@@ -4775,7 +4753,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Network Analyst",
   "v": 6
  },
@@ -4797,7 +4775,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Titusville, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Field Technician",
   "v": 6
  },
@@ -4819,7 +4797,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Access & Support Specialist II",
   "v": 6
  },
@@ -4887,7 +4865,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Lake Buena Vista, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Full-Time Costuming Production Support Specialist, Walt Disney World",
   "v": 6
  },
@@ -4909,7 +4887,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Sanford, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Customer Support Specialist",
   "v": 6
  },
@@ -4931,7 +4909,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Support Engineer 1",
   "v": 6
  },
@@ -4953,7 +4931,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Lake Mary, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Technical Specialist-Mining",
   "v": 6
  },
@@ -4997,7 +4975,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Cocoa, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "COMSEC Responsible Officer (CRO)/ Tier II Network Technician (Government)",
   "v": 6
  },
@@ -5085,7 +5063,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Howey In The Hills, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -5129,7 +5107,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Wholesale Payments Client Support Specialist",
   "v": 6
  },
@@ -5197,7 +5175,7 @@
   },
   "at": "2026-12-29T10:45:15Z",
   "location": "Maitland, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Client Service & Product Support Specialist / Technical Support",
   "v": 6
  },
@@ -5287,7 +5265,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Leesburg, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -5353,7 +5331,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "System Administrator",
   "v": 6
  },
@@ -5377,7 +5355,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Specialist, IT Security",
   "v": 6
  },
@@ -5512,7 +5490,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Wholesale Payments Dedicated Support Specialist",
   "v": 6
  },
@@ -5556,7 +5534,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Wholesale Payments Dedicated Support Specialist",
   "v": 6
  },
@@ -5622,7 +5600,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Winter Haven, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -5735,7 +5713,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Celebration, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Show Systems Specialist",
   "v": 6
  },
@@ -5781,28 +5759,6 @@
   "location": "Merritt Island, FL",
   "seen": "2026-12-15",
   "title": "IT Support Engineer II, Leo IT Services",
-  "v": 5
- },
- "nlx:kissimmee-fl:B75F7AE3B57549B480AB4D68852A7C5C": {
-  "a": {
-   "category": "Help Desk / Service Desk",
-   "employment": "Full-time",
-   "evidence": "",
-   "experience": "No years of experience stated",
-   "fit": "beginner",
-   "miles": 2.4,
-   "notes": [],
-   "posted_at": "2026-09-30T01:49:18Z",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": false,
-   "section": "Local",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Kissimmee, FL",
-  "seen": "2026-11-14",
-  "title": "Network & Desk Technician",
   "v": 5
  },
  "nlx:kissimmee-fl:BA300695C674418D983FDDC3B445D250": {
@@ -5852,7 +5808,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Systems Administrator",
   "v": 6
  },
@@ -5896,7 +5852,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Melbourne, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Field Technician",
   "v": 6
  },
@@ -5918,7 +5874,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Kissimmee, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Field Technician",
   "v": 6
  },
@@ -5987,7 +5943,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Classified Cyber Security Intern- Orlando, FL",
   "v": 6
  },
@@ -6035,28 +5991,6 @@
   "location": "Kissimmee, FL",
   "seen": "2026-12-17",
   "title": "Technical Analyst",
-  "v": 5
- },
- "nlx:kissimmee-fl:D6772FC99E014DE7B966053D45EBB45D": {
-  "a": {
-   "category": "Desktop / End-User Support",
-   "employment": "Not stated",
-   "evidence": "3-5 years of experience with Active Directory, Windows 10, and Windows 11 administration in a corporate environment",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 32.6,
-   "notes": [],
-   "posted_at": "2026-11-06T06:09:24Z",
-   "posted_at_source": null,
-   "reason": "requires-3-years-experience",
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Lake Mary, FL",
-  "seen": "2026-11-14",
-  "title": "Desktop Analyst",
   "v": 5
  },
  "nlx:kissimmee-fl:D72FF85E7ED347ACAC7E82D2EF4F97FF": {
@@ -6217,7 +6151,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Tavares, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -6263,7 +6197,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Saint Cloud, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Large Vessel Support Specialist (Remote/Road Warrior Florida",
   "v": 6
  },
@@ -6309,7 +6243,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "ACE Account Service Desk Specialist (Tier 2 - ASD)",
   "v": 6
  },
@@ -6465,7 +6399,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Epic Client System Admin (ECSA) Consultant",
   "v": 6
  },
@@ -6487,7 +6421,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Sanford, FL",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "title": "Field Technician",
   "v": 6
  },

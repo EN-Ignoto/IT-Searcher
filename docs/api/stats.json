@@ -1,55 +1,38 @@
 {
- "generated_at": "2026-12-29T20:42:14Z",
- "fetched_at": "2026-12-29T20:42:14Z",
- "scope": "full",
- "duration_seconds": 732.8,
- "boards_total": 4080,
+ "generated_at": "2026-12-30T00:26:16Z",
+ "fetched_at": "2026-12-30T00:26:16Z",
+ "scope": "local",
+ "duration_seconds": 49.7,
+ "boards_total": 19,
  "boards_by_source": {
-  "workday": 283,
   "nlx": 1,
   "neogov": 12,
   "peopleadmin": 1,
+  "workday": 3,
   "adp": 1,
-  "pageup": 1,
-  "greenhouse": 1276,
-  "lever": 466,
-  "ashby": 998,
-  "recruitee": 12,
-  "smartrecruiters": 330,
-  "rippling": 223,
-  "workable": 277,
-  "oracle": 171,
-  "amazon": 1,
-  "breezy": 26,
-  "eightfold": 1
+  "pageup": 1
  },
- "quarantined": 269,
- "fetched_ok": 3381,
- "fetch_errors": 430,
+ "quarantined": 0,
+ "fetched_ok": 17,
+ "fetch_errors": 2,
  "errors_by_source": {
-  "workday": 240,
-  "lever": 1,
-  "workable": 189
+  "workday": 2
  },
- "fetch_success_rate": 0.887,
- "snapshots_complete": 3227,
- "snapshots_partial": 154,
- "jobs_seen": 207447,
- "roles_matched": 41,
+ "fetch_success_rate": 0.895,
+ "snapshots_complete": 17,
+ "snapshots_partial": 0,
+ "jobs_seen": 970,
+ "roles_matched": 12,
  "dropped_by_reason": {
-  "active-clearance-required": 28,
-  "not-it-role": 200592,
-  "outside-area": 5318,
+  "active-clearance-required": 2,
+  "not-it-role": 920,
   "requires-10-years-experience": 2,
-  "requires-2-years-experience": 8,
-  "requires-3-years-experience": 13,
-  "requires-4-years-experience": 2,
-  "requires-5-years-experience": 9,
-  "requires-7-years-experience": 1,
+  "requires-2-years-experience": 2,
+  "requires-3-years-experience": 2,
+  "requires-5-years-experience": 2,
   "requires-8-years-experience": 2,
-  "senior-title": 1389,
-  "stale-posting": 38,
-  "unconfirmed-it-role": 4
+  "senior-title": 21,
+  "stale-posting": 5
  },
  "detail_fetches": 0,
  "closed_by_posting_check": 0,
@@ -148,7 +131,7 @@
    "key": "neogov:osceola",
    "name": "Osceola County",
    "ats": "neogov",
-   "jobs": 15,
+   "jobs": 16,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -203,7 +186,7 @@
    "key": "nlx:kissimmee-fl",
    "name": "NLx / DEJobs (50 mi of Kissimmee)",
    "ats": "nlx",
-   "jobs": 681,
+   "jobs": 678,
    "kept": 9,
    "complete": true,
    "error": null,
@@ -214,7 +197,7 @@
    "key": "pageup:851",
    "name": "Universal Orlando Resort",
    "ats": "pageup",
-   "jobs": 112,
+   "jobs": 113,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -236,10 +219,10 @@
    "key": "workday:cityoforlando:cityoforlandocareers",
    "name": "City of Orlando",
    "ats": "workday",
-   "jobs": 0,
+   "jobs": 42,
    "kept": 0,
-   "complete": false,
-   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cityoforlando.wd5.myworkdayjobs.com/wday/cxs/cityoforlando/CityofOrlandoCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "complete": true,
+   "error": null,
    "partial_reason": null,
    "partial_detail": null
   },
@@ -266,7 +249,7 @@
    "partial_detail": null
   }
  ],
- "local_sources_ok": 16,
+ "local_sources_ok": 17,
  "local_sources_total": 19,
  "open_total": 56,
  "open_by_section": {
@@ -322,10 +305,7 @@
    "workable": 189
   }
  },
- "provider_outages": {
-  "workday": 0.846,
-  "workable": 0.682
- },
+ "provider_outages": {},
  "workday_cursor": 1700,
  "provider_last_ok": {
   "greenhouse": "2026-12-29T20:42:14Z",
@@ -340,12 +320,6 @@
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
- "quarantined_by_source": {
-  "greenhouse": 97,
-  "recruitee": 2,
-  "lever": 55,
-  "ashby": 106,
-  "rippling": 9
- },
- "rendered_at": "2026-12-29T20:42:14Z"
+ "quarantined_by_source": {},
+ "rendered_at": "2026-12-30T00:26:16Z"
 }

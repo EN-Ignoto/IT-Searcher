@@ -1,57 +1,38 @@
 {
- "generated_at": "2026-12-31T20:27:57Z",
- "fetched_at": "2026-12-31T20:27:57Z",
- "scope": "full",
- "duration_seconds": 706.3,
- "boards_total": 4089,
+ "generated_at": "2026-12-31T23:28:13Z",
+ "fetched_at": "2026-12-31T23:28:13Z",
+ "scope": "local",
+ "duration_seconds": 83.5,
+ "boards_total": 19,
  "boards_by_source": {
-  "workday": 283,
   "nlx": 1,
   "neogov": 12,
   "peopleadmin": 1,
+  "workday": 3,
   "adp": 1,
-  "pageup": 1,
-  "greenhouse": 1280,
-  "lever": 466,
-  "ashby": 1000,
-  "recruitee": 13,
-  "smartrecruiters": 330,
-  "rippling": 224,
-  "workable": 277,
-  "oracle": 171,
-  "amazon": 1,
-  "breezy": 27,
-  "eightfold": 1
+  "pageup": 1
  },
- "quarantined": 246,
- "fetched_ok": 3394,
- "fetch_errors": 449,
+ "quarantined": 0,
+ "fetched_ok": 18,
+ "fetch_errors": 1,
  "errors_by_source": {
-  "workday": 233,
-  "greenhouse": 11,
-  "lever": 4,
-  "ashby": 11,
-  "workable": 190
+  "workday": 1
  },
- "fetch_success_rate": 0.883,
- "snapshots_complete": 3237,
- "snapshots_partial": 157,
- "jobs_seen": 207728,
- "roles_matched": 38,
+ "fetch_success_rate": 0.947,
+ "snapshots_complete": 18,
+ "snapshots_partial": 0,
+ "jobs_seen": 1044,
+ "roles_matched": 12,
  "dropped_by_reason": {
-  "active-clearance-required": 26,
-  "not-it-role": 200911,
-  "outside-area": 5293,
+  "active-clearance-required": 2,
+  "not-it-role": 990,
   "requires-10-years-experience": 1,
-  "requires-2-years-experience": 9,
-  "requires-3-years-experience": 13,
-  "requires-4-years-experience": 2,
-  "requires-5-years-experience": 9,
-  "requires-7-years-experience": 1,
+  "requires-2-years-experience": 2,
+  "requires-3-years-experience": 2,
+  "requires-5-years-experience": 2,
   "requires-8-years-experience": 2,
-  "senior-title": 1382,
-  "stale-posting": 37,
-  "unconfirmed-it-role": 4
+  "senior-title": 25,
+  "stale-posting": 6
  },
  "detail_fetches": 0,
  "closed_by_posting_check": 0,
@@ -84,7 +65,7 @@
    "key": "neogov:clermontfl",
    "name": "City of Clermont",
    "ats": "neogov",
-   "jobs": 15,
+   "jobs": 14,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -150,7 +131,7 @@
    "key": "neogov:osceola",
    "name": "Osceola County",
    "ats": "neogov",
-   "jobs": 15,
+   "jobs": 10,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -216,7 +197,7 @@
    "key": "pageup:851",
    "name": "Universal Orlando Resort",
    "ats": "pageup",
-   "jobs": 112,
+   "jobs": 111,
    "kept": 0,
    "complete": true,
    "error": null,
@@ -238,10 +219,10 @@
    "key": "workday:cityoforlando:cityoforlandocareers",
    "name": "City of Orlando",
    "ats": "workday",
-   "jobs": 0,
+   "jobs": 45,
    "kept": 0,
-   "complete": false,
-   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cityoforlando.wd5.myworkdayjobs.com/wday/cxs/cityoforlando/CityofOrlandoCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "complete": true,
+   "error": null,
    "partial_reason": null,
    "partial_detail": null
   },
@@ -260,15 +241,15 @@
    "key": "workday:ucf:careers",
    "name": "University of Central Florida",
    "ats": "workday",
-   "jobs": 0,
+   "jobs": 69,
    "kept": 0,
-   "complete": false,
-   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ucf.wd1.myworkdayjobs.com/wday/cxs/ucf/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "complete": true,
+   "error": null,
    "partial_reason": null,
    "partial_detail": null
   }
  ],
- "local_sources_ok": 16,
+ "local_sources_ok": 18,
  "local_sources_total": 19,
  "open_total": 52,
  "open_by_section": {
@@ -326,10 +307,7 @@
    "workable": 190
   }
  },
- "provider_outages": {
-  "workday": 0.821,
-  "workable": 0.686
- },
+ "provider_outages": {},
  "workday_cursor": 1648,
  "provider_last_ok": {
   "greenhouse": "2026-12-31T20:27:57Z",
@@ -344,12 +322,6 @@
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
- "quarantined_by_source": {
-  "greenhouse": 88,
-  "recruitee": 2,
-  "lever": 52,
-  "ashby": 95,
-  "rippling": 9
- },
- "rendered_at": "2026-12-31T20:27:57Z"
+ "quarantined_by_source": {},
+ "rendered_at": "2026-12-31T23:28:13Z"
 }

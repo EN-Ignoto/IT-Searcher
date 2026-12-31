@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T18:01:49Z",
- "fetched_at": "2026-12-31T18:01:49Z",
+ "generated_at": "2026-12-31T20:27:57Z",
+ "fetched_at": "2026-12-31T20:27:57Z",
  "scope": "full",
- "duration_seconds": 727.9,
+ "duration_seconds": 706.3,
  "boards_total": 4089,
  "boards_by_source": {
   "workday": 283,
@@ -23,27 +23,25 @@
   "breezy": 27,
   "eightfold": 1
  },
- "quarantined": 73,
- "fetched_ok": 3391,
- "fetch_errors": 625,
+ "quarantined": 246,
+ "fetched_ok": 3394,
+ "fetch_errors": 449,
  "errors_by_source": {
-  "workday": 238,
-  "greenhouse": 70,
-  "recruitee": 2,
-  "rippling": 8,
-  "ashby": 79,
-  "lever": 39,
-  "workable": 189
+  "workday": 233,
+  "greenhouse": 11,
+  "lever": 4,
+  "ashby": 11,
+  "workable": 190
  },
- "fetch_success_rate": 0.844,
- "snapshots_complete": 3227,
- "snapshots_partial": 164,
- "jobs_seen": 208562,
- "roles_matched": 39,
+ "fetch_success_rate": 0.883,
+ "snapshots_complete": 3237,
+ "snapshots_partial": 157,
+ "jobs_seen": 207728,
+ "roles_matched": 38,
  "dropped_by_reason": {
   "active-clearance-required": 26,
-  "not-it-role": 201706,
-  "outside-area": 5320,
+  "not-it-role": 200911,
+  "outside-area": 5293,
   "requires-10-years-experience": 1,
   "requires-2-years-experience": 9,
   "requires-3-years-experience": 13,
@@ -51,7 +49,7 @@
   "requires-5-years-experience": 9,
   "requires-7-years-experience": 1,
   "requires-8-years-experience": 2,
-  "senior-title": 1393,
+  "senior-title": 1382,
   "stale-posting": 37,
   "unconfirmed-it-role": 4
  },
@@ -207,7 +205,7 @@
    "key": "nlx:kissimmee-fl",
    "name": "NLx / DEJobs (50 mi of Kissimmee)",
    "ats": "nlx",
-   "jobs": 686,
+   "jobs": 687,
    "kept": 9,
    "complete": true,
    "error": null,
@@ -262,15 +260,15 @@
    "key": "workday:ucf:careers",
    "name": "University of Central Florida",
    "ats": "workday",
-   "jobs": 69,
+   "jobs": 0,
    "kept": 0,
-   "complete": true,
-   "error": null,
+   "complete": false,
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ucf.wd1.myworkdayjobs.com/wday/cxs/ucf/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "partial_reason": null,
    "partial_detail": null
   }
  ],
- "local_sources_ok": 17,
+ "local_sources_ok": 16,
  "local_sources_total": 19,
  "open_total": 52,
  "open_by_section": {
@@ -312,47 +310,46 @@
  },
  "posted_date_coverage": 0.962,
  "last_full": {
-  "fetched_at": "2026-12-31T18:01:49Z",
-  "duration_seconds": 727.9,
+  "fetched_at": "2026-12-31T20:27:57Z",
+  "duration_seconds": 706.3,
   "boards_total": 4089,
-  "fetched_ok": 3391,
-  "fetch_errors": 625,
-  "fetch_success_rate": 0.844,
-  "jobs_seen": 208562,
-  "roles_matched": 39,
+  "fetched_ok": 3394,
+  "fetch_errors": 449,
+  "fetch_success_rate": 0.883,
+  "jobs_seen": 207728,
+  "roles_matched": 38,
   "errors_by_source": {
-   "workday": 238,
-   "greenhouse": 70,
-   "recruitee": 2,
-   "rippling": 8,
-   "ashby": 79,
-   "lever": 39,
-   "workable": 189
+   "workday": 233,
+   "greenhouse": 11,
+   "lever": 4,
+   "ashby": 11,
+   "workable": 190
   }
  },
  "provider_outages": {
-  "workday": 0.843,
-  "workable": 0.682
+  "workday": 0.821,
+  "workable": 0.686
  },
- "workday_cursor": 1398,
+ "workday_cursor": 1648,
  "provider_last_ok": {
-  "greenhouse": "2026-12-31T18:01:49Z",
-  "lever": "2026-12-31T18:01:49Z",
-  "ashby": "2026-12-31T18:01:49Z",
-  "smartrecruiters": "2026-12-31T18:01:49Z",
-  "rippling": "2026-12-31T18:01:49Z",
-  "oracle": "2026-12-31T18:01:49Z",
-  "breezy": "2026-12-31T18:01:49Z"
+  "greenhouse": "2026-12-31T20:27:57Z",
+  "lever": "2026-12-31T20:27:57Z",
+  "ashby": "2026-12-31T20:27:57Z",
+  "smartrecruiters": "2026-12-31T20:27:57Z",
+  "rippling": "2026-12-31T20:27:57Z",
+  "oracle": "2026-12-31T20:27:57Z",
+  "breezy": "2026-12-31T20:27:57Z"
  },
  "provider_failing_since": {
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
  "quarantined_by_source": {
-  "lever": 17,
-  "greenhouse": 29,
-  "ashby": 26,
-  "rippling": 1
+  "greenhouse": 88,
+  "recruitee": 2,
+  "lever": 52,
+  "ashby": 95,
+  "rippling": 9
  },
- "rendered_at": "2026-12-31T18:01:49Z"
+ "rendered_at": "2026-12-31T20:27:57Z"
 }

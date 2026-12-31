@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 31, 2026 18:01 UTC · 52 open roles: 10 local, 10 nearby, 32 remote._
+_Data as of Dec 31, 2026 20:27 UTC · 52 open roles: 10 local, 10 nearby, 32 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -56,8 +56,8 @@ _Remote, and open to Florida residents._
 
 | Role | Employer | Where | Type | Fit | What the posting says | Posted |
 |---|---|---|---|---|---|---|
-| 🆕 [SOC Analyst](https://jobs.ashbyhq.com/horizon3ai/e03315b4-1b46-4b70-9c95-a4c548464aa8) | Horizon3.ai | Remote, US | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Dec 28 |
-| 🆕 [SOC Analyst](https://jobs.ashbyhq.com/horizon3ai/35524a29-ff79-45ee-b0cc-459a20f1cdcc) | Horizon3.ai | Remote, US | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Dec 28 |
+| [SOC Analyst](https://jobs.ashbyhq.com/horizon3ai/e03315b4-1b46-4b70-9c95-a4c548464aa8) | Horizon3.ai | Remote, US | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Dec 28 |
+| [SOC Analyst](https://jobs.ashbyhq.com/horizon3ai/35524a29-ff79-45ee-b0cc-459a20f1cdcc) | Horizon3.ai | Remote, US | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Dec 28 |
 | [Service Provider Network Specialist - ITM](https://job-boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4559183009) | First Due | Remote - US Only | Full-time | Beginner-friendly | No years of experience stated | Dec 22 |
 | [Support Specialist](https://jobs.ashbyhq.com/plaid/9d0ec2aa-bed2-4575-9e5d-27d9f36f81af) | Plaid | Remote United States | Full-time | Beginner-friendly | No years of experience stated | Dec 21 |
 | [Product Support Specialist 1](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Remote---USA/Product-Support-Specialist-1_R5456) | Modernizing Medicine | Remote - USA | Not stated | Beginner-friendly | None required — 1 year preferred | Dec 18 |

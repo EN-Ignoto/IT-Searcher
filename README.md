@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 30, 2026 21:39 UTC · 55 open roles: 10 local, 10 nearby, 35 remote._
+_Data as of Dec 31, 2026 02:39 UTC · 54 open roles: 10 local, 10 nearby, 34 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -50,7 +50,7 @@ _30 to 50 miles from Kissimmee._
 | [Systems Administrator](https://dejobs.org/melbourne-fl/systems-administrator/BA38F247D143423F9128A685CDE65234/job/) | V2X | Melbourne, FL · 48 mi | Not stated | Stretch | None required — 5 years preferred · Clearance must be obtainable; No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 3 |
 | [IT Associate I](https://boards.greenhouse.io/relativity/jobs/8910062002?gh_jid=8910062002) | Relativity Space | Cape Canaveral, Florida, United States · 49 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Mentions Security+/Network+ | Oct 23 |
 
-## Remote (35)
+## Remote (34)
 
 _Remote, and open to Florida residents._
 
@@ -68,7 +68,6 @@ _Remote, and open to Florida residents._
 | [Support Specialist - Tier 1 - US Remote](https://job-boards.greenhouse.io/perfectserve/jobs/6293522004) | PerfectServe | Remote | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24/7; Remote region not stated | Dec 15 |
 | [Technical Support Engineer I](https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Technical-Support-Engineer-I_JR01777) | Merative | Remote – United States | Not stated | Stretch | None required — 1 year preferred · No experience stated, but this title usually expects some | Dec 9 |
 | [Customer Support Specialist, B2B and Healthcare](https://jobs.ashbyhq.com/tonal/8770237d-f7e9-4dfe-b45f-3acc1d5f1043) | Tonal | US, Remote | Not stated | Beginner-friendly | Entry-level / no experience required | Dec 3 |
-| [Technical Support Engineer - Mobile](https://jobs.ashbyhq.com/iterable/a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca) | Iterable | REMOTE - US | Not stated | Stretch | 1 year required | Dec 3 |
 | [Support Specialist, Contract](https://jobs.ashbyhq.com/handshake/e9507060-81b9-44e2-b98e-c6dcf4c4c77b) | Handshake | Remote (USA) | Temporary / contract | Beginner-friendly | No years of experience stated | Dec 3 |
 | [Technical Support Engineer](https://jobs.ashbyhq.com/Roadrunner/1369ed3e-3b59-44c0-98cf-a61d093100a3) | RoadRunner | Remote | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Remote region not stated | Dec 1 |
 | [Technical Support Engineer, AMER - East](https://job-boards.greenhouse.io/chainguard/jobs/4728655006) | Chainguard | United States - Remote | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Shift work mentioned: on-call rotation | Nov 24 |
@@ -89,7 +88,7 @@ _Remote, and open to Florida residents._
 | [Network Specialist - Launch Team](https://jobs.ashbyhq.com/skydio/8ba69d85-b786-4399-a5c0-ee0969054315) | Skydio | US Remote | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Oct 23 |
 | [Technical Support Specialist , US East Coast](https://jobs.ashbyhq.com/Nash/48e32fea-837b-4c7c-8246-c347543d1861) | Nash | Remote, US | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24/7 | Oct 20 |
 | [IT Support Specialist](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/IT-Support-Specialist_P751346-2) | Zillow | Remote-USA | Not stated | Beginner-friendly | 0+ years — open to no experience | Sep 23 |
-| [Summer 2027 Technology Intern](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/United-States-Remote/Summer-2027-Technology-Intern_JR0033187) | Voya Financial | United States-Remote | Internship | Beginner-friendly | Internship — no experience requirement stated | Sep 11 |
+| [Summer 2027 Technology Intern](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/United-States-Remote/Summer-2027-Technology-Intern_JR0033187) | Voya Financial | United States-Remote | Internship | Check requirements | Posting text unavailable — check requirements | Sep 11 |
 | [Systems Administrator](https://boards.greenhouse.io/opensesame/jobs/8188645?gh_jid=8188645) | OpenSesame | Remote | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Remote region not stated | Sep 9 |
 
 ## How it works

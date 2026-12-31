@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T21:39:34Z",
- "data_as_of": "2026-12-30T21:39:34Z",
- "rendered_at": "2026-12-30T21:39:34Z",
+ "generated_at": "2026-12-31T02:39:35Z",
+ "data_as_of": "2026-12-31T02:39:35Z",
+ "rendered_at": "2026-12-31T02:39:35Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 55,
+ "count": 54,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:7A7C6C129E1C4854A9360E0B4DEE1217",
@@ -721,27 +721,6 @@
    "source": "ashby"
   },
   {
-   "id": "ashby:iterable:a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "Technical Support Engineer - Mobile",
-   "company": "Iterable",
-   "location": "REMOTE - US",
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "fit": "stretch",
-   "experience": "1 year required",
-   "evidence": "1–3 years of experience in a technical support engineering, mobile support, or solutions engineering role.",
-   "notes": [],
-   "url": "https://jobs.ashbyhq.com/iterable/a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca",
-   "posted_at": "2026-12-03T22:33:20.223+00:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-04T08:23:03Z",
-   "salary": "$80K – $110K • Offers Equity • Offers Bonus • The listed salary range is the US annual cash compensation for this role and includes annual base salary and target variable pay (actual payout is subject to the percentage attainment of specific sales goals). The total compensation package also includes equity and a range of benefits, including medical, dental, vision, and financial. In addition, we offer perks such as generous stipends for health & fitness and learning & development.",
-   "source": "ashby"
-  },
-  {
    "id": "ashby:handshake:e9507060-81b9-44e2-b98e-c6dcf4c4c77b",
    "section": "Remote",
    "miles": null,
@@ -1204,8 +1183,8 @@
    "location": "United States-Remote",
    "category": "IT Operations",
    "employment": "Internship",
-   "fit": "beginner",
-   "experience": "Internship — no experience requirement stated",
+   "fit": "unverified",
+   "experience": "Posting text unavailable — check requirements",
    "evidence": "",
    "notes": [],
    "url": "https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/United-States-Remote/Summer-2027-Technology-Intern_JR0033187",

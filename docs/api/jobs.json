@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T09:49:40Z",
- "data_as_of": "2026-12-31T09:49:40Z",
- "rendered_at": "2026-12-31T09:49:40Z",
+ "generated_at": "2026-12-31T18:01:49Z",
+ "data_as_of": "2026-12-31T18:01:49Z",
+ "rendered_at": "2026-12-31T18:01:49Z",
  "home": "Kissimmee, FL",
  "source": "https://github.com/EN-Ignoto/IT-Searcher",
- "count": 54,
+ "count": 52,
  "jobs": [
   {
    "id": "nlx:kissimmee-fl:7A7C6C129E1C4854A9360E0B4DEE1217",
@@ -499,27 +499,6 @@
    "first_seen_at": "2026-12-28T20:09:06Z",
    "salary": null,
    "source": "ashby"
-  },
-  {
-   "id": "workday:merative:/job/Remote--United-States/Analyst--Technical-Support-Engineering_JR01840-1",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "Analyst, Technical Support Engineering",
-   "company": "Merative",
-   "location": "Remote – United States",
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "fit": "beginner",
-   "experience": "None required — 1 year preferred",
-   "evidence": "One to three years of experience using, supporting, or administering healthcare information systems, such as RIS, PACS, HIS, or EHR/EMR solutions.",
-   "notes": [],
-   "url": "https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Analyst--Technical-Support-Engineering_JR01840-1",
-   "posted_at": "2026-12-22T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-12-22T23:46:29Z",
-   "salary": null,
-   "source": "workday"
   },
   {
    "id": "greenhouse:localitymediallcdbafirstdue:4559183009",
@@ -1105,29 +1084,6 @@
    "first_seen_at": "2026-11-12T09:25:22Z",
    "salary": null,
    "source": "workday"
-  },
-  {
-   "id": "ashby:skydio:8ba69d85-b786-4399-a5c0-ee0969054315",
-   "section": "Remote",
-   "miles": null,
-   "remote": true,
-   "title": "Network Specialist - Launch Team",
-   "company": "Skydio",
-   "location": "US Remote",
-   "category": "Network / NOC",
-   "employment": "Not stated",
-   "fit": "beginner",
-   "experience": "No years of experience stated",
-   "evidence": "",
-   "notes": [
-    "Mentions Security+/Network+"
-   ],
-   "url": "https://jobs.ashbyhq.com/skydio/8ba69d85-b786-4399-a5c0-ee0969054315",
-   "posted_at": "2026-10-23T16:19:17.220+00:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-12T09:25:22Z",
-   "salary": null,
-   "source": "ashby"
   },
   {
    "id": "ashby:nash:48e32fea-837b-4c7c-8246-c347543d1861",

@@ -4,7 +4,7 @@ Entry-level IT jobs and paid IT internships near **Kissimmee, FL**, plus remote 
 
 **[Open the live list →](https://en-ignoto.github.io/IT-Searcher/)** · [CSV](https://en-ignoto.github.io/IT-Searcher/jobs.csv) · [JSON](https://en-ignoto.github.io/IT-Searcher/api/jobs.json) · [Feed](https://en-ignoto.github.io/IT-Searcher/feed.xml)
 
-_Data as of Dec 31, 2026 09:49 UTC · 54 open roles: 10 local, 10 nearby, 34 remote._
+_Data as of Dec 31, 2026 18:01 UTC · 52 open roles: 10 local, 10 nearby, 32 remote._
 
 This project only finds and lists jobs. It never applies, submits forms, or contacts employers on your behalf.
 
@@ -50,7 +50,7 @@ _30 to 50 miles from Kissimmee._
 | [Systems Administrator](https://dejobs.org/melbourne-fl/systems-administrator/BA38F247D143423F9128A685CDE65234/job/) | V2X | Melbourne, FL · 48 mi | Not stated | Stretch | None required — 5 years preferred · Clearance must be obtainable; No experience stated, but this title usually expects some; Shift work mentioned: 24/7 | Nov 3 |
 | [IT Associate I](https://boards.greenhouse.io/relativity/jobs/8910062002?gh_jid=8910062002) | Relativity Space | Cape Canaveral, Florida, United States · 49 mi | Not stated | Stretch | 1 year required · Clearance must be obtainable; Mentions Security+/Network+ | Oct 23 |
 
-## Remote (34)
+## Remote (32)
 
 _Remote, and open to Florida residents._
 
@@ -58,7 +58,6 @@ _Remote, and open to Florida residents._
 |---|---|---|---|---|---|---|
 | 🆕 [SOC Analyst](https://jobs.ashbyhq.com/horizon3ai/e03315b4-1b46-4b70-9c95-a4c548464aa8) | Horizon3.ai | Remote, US | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Dec 28 |
 | 🆕 [SOC Analyst](https://jobs.ashbyhq.com/horizon3ai/35524a29-ff79-45ee-b0cc-459a20f1cdcc) | Horizon3.ai | Remote, US | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Dec 28 |
-| [Analyst, Technical Support Engineering](https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Analyst--Technical-Support-Engineering_JR01840-1) | Merative | Remote – United States | Not stated | Beginner-friendly | None required — 1 year preferred | Dec 22 |
 | [Service Provider Network Specialist - ITM](https://job-boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4559183009) | First Due | Remote - US Only | Full-time | Beginner-friendly | No years of experience stated | Dec 22 |
 | [Support Specialist](https://jobs.ashbyhq.com/plaid/9d0ec2aa-bed2-4575-9e5d-27d9f36f81af) | Plaid | Remote United States | Full-time | Beginner-friendly | No years of experience stated | Dec 21 |
 | [Product Support Specialist 1](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Remote---USA/Product-Support-Specialist-1_R5456) | Modernizing Medicine | Remote - USA | Not stated | Beginner-friendly | None required — 1 year preferred | Dec 18 |
@@ -85,7 +84,6 @@ _Remote, and open to Florida residents._
 | [Cloud Systems Administrator](https://job-boards.greenhouse.io/oneimaging/jobs/4484490009) | OneImaging | Remote | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Remote region not stated | Nov 7 |
 | [Security & IT Operations Engineer](https://jobs.ashbyhq.com/prefect/6bc102cc-112f-441f-adc8-d53dc83a93ec) | Prefect | Remote | Not stated | Stretch | No years of experience stated · No experience stated, but this title usually expects some; Remote region not stated | Nov 6 |
 | [POS Tech Support Specialist](https://nabancard.wd1.myworkdayjobs.com/nab/job/US---Remote/POS-Tech-Support-Specialist_JR102005) | NorthAB | US - Remote | Not stated | Beginner-friendly | No years of experience stated · Asks 3 years customer-service-type experience; Shift work mentioned: evening shift | Nov 3 |
-| [Network Specialist - Launch Team](https://jobs.ashbyhq.com/skydio/8ba69d85-b786-4399-a5c0-ee0969054315) | Skydio | US Remote | Not stated | Beginner-friendly | No years of experience stated · Mentions Security+/Network+ | Oct 23 |
 | [Technical Support Specialist , US East Coast](https://jobs.ashbyhq.com/Nash/48e32fea-837b-4c7c-8246-c347543d1861) | Nash | Remote, US | Not stated | Beginner-friendly | No years of experience stated · Shift work mentioned: 24/7 | Oct 20 |
 | [IT Support Specialist](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/IT-Support-Specialist_P751346-2) | Zillow | Remote-USA | Not stated | Beginner-friendly | 0+ years — open to no experience | Sep 23 |
 | [Summer 2027 Technology Intern](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/United-States-Remote/Summer-2027-Technology-Intern_JR0033187) | Voya Financial | United States-Remote | Internship | Check requirements | Posting text unavailable — check requirements | Sep 11 |

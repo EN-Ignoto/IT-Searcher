@@ -1,56 +1,39 @@
 {
- "generated_at": "2026-12-31T07:39:52Z",
- "fetched_at": "2026-12-31T07:39:52Z",
- "scope": "full",
- "duration_seconds": 685.1,
- "boards_total": 4083,
+ "generated_at": "2026-12-31T09:49:40Z",
+ "fetched_at": "2026-12-31T09:49:40Z",
+ "scope": "local",
+ "duration_seconds": 65.0,
+ "boards_total": 19,
  "boards_by_source": {
-  "workday": 283,
   "nlx": 1,
   "neogov": 12,
   "peopleadmin": 1,
+  "workday": 3,
   "adp": 1,
-  "pageup": 1,
-  "greenhouse": 1276,
-  "lever": 466,
-  "ashby": 999,
-  "recruitee": 12,
-  "smartrecruiters": 330,
-  "rippling": 224,
-  "workable": 277,
-  "oracle": 171,
-  "amazon": 1,
-  "breezy": 27,
-  "eightfold": 1
+  "pageup": 1
  },
- "quarantined": 269,
- "fetched_ok": 3370,
- "fetch_errors": 444,
+ "quarantined": 0,
+ "fetched_ok": 4,
+ "fetch_errors": 15,
  "errors_by_source": {
   "neogov": 12,
-  "workday": 241,
-  "greenhouse": 2,
-  "workable": 189
+  "workday": 3
  },
- "fetch_success_rate": 0.884,
- "snapshots_complete": 3217,
- "snapshots_partial": 153,
- "jobs_seen": 206643,
- "roles_matched": 38,
+ "fetch_success_rate": 0.211,
+ "snapshots_complete": 4,
+ "snapshots_partial": 0,
+ "jobs_seen": 857,
+ "roles_matched": 12,
  "dropped_by_reason": {
-  "active-clearance-required": 26,
-  "not-it-role": 199788,
-  "outside-area": 5319,
+  "active-clearance-required": 2,
+  "not-it-role": 803,
   "requires-10-years-experience": 1,
-  "requires-2-years-experience": 9,
-  "requires-3-years-experience": 13,
-  "requires-4-years-experience": 2,
-  "requires-5-years-experience": 9,
-  "requires-7-years-experience": 1,
+  "requires-2-years-experience": 2,
+  "requires-3-years-experience": 2,
+  "requires-5-years-experience": 2,
   "requires-8-years-experience": 2,
-  "senior-title": 1394,
-  "stale-posting": 37,
-  "unconfirmed-it-role": 4
+  "senior-title": 25,
+  "stale-posting": 6
  },
  "detail_fetches": 0,
  "closed_by_posting_check": 0,
@@ -204,7 +187,7 @@
    "key": "nlx:kissimmee-fl",
    "name": "NLx / DEJobs (50 mi of Kissimmee)",
    "ats": "nlx",
-   "jobs": 685,
+   "jobs": 687,
    "kept": 9,
    "complete": true,
    "error": null,
@@ -259,15 +242,15 @@
    "key": "workday:ucf:careers",
    "name": "University of Central Florida",
    "ats": "workday",
-   "jobs": 69,
+   "jobs": 0,
    "kept": 0,
-   "complete": true,
-   "error": null,
+   "complete": false,
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ucf.wd1.myworkdayjobs.com/wday/cxs/ucf/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "partial_reason": null,
    "partial_detail": null
   }
  ],
- "local_sources_ok": 5,
+ "local_sources_ok": 4,
  "local_sources_total": 19,
  "open_total": 54,
  "open_by_section": {
@@ -324,10 +307,7 @@
    "workable": 189
   }
  },
- "provider_outages": {
-  "workday": 0.854,
-  "workable": 0.682
- },
+ "provider_outages": {},
  "workday_cursor": 1148,
  "provider_last_ok": {
   "greenhouse": "2026-12-31T07:39:52Z",
@@ -342,12 +322,6 @@
   "workday": "2026-11-26T12:46:42Z",
   "workable": "2026-11-26T12:46:42Z"
  },
- "quarantined_by_source": {
-  "greenhouse": 97,
-  "recruitee": 2,
-  "lever": 56,
-  "ashby": 105,
-  "rippling": 9
- },
- "rendered_at": "2026-12-31T07:39:52Z"
+ "quarantined_by_source": {},
+ "rendered_at": "2026-12-31T09:49:40Z"
 }

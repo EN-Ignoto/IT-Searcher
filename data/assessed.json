@@ -3626,7 +3626,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-31T07:28:27Z",
+  "at": "2027-01-01T07:42:40Z",
   "location": "Remote",
   "seen": "2027-01-01",
   "title": "Application Systems Analyst II",
@@ -6777,7 +6777,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-31T07:28:27Z",
+  "at": "2027-01-01T07:42:40Z",
   "location": "Remote (United States)",
   "seen": "2027-01-01",
   "title": "Cyber Analyst",
@@ -6843,7 +6843,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-31T07:28:27Z",
+  "at": "2027-01-01T07:42:40Z",
   "location": "Remote (United States)",
   "seen": "2027-01-01",
   "title": "Operations Analyst, Final Mile",
@@ -6953,7 +6953,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-31T07:28:27Z",
+  "at": "2027-01-01T07:42:40Z",
   "location": "Remote (United States)",
   "seen": "2027-01-01",
   "title": "Customer Support Specialist, Docs & Work Auth",
@@ -6975,7 +6975,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2026-12-31T07:28:27Z",
+  "at": "2027-01-01T07:42:40Z",
   "location": "Remote (United States)",
   "seen": "2027-01-01",
   "title": "Customer Support Specialist, Contractor Hub",
@@ -7019,7 +7019,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2026-12-31T07:28:27Z",
+  "at": "2027-01-01T07:42:40Z",
   "location": "Remote (United States)",
   "seen": "2027-01-01",
   "title": "Technical Support Specialist, Platform",
@@ -7520,6 +7520,28 @@
   "seen": "2026-11-26",
   "title": "Customer Support Specialist",
   "v": 5
+ },
+ "workday:alegeus:/job/Remote---Florida/Payment-Operations-Analyst-I_R-101475-1": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Not stated",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": null,
+   "notes": [],
+   "posted_at": "2026-12-22T00:00:00Z",
+   "posted_at_source": "date_only",
+   "reason": "not-it-role",
+   "remote": true,
+   "section": "Remote",
+   "verdict": "reject"
+  },
+  "at": "2027-01-01T07:42:40Z",
+  "location": "Remote - Florida",
+  "seen": "2027-01-01",
+  "title": "Payment Operations Analyst I",
+  "v": 6
  },
  "workday:bigcommerce:/job/United-States---Remote/Technical-Support-Representative--US-_3100": {
   "a": {

@@ -3601,7 +3601,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2027-01-01T07:42:40Z",
+  "at": "2027-01-02T16:10:21Z",
   "location": "Remote",
   "seen": "2027-01-02",
   "title": "Application Systems Analyst II",
@@ -6485,6 +6485,28 @@
   "title": "Support Engineer - Configuration",
   "v": 6
  },
+ "oracle:eeho.fa.us2.oraclecloud.com:354786": {
+  "a": {
+   "category": "IT Support / Technician",
+   "employment": "Part-time",
+   "evidence": "",
+   "experience": "",
+   "fit": "beginner",
+   "miles": 17.1,
+   "notes": [],
+   "posted_at": "2026-12-18",
+   "posted_at_source": null,
+   "reason": "not-it-role",
+   "remote": false,
+   "section": "Local",
+   "verdict": "reject"
+  },
+  "at": "2027-01-02T16:10:21Z",
+  "location": "Kansas City, MO, United States; Orlando, FL, United States",
+  "seen": "2027-01-02",
+  "title": "Support Engineer 1",
+  "v": 6
+ },
  "oracle:egua.fa.us2.oraclecloud.com:27220": {
   "a": {
    "category": "IT Support / Technician",
@@ -6708,7 +6730,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2027-01-01T07:42:40Z",
+  "at": "2027-01-02T16:10:21Z",
   "location": "Remote (United States)",
   "seen": "2027-01-02",
   "title": "Cyber Analyst",
@@ -6752,7 +6774,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2027-01-01T07:42:40Z",
+  "at": "2027-01-02T16:10:21Z",
   "location": "Remote (United States)",
   "seen": "2027-01-02",
   "title": "Operations Analyst, Final Mile",
@@ -6862,7 +6884,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2027-01-01T07:42:40Z",
+  "at": "2027-01-02T16:10:21Z",
   "location": "Remote (United States)",
   "seen": "2027-01-02",
   "title": "Customer Support Specialist, Docs & Work Auth",
@@ -6884,7 +6906,7 @@
    "section": "Remote",
    "verdict": "reject"
   },
-  "at": "2027-01-01T07:42:40Z",
+  "at": "2027-01-02T16:10:21Z",
   "location": "Remote (United States)",
   "seen": "2027-01-02",
   "title": "Customer Support Specialist, Contractor Hub",
@@ -6928,7 +6950,7 @@
    "section": "Remote",
    "verdict": "keep"
   },
-  "at": "2027-01-01T07:42:40Z",
+  "at": "2027-01-02T16:10:21Z",
   "location": "Remote (United States)",
   "seen": "2027-01-02",
   "title": "Technical Support Specialist, Platform",

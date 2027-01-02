@@ -1314,11 +1314,6 @@
     "last_attempt_at": "2027-01-01T20:45:48Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/zushealth?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
-  "nlx:kissimmee-fl": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2027-01-02T01:56:48Z",
-    "last_error": "HTTPStatusError: Server error '504 Gateway Time-out' for url 'https://prod-search-api.jobsyn.org/api/v1/solr/search?location=Kissimmee%2C+FL&r=50&q=%22ticketing+system%22&page=1'\nFor more information "
-  },
   "paradox:osceolaschools": {
     "consecutive_failures": 45,
     "last_attempt_at": "2026-11-26T04:21:19Z",
@@ -1443,6 +1438,11 @@
     "consecutive_failures": 9,
     "last_attempt_at": "2026-11-25T22:36:44Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://ryan.wd1.myworkdayjobs.com/wday/cxs/ryan/Students-Graduates/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
+  },
+  "workday:ucf:careers": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2027-01-02T07:25:49Z",
+    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "workday:usicinc:usiccareers": {
     "consecutive_failures": 24,

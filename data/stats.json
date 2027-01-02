@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T20:49:31Z",
-  "fetched_at": "2027-01-01T20:49:31Z",
+  "generated_at": "2027-01-02T01:56:48Z",
+  "fetched_at": "2027-01-02T01:56:48Z",
   "scope": "local",
-  "duration_seconds": 57.6,
+  "duration_seconds": 57.2,
   "boards_total": 19,
   "boards_by_source": {
     "nlx": 1,
@@ -13,25 +13,20 @@
     "pageup": 1
   },
   "quarantined": 0,
-  "fetched_ok": 18,
-  "fetch_errors": 1,
+  "fetched_ok": 17,
+  "fetch_errors": 2,
   "errors_by_source": {
+    "nlx": 1,
     "workday": 1
   },
-  "fetch_success_rate": 0.947,
-  "snapshots_complete": 18,
+  "fetch_success_rate": 0.895,
+  "snapshots_complete": 17,
   "snapshots_partial": 0,
-  "jobs_seen": 1001,
-  "roles_matched": 12,
+  "jobs_seen": 354,
+  "roles_matched": 3,
   "dropped_by_reason": {
-    "active-clearance-required": 2,
-    "not-it-role": 947,
-    "requires-2-years-experience": 2,
-    "requires-3-years-experience": 2,
-    "requires-5-years-experience": 2,
-    "requires-8-years-experience": 2,
-    "senior-title": 25,
-    "stale-posting": 7
+    "not-it-role": 350,
+    "requires-3-years-experience": 1
   },
   "detail_fetches": 0,
   "closed_by_posting_check": 0,
@@ -64,7 +59,7 @@
       "key": "neogov:clermontfl",
       "name": "City of Clermont",
       "ats": "neogov",
-      "jobs": 10,
+      "jobs": 14,
       "kept": 0,
       "complete": true,
       "error": null,
@@ -174,7 +169,7 @@
       "key": "neogov:winterpark",
       "name": "City of Winter Park",
       "ats": "neogov",
-      "jobs": 5,
+      "jobs": 4,
       "kept": 0,
       "complete": true,
       "error": null,
@@ -185,10 +180,10 @@
       "key": "nlx:kissimmee-fl",
       "name": "NLx / DEJobs (50 mi of Kissimmee)",
       "ats": "nlx",
-      "jobs": 650,
-      "kept": 9,
-      "complete": true,
-      "error": null,
+      "jobs": 0,
+      "kept": 0,
+      "complete": false,
+      "error": "HTTPStatusError: Server error '504 Gateway Time-out' for url 'https://prod-search-api.jobsyn.org/api/v1/solr/search?location=Kissimmee%2C+FL&r=50&q=%22ticketing+system%22&page=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/504",
       "partial_reason": null,
       "partial_detail": null
     },
@@ -248,7 +243,7 @@
       "partial_detail": null
     }
   ],
-  "local_sources_ok": 18,
+  "local_sources_ok": 17,
   "local_sources_total": 19,
   "open_total": 52,
   "open_by_section": {
@@ -322,5 +317,5 @@
     "workable": "2026-11-26T12:46:42Z"
   },
   "quarantined_by_source": {},
-  "rendered_at": "2027-01-01T20:49:31Z"
+  "rendered_at": "2027-01-02T01:56:48Z"
 }

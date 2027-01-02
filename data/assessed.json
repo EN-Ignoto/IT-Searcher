@@ -17,7 +17,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL, US",
-  "seen": "2027-01-01",
+  "seen": "2027-01-02",
   "title": "THREAT ANALYST",
   "v": 6
  },
@@ -42,7 +42,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL, US",
-  "seen": "2027-01-01",
+  "seen": "2027-01-02",
   "title": "APPLICATION TECHNICIAN I",
   "v": 6
  },
@@ -67,7 +67,7 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL, US",
-  "seen": "2027-01-01",
+  "seen": "2027-01-02",
   "title": "JR. CYBER HERO INTERN",
   "v": 6
  },
@@ -91,34 +91,9 @@
   },
   "at": "2026-12-23T12:31:44Z",
   "location": "Orlando, FL, US",
-  "seen": "2027-01-01",
+  "seen": "2027-01-02",
   "title": "SECURITY ANALYST LV.1",
   "v": 6
- },
- "ashby:agave:a263e45f-e86e-4c78-882e-a79da649e861": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "2-8 years of experience, ideally in b2b SaaS.",
-   "experience": "None required — 2 years preferred",
-   "fit": "stretch",
-   "miles": null,
-   "notes": [
-    "No experience stated, but this title usually expects some",
-    "Remote region not stated"
-   ],
-   "posted_at": "2026-09-01T21:56:00.317+00:00",
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Remote",
-  "seen": "2026-11-17",
-  "title": "Technical Support Engineer (TSE)",
-  "v": 5
  },
  "ashby:amplify:4a30a50c-037d-453a-96cf-941a7532c3e4": {
   "a": {
@@ -5377,28 +5352,6 @@
   "title": "Wholesale Payments Dedicated Support Specialist",
   "v": 6
  },
- "nlx:kissimmee-fl:A5F54BBB228E41C997986A706EBAB528": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Temporary / contract",
-   "evidence": "",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 16.7,
-   "notes": [],
-   "posted_at": "2026-11-04T05:29:37Z",
-   "posted_at_source": null,
-   "reason": "not-it-role",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL",
-  "seen": "2026-11-17",
-  "title": "Field Service Technician",
-  "v": 5
- },
  "nlx:kissimmee-fl:A71F566731A84FACB511BDEE962201CE": {
   "a": {
    "category": "IT Support / Technician",
@@ -5508,28 +5461,6 @@
   "seen": "2026-12-28",
   "title": "Site Reliability Engineering Intern, Orlando, FL, Summer 2027",
   "v": 6
- },
- "nlx:kissimmee-fl:AC631FAB33674EE09C541B3099744405": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "+ 2+ years of experience",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 38.8,
-   "notes": [],
-   "posted_at": "2026-11-05T02:25:18Z",
-   "posted_at_source": null,
-   "reason": "requires-2-years-experience",
-   "remote": false,
-   "section": "Nearby",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Lakeland, FL",
-  "seen": "2026-11-17",
-  "title": "Information Technology Analyst",
-  "v": 5
  },
  "nlx:kissimmee-fl:AF358665084144B1948D80DC4E3ABD61": {
   "a": {
@@ -6783,28 +6714,6 @@
   "title": "Cyber Analyst",
   "v": 6
  },
- "rippling:conceptplus:f9ddd964-6bb4-4baf-8826-10e891c5270b": {
-  "a": {
-   "category": "Security (entry)",
-   "employment": "Not stated",
-   "evidence": "",
-   "experience": "Posting text unavailable — check requirements",
-   "fit": "unverified",
-   "miles": null,
-   "notes": [],
-   "posted_at": null,
-   "posted_at_source": null,
-   "reason": null,
-   "remote": true,
-   "section": "Remote",
-   "verdict": "keep"
-  },
-  "at": "2026-11-17T08:34:06Z",
-  "location": "Remote (United States)",
-  "seen": "2026-11-17",
-  "title": "SOC Analyst (WarU E-ITSS)",
-  "v": 5
- },
  "rippling:electrosonic-careers:5050a130-e43f-4f61-b36c-56e0b3be3289": {
   "a": {
    "category": "IT Support / Technician",
@@ -7235,28 +7144,6 @@
   "title": "Systems Administrator (Intermediate-Level)",
   "v": 6
  },
- "smartrecruiters:LinkSolutionsInc:744000154130955": {
-  "a": {
-   "category": "Network / NOC",
-   "employment": "Not stated",
-   "evidence": "ork Administrator (Intermediate-Level) to join our team in Orlando, FL.\nU.S. Citizen only\nActive DoD Secret Clearance\nDoD 8570/8140 IAT Level II certification or higher is required",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 17.1,
-   "notes": [],
-   "posted_at": "2026-10-07T14:56:38.628Z",
-   "posted_at_source": null,
-   "reason": "active-clearance-required",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Orlando, FL, United States",
-  "seen": "2026-11-17",
-  "title": "Network Administrator (Intermediate-Level)",
-  "v": 5
- },
  "smartrecruiters:LinkSolutionsInc:744000162116859": {
   "a": {
    "category": "Network / NOC",
@@ -7387,28 +7274,6 @@
   "location": "Orlando, FL, United States",
   "seen": "2026-11-19",
   "title": "Laundry Service Technician",
-  "v": 5
- },
- "smartrecruiters:WestgateResorts:744000161175739": {
-  "a": {
-   "category": "IT Support / Technician",
-   "employment": "Not stated",
-   "evidence": "At least 5 years of related business, software testing, application support, technical support, or equivalent professional experience in lieu of a bachelor’s degree.",
-   "experience": "",
-   "fit": "beginner",
-   "miles": 20.9,
-   "notes": [],
-   "posted_at": "2026-11-11T22:15:49.557Z",
-   "posted_at_source": null,
-   "reason": "requires-5-years-experience",
-   "remote": false,
-   "section": "Local",
-   "verdict": "reject"
-  },
-  "at": "2026-11-12T09:27:36Z",
-  "location": "Ocoee, FL, United States",
-  "seen": "2026-11-17",
-  "title": "Software Support Specialist",
   "v": 5
  },
  "workable:bask-health-1:0F7C20F77C": {
